@@ -5,22 +5,12 @@ namespace BankManagementWpf.Models;
 // Ощадний рахунок (нащадок базового класу Account)
 public class SavingsAccount : Account
 {
-    // Процентна ставка
     public decimal InterestRate { get; private set; }
-    
-    // Дата останнього нарахування відсотків
     public DateTime LastInterestApplied { get; private set; }
-    
-    // Мінімальний за залишок, який має залишатися на картці
     public decimal MinimumBalance { get; private set; }
-    
-    // Періодичність виплати (наприклад, 30 днів)
     public int AutoCapitalizationDays { get; private set; } = 30;
-    
-    // Чи заблоковане зняття коштів
     public bool IsLocked { get; private set; }
 
-    // Конструктор передає базові дані в батьківський клас через base()
     public SavingsAccount(string accountNumber, string ownerName, decimal initialBalance, decimal interestRate, decimal minimumBalance = 100m)
         : base(accountNumber, ownerName, initialBalance)
     {
@@ -30,7 +20,6 @@ public class SavingsAccount : Account
         IsLocked = false;
     }
 
-    // Перевизначений метод зняття коштів із додатковими перевірками
     public override bool Withdraw(decimal amount, string description = "Зняття з ощадного рахунку")
     {
         try
@@ -41,28 +30,28 @@ public class SavingsAccount : Account
             if (amount <= 0)
                 throw new ArgumentOutOfRangeException(nameof(amount), "Сума зняття повинна бути більшою за нуль.");
 
-            // Перевіряємо, щоб після зняття залишився мінімальний баланс
             if (Balance - amount < MinimumBalance)
                 throw new InvalidOperationException($"Неможливо зняти кошти. Необхідний мінімальний залишок: {MinimumBalance} UAH.");
 
             Balance -= amount;
             var money = new Money(amount);
-            
-            // Записуємо транзакцію зняття
+
             Transactions.Add(new Transaction(money, TransactionType.Withdrawal, description, true));
-            Console.WriteLine($"[УСПІХ] Знято {amount} UAH з {AccountNumber}. Поточний баланс: {Balance} UAH.");
+            
+            // Виклик події для UI
+            RaiseNotification($"[УСПІХ] Знято {amount} UAH з {AccountNumber}. Залишок: {Balance} UAH.");
             return true;
         }
         catch (Exception ex)
         {
-            // Перехоплюємо помилки зняття (наприклад, коли бракує коштів)
             Transactions.Add(new Transaction(new Money(0), TransactionType.Withdrawal, $"Невдале зняття: {ex.Message}", false));
-            Console.WriteLine($"[ПОМИЛКА ЗНЯТТЯ] {ex.Message}");
+            
+            // Виклик події при помилці
+            RaiseNotification($"[ПОМИЛКА ЗНЯТТЯ] {ex.Message}");
             return false;
         }
     }
 
-    // Метод для виплати відсотків за депозитом
     public void ApplyInterest()
     {
         try
@@ -73,7 +62,7 @@ public class SavingsAccount : Account
         }
         catch (Exception ex)
         {
-            Console.WriteLine($"[ПОМИЛКА НАРАХУВАННЯ ВІДСОТКІВ] {ex.Message}");
+            RaiseNotification($"[ПОМИЛКА ВІДСОТКІВ] {ex.Message}");
         }
     }
 }

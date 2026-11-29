@@ -16,7 +16,7 @@ namespace BankManagementWpf;
 public partial class MainWindow : Window
 {
     private readonly Bank _bank;
-    private readonly IAccountRepository _repository;
+    private readonly IRepository<Account> _repository;
 
     public MainWindow()
     {
@@ -25,13 +25,15 @@ public partial class MainWindow : Window
         _repository = new JsonAccountRepository();
         _bank = new Bank("Universal Bank", "UNIVUA2X");
 
-        this.Title = "Bank System v2.0 — Система Управління Рахунками";
+        // Підписка на події банку
+        _bank.AccountOpened += (s, acc) => RefreshAccountsList();
+        _bank.FundsTransferred += (s, msg) =>
+            MessageBox.Show(msg, "Міжбанківський переказ", MessageBoxButton.OK, MessageBoxImage.Information);
 
-        // Підписуємось на подію завантаження вікна для асинхронного зчитування JSON
+        this.Title = "Bank System v2.0 — Система Управління Рахунками";
         Loaded += MainWindow_Loaded;
     }
 
-    // --- 2. АСИНХРОННЕ ЗАВАНТАЖЕННЯ ДАНИХ ---
     private async void MainWindow_Loaded(object sender, RoutedEventArgs e)
     {
         await LoadDataAsync();
@@ -39,7 +41,7 @@ public partial class MainWindow : Window
 
     private async Task LoadDataAsync()
     {
-        var savedAccounts = await _repository.LoadAccountsAsync();
+        var savedAccounts = await _repository.LoadAllAsync();
 
         if (savedAccounts.Count == 0)
         {
@@ -51,7 +53,7 @@ public partial class MainWindow : Window
 
             _bank.OpenAccount(acc1);
             _bank.OpenAccount(acc2);
-            await _repository.SaveAccountsAsync(_bank.Accounts);
+            await _repository.SaveAllAsync(_bank.Accounts);
         }
         else
         {
@@ -65,7 +67,6 @@ public partial class MainWindow : Window
         RefreshAccountsList();
     }
 
-    // Підписка на події рахунку через лямбда-вираз
     private void SubscribeToAccountEvents(Account account)
     {
         account.NotificationOccurred += (sender, message) =>
@@ -85,7 +86,6 @@ public partial class MainWindow : Window
             AccountsListBox.SelectedIndex = 0;
     }
 
-    // --- 1. ПОШУК ТА ФІЛЬТРАЦІЯ (LINQ + LAMBDA) ---
     private void SearchTextBox_TextChanged(object sender, TextChangedEventArgs e)
     {
         string query = SearchTextBox.Text.Trim().ToLower();
@@ -103,7 +103,6 @@ public partial class MainWindow : Window
         }
     }
 
-    // --- 5. ВАЛІДАЦІЯ ВВОДУ СУМИ (Блокування кнопок при некоректному вводі) ---
     private void AmountTextBox_TextChanged(object sender, TextChangedEventArgs e)
     {
         bool isValidAmount = decimal.TryParse(AmountTextBox.Text, out decimal amount) && amount > 0;
@@ -157,7 +156,7 @@ public partial class MainWindow : Window
 
                 if (selectedAccount.Deposit(amount, desc))
                 {
-                    await _repository.SaveAccountsAsync(_bank.Accounts);
+                    await _repository.SaveAllAsync(_bank.Accounts);
                     UpdateSelectedAccountDetails();
                     AmountTextBox.Clear();
                 }
@@ -179,7 +178,7 @@ public partial class MainWindow : Window
 
                 if (selectedAccount.Withdraw(amount, desc))
                 {
-                    await _repository.SaveAccountsAsync(_bank.Accounts);
+                    await _repository.SaveAllAsync(_bank.Accounts);
                     UpdateSelectedAccountDetails();
                     AmountTextBox.Clear();
                 }
@@ -205,12 +204,17 @@ public partial class MainWindow : Window
                     return;
                 }
 
-                if (_bank.TransferFunds(sourceAccount.AccountNumber, targetAccNum, amount))
+                var result = _bank.TransferFunds(sourceAccount.AccountNumber, targetAccNum, amount);
+                if (result.IsSuccess)
                 {
-                    await _repository.SaveAccountsAsync(_bank.Accounts);
+                    await _repository.SaveAllAsync(_bank.Accounts);
                     UpdateSelectedAccountDetails();
                     AmountTextBox.Clear();
                     TargetOrDescriptionTextBox.Clear();
+                }
+                else
+                {
+                    MessageBox.Show(result.Message, "Помилка переказу", MessageBoxButton.OK, MessageBoxImage.Warning);
                 }
             }
         }
@@ -220,7 +224,6 @@ public partial class MainWindow : Window
         }
     }
 
-    // --- 3. СТВОРЕННЯ НОВОГО РАХУНКУ З UI ---
     private async void CreateAccountButton_Click(object sender, RoutedEventArgs e)
     {
         try
@@ -243,20 +246,20 @@ public partial class MainWindow : Window
             var newAccount = new SavingsAccount(accNumber, owner, initialBalance, 4.5m, 100m);
             SubscribeToAccountEvents(newAccount);
 
-            if (_bank.OpenAccount(newAccount))
+            var result = _bank.OpenAccount(newAccount);
+            if (result.IsSuccess)
             {
-                await _repository.SaveAccountsAsync(_bank.Accounts);
-                RefreshAccountsList();
+                await _repository.SaveAllAsync(_bank.Accounts);
                 AccountsListBox.SelectedItem = newAccount;
 
                 NewOwnerTextBox.Clear();
                 NewAccNumberTextBox.Clear();
                 NewInitialBalanceTextBox.Text = "500";
-                MessageBox.Show($"Рахунок {accNumber} для {owner} успішно створено!", "Успіх", MessageBoxButton.OK, MessageBoxImage.Information);
+                MessageBox.Show(result.Message, "Успіх", MessageBoxButton.OK, MessageBoxImage.Information);
             }
             else
             {
-                MessageBox.Show("Не вдалося створити рахунок. Можливо, такий номер вже існує.", "Помилка", MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show(result.Message, "Помилка", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
         catch (Exception ex)
@@ -265,7 +268,6 @@ public partial class MainWindow : Window
         }
     }
 
-    // --- 4. ЕКСПОРТ ІСТОРІЇ ТРАНЗАКЦІЙ У CSV / TXT ---
     private async void ExportButton_Click(object sender, RoutedEventArgs e)
     {
         try
@@ -307,7 +309,6 @@ public partial class MainWindow : Window
         }
     }
 
-    // --- 5. ПЕРЕМИКАННЯ СВІТЛОЇ / ТЕМНОЇ ТЕМИ ---
     private void ThemeCheckBox_Changed(object sender, RoutedEventArgs e)
     {
         bool isDark = DarkThemeCheckBox.IsChecked == true;

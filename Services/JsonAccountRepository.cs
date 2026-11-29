@@ -8,8 +8,8 @@ using BankManagementWpf.Models;
 
 namespace BankManagementWpf.Services;
 
-// Асинхронне збереження та завантаження рахунків у JSON
-public class JsonAccountRepository : IAccountRepository
+// Реалізація узагальненого репозиторію для рахунків у форматі JSON
+public class JsonAccountRepository : IRepository<Account>
 {
     private readonly string _filePath;
 
@@ -18,7 +18,7 @@ public class JsonAccountRepository : IAccountRepository
         _filePath = filePath;
     }
 
-    public async Task<List<Account>> LoadAccountsAsync()
+    public async Task<List<Account>> LoadAllAsync()
     {
         try
         {
@@ -38,15 +38,14 @@ public class JsonAccountRepository : IAccountRepository
         }
     }
 
-    public async Task<bool> SaveAccountsAsync(IEnumerable<Account> accounts)
+    public async Task<bool> SaveAllAsync(IEnumerable<Account> items)
     {
         try
         {
             var options = new JsonSerializerOptions { WriteIndented = true };
             using FileStream stream = File.Create(_filePath);
 
-            // Серіалізуємо як конкретний тип SavingsAccount, щоб збереглися всі поля
-            var savingsList = accounts.OfType<SavingsAccount>().ToList();
+            var savingsList = items.OfType<SavingsAccount>().ToList();
             await JsonSerializer.SerializeAsync(stream, savingsList, options);
             return true;
         }
