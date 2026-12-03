@@ -1,21 +1,59 @@
 using System;
+using System.Text.Json.Serialization;
 
 namespace BankManagementWpf.Models;
 
-// Клас описує одну конкретну операцію (поповнення, зняття тощо)
+/// <summary>
+/// Представляє запис про окрему фінансову транзакцію (поповнення, зняття або переказ).
+/// </summary>
 public class Transaction
 {
-    public Guid Id { get; } = Guid.NewGuid();
-    public Money Amount { get; }
-    public TransactionType Type { get; }
-    public DateTime Timestamp { get; }
-    public string Description { get; }
-    public bool IsSuccessful { get; }
+    /// <summary>
+    /// Унікальний ідентифікатор транзакції.
+    /// </summary>
+    [JsonInclude]
+    public Guid Id { get; private set; } = Guid.NewGuid();
 
-    // Рядок для зручного виводу у список інтерфейсу
+    /// <summary>
+    /// Грошова сума операції.
+    /// </summary>
+    [JsonInclude]
+    public Money Amount { get; private set; }
+
+    /// <summary>
+    /// Тип фінансової операції.
+    /// </summary>
+    [JsonInclude]
+    public TransactionType Type { get; private set; }
+
+    /// <summary>
+    /// Дата та час проведення транзакції.
+    /// </summary>
+    [JsonInclude]
+    public DateTime Timestamp { get; private set; }
+
+    /// <summary>
+    /// Текстовий опис або коментар до операції.
+    /// </summary>
+    [JsonInclude]
+    public string Description { get; private set; }
+
+    /// <summary>
+    /// Прапорець, що вказує на успішність виконання транзакції.
+    /// </summary>
+    [JsonInclude]
+    public bool IsSuccessful { get; private set; }
+
+    /// <summary>
+    /// Отримує відформатований рядок для відображення транзакції у списку інтерфейсу.
+    /// </summary>
+    [JsonIgnore]
     public string DisplayValue => GetSummary();
 
-    // Колір тексту для UI: зелений для поповнення, червоний для зняття або помилки
+    /// <summary>
+    /// Отримує HEX-код кольору для візуального виділення транзакції в UI (зелений — поповнення, червоний — списання/помилка).
+    /// </summary>
+    [JsonIgnore]
     public string DisplayColor
     {
         get
@@ -25,6 +63,13 @@ public class Transaction
         }
     }
 
+    /// <summary>
+    /// Ініціалізує новий екземпляр класу <see cref="Transaction"/>.
+    /// </summary>
+    /// <param name="amount">Сума транзакції.</param>
+    /// <param name="type">Тип транзакції.</param>
+    /// <param name="description">Опис операції.</param>
+    /// <param name="isSuccessful">Статус успішності виконання.</param>
     public Transaction(Money amount, TransactionType type, string description, bool isSuccessful = true)
     {
         Amount = amount;
@@ -34,6 +79,24 @@ public class Transaction
         IsSuccessful = isSuccessful;
     }
 
+    /// <summary>
+    /// Конструктор для десеріалізації транзакції із формату JSON.
+    /// </summary>
+    [JsonConstructor]
+    public Transaction(Guid id, Money amount, TransactionType type, DateTime timestamp, string description, bool isSuccessful)
+    {
+        Id = id;
+        Amount = amount;
+        Type = type;
+        Timestamp = timestamp;
+        Description = description ?? "Без опису";
+        IsSuccessful = isSuccessful;
+    }
+
+    /// <summary>
+    /// Формує текстове зведення про транзакцію із зазначенням дати, типу, суми, опису та статусу.
+    /// </summary>
+    /// <returns>Детальний рядок інформації про операцію.</returns>
     public string GetSummary()
     {
         string status = IsSuccessful ? "OK" : "ПОМИЛКА";

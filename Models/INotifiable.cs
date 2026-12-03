@@ -1,8 +1,14 @@
+using System;
+
 namespace BankManagementWpf.Models;
 
-// Інтерфейс для сутностей, які можуть надсилати сповіщення через події
+/// <summary>
+/// Визначає контракт для сутностей, здатних надсилати текстові сповіщення через механізм подій.
+/// </summary>
 public interface INotifiable
 {
-    // Подія з використанням стандартного делегата EventHandler<T>
+    /// <summary>
+    /// Подія, що виникає при формуванні нового сповіщення (успішна операція, помилка або попередження).
+    /// </summary>
     event EventHandler<string>? NotificationOccurred;
 }

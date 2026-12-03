@@ -1,11 +1,9 @@
-﻿using System.Configuration;
-using System.Data;
-using System.Windows;
+﻿using System.Windows;
 
 namespace BankManagementWpf;
 
 /// <summary>
-/// Interaction logic for App.xaml
+/// Головний клас WPF-застосунку, що керує його життєвим циклом та ресурсами.
 /// </summary>
 public partial class App : Application
 {

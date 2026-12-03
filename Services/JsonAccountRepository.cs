@@ -8,16 +8,26 @@ using BankManagementWpf.Models;
 
 namespace BankManagementWpf.Services;
 
-// Реалізація узагальненого репозиторію для рахунків у форматі JSON
+/// <summary>
+/// Реалізація узагальненого репозиторію для асинхронної серіалізації та десеріалізації рахунків у файл формату JSON.
+/// </summary>
 public class JsonAccountRepository : IRepository<Account>
 {
     private readonly string _filePath;
 
+    /// <summary>
+    /// Ініціалізує новий екземпляр JSON-репозиторію із заданим шляхом до файлу.
+    /// </summary>
+    /// <param name="filePath">Шлях до JSON-файлу (за замовчуванням "accounts_data.json").</param>
     public JsonAccountRepository(string filePath = "accounts_data.json")
     {
         _filePath = filePath;
     }
 
+    /// <summary>
+    /// Асинхронно зчитує та десеріалізує список рахунків із JSON-файлу.
+    /// </summary>
+    /// <returns>Список завантажених рахунків або порожній список, якщо файл ще не створено.</returns>
     public async Task<List<Account>> LoadAllAsync()
     {
         try
@@ -38,6 +48,11 @@ public class JsonAccountRepository : IRepository<Account>
         }
     }
 
+    /// <summary>
+    /// Асинхронно серіалізує колекцію рахунків у форматований JSON та записує у файл.
+    /// </summary>
+    /// <param name="items">Колекція банківських рахунків для збереження.</param>
+    /// <returns><c>true</c>, якщо файл успішно перезаписано; інакше — <c>false</c>.</returns>
     public async Task<bool> SaveAllAsync(IEnumerable<Account> items)
     {
         try

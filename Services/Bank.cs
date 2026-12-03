@@ -5,29 +5,74 @@ using BankManagementWpf.Models;
 
 namespace BankManagementWpf.Services;
 
+/// <summary>
+/// Сервісний клас управління банком, який інкапсулює колекцію рахунків, LINQ-пошук, міжбанківські перекази та події.
+/// </summary>
 public class Bank
 {
-    // Події банку (Events)
+    /// <summary>
+    /// Подія, що виникає після успішного відкриття нового рахунку в банку.
+    /// </summary>
     public event EventHandler<Account>? AccountOpened;
+
+    /// <summary>
+    /// Подія, що виникає після успішного переказу коштів між двома рахунками.
+    /// </summary>
     public event EventHandler<string>? FundsTransferred;
 
+    /// <summary>
+    /// Назва банківської установи.
+    /// </summary>
     public string BankName { get; }
+
+    /// <summary>
+    /// Міжнародний SWIFT-код банку.
+    /// </summary>
     public string SwiftCode { get; }
+
+    /// <summary>
+    /// Колекція всіх відкритих у банку рахунків.
+    /// </summary>
     public List<Account> Accounts { get; } = new List<Account>();
 
+    /// <summary>
+    /// Загальна кількість активних рахунків у банку.
+    /// </summary>
     public int TotalAccountsCount => Accounts.Count;
+
+    /// <summary>
+    /// Сумарний капітал банку, обчислений за допомогою LINQ на основі балансів усіх рахунків.
+    /// </summary>
     public decimal TotalBankCapital => Accounts.Sum(a => a.Balance);
+
+    /// <summary>
+    /// Вказує, чи працює банк у штатному режимі.
+    /// </summary>
     public bool IsOperational { get; private set; } = true;
 
+    /// <summary>
+    /// Індексатор для швидкого отримання рахунку за його номером.
+    /// </summary>
+    /// <param name="accountNumber">Номер банківського рахунку.</param>
+    /// <returns>Знайдений екземпляр <see cref="Account"/> або <c>null</c>.</returns>
     public Account? this[string accountNumber] => FindAccount(accountNumber);
 
+    /// <summary>
+    /// Ініціалізує новий екземпляр банку із заданою назвою та SWIFT-кодом.
+    /// </summary>
+    /// <param name="bankName">Назва банку.</param>
+    /// <param name="swiftCode">SWIFT-код.</param>
     public Bank(string bankName, string swiftCode)
     {
         BankName = bankName ?? "Головний Банк";
         SwiftCode = swiftCode ?? "BANKUA2X";
     }
 
-    // Використання узагальненого результату OperationResult<Account>
+    /// <summary>
+    /// Реєструє новий рахунок у банку з перевіркою унікальності номера через LINQ.
+    /// </summary>
+    /// <param name="account">Екземпляр рахунку для відкриття.</param>
+    /// <returns>Узагальнений результат операції <see cref="OperationResult{Account}"/>.</returns>
     public OperationResult<Account> OpenAccount(Account account)
     {
         try
@@ -39,8 +84,6 @@ public class Bank
                 throw new InvalidOperationException($"Рахунок з номером {account.AccountNumber} вже існує.");
 
             Accounts.Add(account);
-            
-            // Генерація події відкриття рахунку
             AccountOpened?.Invoke(this, account);
 
             return OperationResult<Account>.Success($"Рахунок {account.AccountNumber} успішно відкрито.", account);
@@ -51,17 +94,33 @@ public class Bank
         }
     }
 
-    // Узагальнений метод (Generic Method) для отримання рахунків конкретного типу
+    /// <summary>
+    /// Узагальнений метод фільтрації рахунків за конкретним похідним типом за допомогою LINQ.
+    /// </summary>
+    /// <typeparam name="T">Тип рахунку (похідний від <see cref="Account"/>).</typeparam>
+    /// <returns>Список рахунків вказаного типу <see cref="List{T}"/>.</returns>
     public List<T> GetAccountsOfType<T>() where T : Account
     {
         return Accounts.OfType<T>().ToList();
     }
 
+    /// <summary>
+    /// Виконує пошук рахунків за довільним предикатом за допомогою LINQ.
+    /// </summary>
+    /// <param name="predicate">Умова відбору рахунків.</param>
+    /// <returns>Відфільтрований список рахунків.</returns>
     public List<Account> GetAccountsByCondition(Func<Account, bool> predicate)
     {
         return Accounts.Where(predicate).ToList();
     }
 
+    /// <summary>
+    /// Здійснює переказ коштів між двома рахунками банку з перевіркою балансу та існування рахунків.
+    /// </summary>
+    /// <param name="sourceAccNum">Номер рахунку-відправника.</param>
+    /// <param name="targetAccNum">Номер рахунку-отримувача.</param>
+    /// <param name="amount">Сума переказу.</param>
+    /// <returns>Узагальнений результат переказу <see cref="OperationResult{Decimal}"/>.</returns>
     public OperationResult<decimal> TransferFunds(string sourceAccNum, string targetAccNum, decimal amount)
     {
         try
@@ -75,7 +134,7 @@ public class Bank
             if (source.Withdraw(amount, $"Переказ на рахунок {targetAccNum}"))
             {
                 target.Deposit(amount, $"Переказ від рахунку {sourceAccNum}");
-                
+
                 string info = $"Переказ {amount:F2} UAH з {sourceAccNum} на {targetAccNum} виконано успішно.";
                 FundsTransferred?.Invoke(this, info);
                 return OperationResult<decimal>.Success(info, amount);
@@ -89,6 +148,11 @@ public class Bank
         }
     }
 
+    /// <summary>
+    /// Знаходить рахунок за його номером за допомогою LINQ.
+    /// </summary>
+    /// <param name="accountNumber">Номер рахунку для пошуку.</param>
+    /// <returns>Знайдений рахунок або <c>null</c>.</returns>
     public Account? FindAccount(string accountNumber) =>
         Accounts.FirstOrDefault(a => a.AccountNumber == accountNumber);
 }
