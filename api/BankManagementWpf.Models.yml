@@ -1,0 +1,114 @@
+### YamlMime:ManagedReference
+items:
+- uid: BankManagementWpf.Models
+  commentId: N:BankManagementWpf.Models
+  id: BankManagementWpf.Models
+  children:
+  - BankManagementWpf.Models.Account
+  - BankManagementWpf.Models.INotifiable
+  - BankManagementWpf.Models.ITransactionable
+  - BankManagementWpf.Models.Money
+  - BankManagementWpf.Models.OperationResult`1
+  - BankManagementWpf.Models.SavingsAccount
+  - BankManagementWpf.Models.Transaction
+  - BankManagementWpf.Models.TransactionType
+  langs:
+  - csharp
+  - vb
+  name: BankManagementWpf.Models
+  nameWithType: BankManagementWpf.Models
+  fullName: BankManagementWpf.Models
+  type: Namespace
+  assemblies:
+  - BankManagementWpf
+references:
+- uid: BankManagementWpf.Models.Account
+  commentId: T:BankManagementWpf.Models.Account
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.Account.html
+  name: Account
+  nameWithType: Account
+  fullName: BankManagementWpf.Models.Account
+- uid: BankManagementWpf.Models.INotifiable
+  commentId: T:BankManagementWpf.Models.INotifiable
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.INotifiable.html
+  name: INotifiable
+  nameWithType: INotifiable
+  fullName: BankManagementWpf.Models.INotifiable
+- uid: BankManagementWpf.Models.ITransactionable
+  commentId: T:BankManagementWpf.Models.ITransactionable
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.ITransactionable.html
+  name: ITransactionable
+  nameWithType: ITransactionable
+  fullName: BankManagementWpf.Models.ITransactionable
+- uid: BankManagementWpf.Models.Money
+  commentId: T:BankManagementWpf.Models.Money
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.Money.html
+  name: Money
+  nameWithType: Money
+  fullName: BankManagementWpf.Models.Money
+- uid: BankManagementWpf.Models.OperationResult`1
+  commentId: T:BankManagementWpf.Models.OperationResult`1
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.OperationResult-1.html
+  name: OperationResult<T>
+  nameWithType: OperationResult<T>
+  fullName: BankManagementWpf.Models.OperationResult<T>
+  nameWithType.vb: OperationResult(Of T)
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T)
+  name.vb: OperationResult(Of T)
+  spec.csharp:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: BankManagementWpf.Models.SavingsAccount
+  commentId: T:BankManagementWpf.Models.SavingsAccount
+  href: BankManagementWpf.Models.SavingsAccount.html
+  name: SavingsAccount
+  nameWithType: SavingsAccount
+  fullName: BankManagementWpf.Models.SavingsAccount
+- uid: BankManagementWpf.Models.Transaction
+  commentId: T:BankManagementWpf.Models.Transaction
+  href: BankManagementWpf.Models.Transaction.html
+  name: Transaction
+  nameWithType: Transaction
+  fullName: BankManagementWpf.Models.Transaction
+- uid: BankManagementWpf.Models.TransactionType
+  commentId: T:BankManagementWpf.Models.TransactionType
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.TransactionType.html
+  name: TransactionType
+  nameWithType: TransactionType
+  fullName: BankManagementWpf.Models.TransactionType
+- uid: BankManagementWpf.Models
+  commentId: N:BankManagementWpf.Models
+  name: BankManagementWpf.Models
+  nameWithType: BankManagementWpf.Models
+  fullName: BankManagementWpf.Models
+  spec.csharp:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+  spec.vb:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models

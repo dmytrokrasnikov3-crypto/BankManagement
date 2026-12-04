@@ -6,7 +6,7 @@ using BankManagementWpf.Models;
 namespace BankManagementWpf.Services;
 
 /// <summary>
-/// Сервісний клас управління банком, який інкапсулює колекцію рахунків, LINQ-пошук, міжбанківські перекази та події.
+/// Сервісний клас управління банком, який інкапсулює колекцію рахунів, LINQ-пошук, міжбанківські перекази та події.
 /// </summary>
 public class Bank
 {
@@ -14,6 +14,11 @@ public class Bank
     /// Подія, що виникає після успішного відкриття нового рахунку в банку.
     /// </summary>
     public event EventHandler<Account>? AccountOpened;
+
+    /// <summary>
+    /// Подія, що виникає після успішного закриття (видалення) рахунку в банку.
+    /// </summary>
+    public event EventHandler<string>? AccountClosed;
 
     /// <summary>
     /// Подія, що виникає після успішного переказу коштів між двома рахунками.
@@ -91,6 +96,32 @@ public class Bank
         catch (Exception ex)
         {
             return OperationResult<Account>.Failure(ex.Message);
+        }
+    }
+
+    /// <summary>
+    /// Закриває та видаляє рахунок із банку за умови нульового залишку на балансі.
+    /// </summary>
+    /// <param name="accountNumber">Номер рахунку для видалення.</param>
+    /// <returns>Узагальнений результат операції <see cref="OperationResult{Boolean}"/>.</returns>
+    public OperationResult<bool> CloseAccount(string accountNumber)
+    {
+        try
+        {
+            var account = this[accountNumber] ?? throw new KeyNotFoundException($"Рахунок {accountNumber} не знайдено.");
+
+            if (account.Balance > 0)
+                throw new InvalidOperationException($"Неможливо закрити рахунок {accountNumber}, оскільки на ньому залишилися кошти ({account.Balance:F2} UAH). Спочатку зніміть або перекажіть залишок.");
+
+            Accounts.Remove(account);
+            string info = $"Рахунок {accountNumber} ({account.OwnerName}) успішно закрито.";
+            AccountClosed?.Invoke(this, info);
+
+            return OperationResult<bool>.Success(info, true);
+        }
+        catch (Exception ex)
+        {
+            return OperationResult<bool>.Failure(ex.Message);
         }
     }
 

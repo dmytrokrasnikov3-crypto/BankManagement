@@ -1,0 +1,313 @@
+{
+  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
+  "source_base_path": "C:/Users/dmytr/Desktop/IT/.NET/BankManagementWpf",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.App.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.App.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.App",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.App.yml\" sourcestartlinenumber=\"1\">Головний клас WPF-застосунку, що керує його життєвим циклом та ресурсами.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.MainWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.MainWindow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.MainWindow",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.MainWindow.yml\" sourcestartlinenumber=\"1\">Головне вікно графічного інтерфейсу системи управління банківськими рахунками.\nЗабезпечує взаємодію користувача з рахунками, LINQ-пошук, експорт виписок у файл та перемикання тем оформлення.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Models.Account.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Models.Account.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Models.Account",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Models.Account.yml\" sourcestartlinenumber=\"1\">Базовий абстрактний клас банківського рахунку, що реалізує інтерфейс <xref href=\"BankManagementWpf.Models.ITransactionable\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Models.INotifiable.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Models.INotifiable.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Models.INotifiable",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Models.INotifiable.yml\" sourcestartlinenumber=\"1\">Визначає контракт для сутностей, здатних надсилати текстові сповіщення через механізм подій.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Models.ITransactionable.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Models.ITransactionable.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Models.ITransactionable",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Models.ITransactionable.yml\" sourcestartlinenumber=\"1\">Визначає базовий інтерфейс для фінансових рахунків, що підтримують грошові транзакції та ведення історії.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Models.Money.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Models.Money.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Models.Money",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Models.Money.yml\" sourcestartlinenumber=\"1\">Незмінна структура (значимий тип) для безпечного представлення грошової суми та валюти з підтримкою арифметичних операторів.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Models.OperationResult-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Models.OperationResult-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Models.OperationResult<T>",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Models.OperationResult-1.yml\" sourcestartlinenumber=\"1\">Узагальнений клас-обгортка для повернення результату виконання операції разом із повідомленням та даними типу <code class=\"typeparamref\">T</code>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Models.SavingsAccount.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Models.SavingsAccount.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Models.SavingsAccount",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Models.SavingsAccount.yml\" sourcestartlinenumber=\"1\">Ощадний банківський рахунок із нарахуванням відсотків та підтримкою автокапіталізації.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Models.Transaction.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Models.Transaction.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Models.Transaction",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Models.Transaction.yml\" sourcestartlinenumber=\"1\">Представляє запис про окрему фінансову транзакцію (поповнення, зняття або переказ).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Models.TransactionType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Models.TransactionType.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Models.TransactionType",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Models.TransactionType.yml\" sourcestartlinenumber=\"1\">Перелічення можливих типів банківських фінансових операцій.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Models.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Models.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Models",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Services.Bank.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Services.Bank.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Services.Bank",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Services.Bank.yml\" sourcestartlinenumber=\"1\">Сервісний клас управління банком, який інкапсулює колекцію рахунів, LINQ-пошук, міжбанківські перекази та події.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Services.IRepository-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Services.IRepository-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Services.IRepository<T>",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Services.IRepository-1.yml\" sourcestartlinenumber=\"1\">Узагальнений асинхронний інтерфейс сховища даних, що реалізує патерн Репозиторій та принцип інверсії залежностей (DIP).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Services.JsonAccountRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Services.JsonAccountRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Services.JsonAccountRepository",
+      "Summary": "<p sourcefile=\"api/BankManagementWpf.Services.JsonAccountRepository.yml\" sourcestartlinenumber=\"1\">Реалізація узагальненого репозиторію для асинхронної серіалізації та десеріалізації рахунків у файл формату JSON.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.Services.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.Services.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf.Services",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BankManagementWpf.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BankManagementWpf.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BankManagementWpf",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "articles/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "articles/toc.html"
+        },
+        ".json": {
+          "relative_path": "articles/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

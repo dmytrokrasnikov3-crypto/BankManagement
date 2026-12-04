@@ -1,0 +1,151 @@
+### YamlMime:ManagedReference
+items:
+- uid: BankManagementWpf.Models.INotifiable
+  commentId: T:BankManagementWpf.Models.INotifiable
+  id: INotifiable
+  parent: BankManagementWpf.Models
+  children:
+  - BankManagementWpf.Models.INotifiable.NotificationOccurred
+  langs:
+  - csharp
+  - vb
+  name: INotifiable
+  nameWithType: INotifiable
+  fullName: BankManagementWpf.Models.INotifiable
+  type: Interface
+  source:
+    remote:
+      path: Models/INotifiable.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: INotifiable
+    path: Models/INotifiable.cs
+    startLine: 7
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Визначає контракт для сутностей, здатних надсилати текстові сповіщення через механізм подій.
+  example: []
+  syntax:
+    content: public interface INotifiable
+    content.vb: Public Interface INotifiable
+  derivedClasses:
+  - BankManagementWpf.Models.Account
+  - BankManagementWpf.Models.SavingsAccount
+- uid: BankManagementWpf.Models.INotifiable.NotificationOccurred
+  commentId: E:BankManagementWpf.Models.INotifiable.NotificationOccurred
+  id: NotificationOccurred
+  parent: BankManagementWpf.Models.INotifiable
+  langs:
+  - csharp
+  - vb
+  name: NotificationOccurred
+  nameWithType: INotifiable.NotificationOccurred
+  fullName: BankManagementWpf.Models.INotifiable.NotificationOccurred
+  type: Event
+  source:
+    remote:
+      path: Models/INotifiable.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: NotificationOccurred
+    path: Models/INotifiable.cs
+    startLine: 12
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Подія, що виникає при формуванні нового сповіщення (успішна операція, помилка або попередження).
+  example: []
+  syntax:
+    content: event EventHandler<string>? NotificationOccurred
+    return:
+      type: System.EventHandler{System.String}
+    content.vb: Event NotificationOccurred As EventHandler(Of String)
+references:
+- uid: BankManagementWpf.Models
+  commentId: N:BankManagementWpf.Models
+  name: BankManagementWpf.Models
+  nameWithType: BankManagementWpf.Models
+  fullName: BankManagementWpf.Models
+  spec.csharp:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+  spec.vb:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+- uid: System.EventHandler{System.String}
+  commentId: T:System.EventHandler{System.String}
+  parent: System
+  definition: System.EventHandler`1
+  href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  name: EventHandler<string>
+  nameWithType: EventHandler<string>
+  fullName: System.EventHandler<string>
+  nameWithType.vb: EventHandler(Of String)
+  fullName.vb: System.EventHandler(Of String)
+  name.vb: EventHandler(Of String)
+  spec.csharp:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.EventHandler`1
+  commentId: T:System.EventHandler`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  name: EventHandler<TEventArgs>
+  nameWithType: EventHandler<TEventArgs>
+  fullName: System.EventHandler<TEventArgs>
+  nameWithType.vb: EventHandler(Of TEventArgs)
+  fullName.vb: System.EventHandler(Of TEventArgs)
+  name.vb: EventHandler(Of TEventArgs)
+  spec.csharp:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: <
+  - name: TEventArgs
+  - name: '>'
+  spec.vb:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEventArgs
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

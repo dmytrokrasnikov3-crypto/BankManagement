@@ -1,0 +1,1270 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: BankManagementWpf
+  name: BankManagementWpf
+  href: api/BankManagementWpf.html
+  commentId: N:BankManagementWpf
+  fullName: BankManagementWpf
+  nameWithType: BankManagementWpf
+- uid: BankManagementWpf.App
+  name: App
+  href: api/BankManagementWpf.App.html
+  commentId: T:BankManagementWpf.App
+  fullName: BankManagementWpf.App
+  nameWithType: App
+- uid: BankManagementWpf.App.InitializeComponent
+  name: InitializeComponent()
+  href: api/BankManagementWpf.App.html#BankManagementWpf_App_InitializeComponent
+  commentId: M:BankManagementWpf.App.InitializeComponent
+  fullName: BankManagementWpf.App.InitializeComponent()
+  nameWithType: App.InitializeComponent()
+- uid: BankManagementWpf.App.InitializeComponent*
+  name: InitializeComponent
+  href: api/BankManagementWpf.App.html#BankManagementWpf_App_InitializeComponent_
+  commentId: Overload:BankManagementWpf.App.InitializeComponent
+  isSpec: "True"
+  fullName: BankManagementWpf.App.InitializeComponent
+  nameWithType: App.InitializeComponent
+- uid: BankManagementWpf.App.Main
+  name: Main()
+  href: api/BankManagementWpf.App.html#BankManagementWpf_App_Main
+  commentId: M:BankManagementWpf.App.Main
+  fullName: BankManagementWpf.App.Main()
+  nameWithType: App.Main()
+- uid: BankManagementWpf.App.Main*
+  name: Main
+  href: api/BankManagementWpf.App.html#BankManagementWpf_App_Main_
+  commentId: Overload:BankManagementWpf.App.Main
+  isSpec: "True"
+  fullName: BankManagementWpf.App.Main
+  nameWithType: App.Main
+- uid: BankManagementWpf.MainWindow
+  name: MainWindow
+  href: api/BankManagementWpf.MainWindow.html
+  commentId: T:BankManagementWpf.MainWindow
+  fullName: BankManagementWpf.MainWindow
+  nameWithType: MainWindow
+- uid: BankManagementWpf.MainWindow.#ctor
+  name: MainWindow()
+  href: api/BankManagementWpf.MainWindow.html#BankManagementWpf_MainWindow__ctor
+  commentId: M:BankManagementWpf.MainWindow.#ctor
+  name.vb: New()
+  fullName: BankManagementWpf.MainWindow.MainWindow()
+  fullName.vb: BankManagementWpf.MainWindow.New()
+  nameWithType: MainWindow.MainWindow()
+  nameWithType.vb: MainWindow.New()
+- uid: BankManagementWpf.MainWindow.#ctor*
+  name: MainWindow
+  href: api/BankManagementWpf.MainWindow.html#BankManagementWpf_MainWindow__ctor_
+  commentId: Overload:BankManagementWpf.MainWindow.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BankManagementWpf.MainWindow.MainWindow
+  fullName.vb: BankManagementWpf.MainWindow.New
+  nameWithType: MainWindow.MainWindow
+  nameWithType.vb: MainWindow.New
+- uid: BankManagementWpf.MainWindow.InitializeComponent
+  name: InitializeComponent()
+  href: api/BankManagementWpf.MainWindow.html#BankManagementWpf_MainWindow_InitializeComponent
+  commentId: M:BankManagementWpf.MainWindow.InitializeComponent
+  fullName: BankManagementWpf.MainWindow.InitializeComponent()
+  nameWithType: MainWindow.InitializeComponent()
+- uid: BankManagementWpf.MainWindow.InitializeComponent*
+  name: InitializeComponent
+  href: api/BankManagementWpf.MainWindow.html#BankManagementWpf_MainWindow_InitializeComponent_
+  commentId: Overload:BankManagementWpf.MainWindow.InitializeComponent
+  isSpec: "True"
+  fullName: BankManagementWpf.MainWindow.InitializeComponent
+  nameWithType: MainWindow.InitializeComponent
+- uid: BankManagementWpf.Models
+  name: BankManagementWpf.Models
+  href: api/BankManagementWpf.Models.html
+  commentId: N:BankManagementWpf.Models
+  fullName: BankManagementWpf.Models
+  nameWithType: BankManagementWpf.Models
+- uid: BankManagementWpf.Models.Account
+  name: Account
+  href: api/BankManagementWpf.Models.Account.html
+  commentId: T:BankManagementWpf.Models.Account
+  fullName: BankManagementWpf.Models.Account
+  nameWithType: Account
+- uid: BankManagementWpf.Models.Account.#ctor
+  name: Account()
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account__ctor
+  commentId: M:BankManagementWpf.Models.Account.#ctor
+  name.vb: New()
+  fullName: BankManagementWpf.Models.Account.Account()
+  fullName.vb: BankManagementWpf.Models.Account.New()
+  nameWithType: Account.Account()
+  nameWithType.vb: Account.New()
+- uid: BankManagementWpf.Models.Account.#ctor(System.String,System.String,System.Decimal)
+  name: Account(string, string, decimal)
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account__ctor_System_String_System_String_System_Decimal_
+  commentId: M:BankManagementWpf.Models.Account.#ctor(System.String,System.String,System.Decimal)
+  name.vb: New(String, String, Decimal)
+  fullName: BankManagementWpf.Models.Account.Account(string, string, decimal)
+  fullName.vb: BankManagementWpf.Models.Account.New(String, String, Decimal)
+  nameWithType: Account.Account(string, string, decimal)
+  nameWithType.vb: Account.New(String, String, Decimal)
+- uid: BankManagementWpf.Models.Account.#ctor*
+  name: Account
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account__ctor_
+  commentId: Overload:BankManagementWpf.Models.Account.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BankManagementWpf.Models.Account.Account
+  fullName.vb: BankManagementWpf.Models.Account.New
+  nameWithType: Account.Account
+  nameWithType.vb: Account.New
+- uid: BankManagementWpf.Models.Account.AccountNumber
+  name: AccountNumber
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_AccountNumber
+  commentId: P:BankManagementWpf.Models.Account.AccountNumber
+  fullName: BankManagementWpf.Models.Account.AccountNumber
+  nameWithType: Account.AccountNumber
+- uid: BankManagementWpf.Models.Account.AccountNumber*
+  name: AccountNumber
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_AccountNumber_
+  commentId: Overload:BankManagementWpf.Models.Account.AccountNumber
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.AccountNumber
+  nameWithType: Account.AccountNumber
+- uid: BankManagementWpf.Models.Account.Balance
+  name: Balance
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Balance
+  commentId: P:BankManagementWpf.Models.Account.Balance
+  fullName: BankManagementWpf.Models.Account.Balance
+  nameWithType: Account.Balance
+- uid: BankManagementWpf.Models.Account.Balance*
+  name: Balance
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Balance_
+  commentId: Overload:BankManagementWpf.Models.Account.Balance
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.Balance
+  nameWithType: Account.Balance
+- uid: BankManagementWpf.Models.Account.CreatedAt
+  name: CreatedAt
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_CreatedAt
+  commentId: P:BankManagementWpf.Models.Account.CreatedAt
+  fullName: BankManagementWpf.Models.Account.CreatedAt
+  nameWithType: Account.CreatedAt
+- uid: BankManagementWpf.Models.Account.CreatedAt*
+  name: CreatedAt
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_CreatedAt_
+  commentId: Overload:BankManagementWpf.Models.Account.CreatedAt
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.CreatedAt
+  nameWithType: Account.CreatedAt
+- uid: BankManagementWpf.Models.Account.Deposit(System.Decimal,System.String)
+  name: Deposit(decimal, string)
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Deposit_System_Decimal_System_String_
+  commentId: M:BankManagementWpf.Models.Account.Deposit(System.Decimal,System.String)
+  name.vb: Deposit(Decimal, String)
+  fullName: BankManagementWpf.Models.Account.Deposit(decimal, string)
+  fullName.vb: BankManagementWpf.Models.Account.Deposit(Decimal, String)
+  nameWithType: Account.Deposit(decimal, string)
+  nameWithType.vb: Account.Deposit(Decimal, String)
+- uid: BankManagementWpf.Models.Account.Deposit*
+  name: Deposit
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Deposit_
+  commentId: Overload:BankManagementWpf.Models.Account.Deposit
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.Deposit
+  nameWithType: Account.Deposit
+- uid: BankManagementWpf.Models.Account.GetTransactionHistory
+  name: GetTransactionHistory()
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_GetTransactionHistory
+  commentId: M:BankManagementWpf.Models.Account.GetTransactionHistory
+  fullName: BankManagementWpf.Models.Account.GetTransactionHistory()
+  nameWithType: Account.GetTransactionHistory()
+- uid: BankManagementWpf.Models.Account.GetTransactionHistory*
+  name: GetTransactionHistory
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_GetTransactionHistory_
+  commentId: Overload:BankManagementWpf.Models.Account.GetTransactionHistory
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.GetTransactionHistory
+  nameWithType: Account.GetTransactionHistory
+- uid: BankManagementWpf.Models.Account.Id
+  name: Id
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Id
+  commentId: P:BankManagementWpf.Models.Account.Id
+  fullName: BankManagementWpf.Models.Account.Id
+  nameWithType: Account.Id
+- uid: BankManagementWpf.Models.Account.Id*
+  name: Id
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Id_
+  commentId: Overload:BankManagementWpf.Models.Account.Id
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.Id
+  nameWithType: Account.Id
+- uid: BankManagementWpf.Models.Account.IsActive
+  name: IsActive
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_IsActive
+  commentId: P:BankManagementWpf.Models.Account.IsActive
+  fullName: BankManagementWpf.Models.Account.IsActive
+  nameWithType: Account.IsActive
+- uid: BankManagementWpf.Models.Account.IsActive*
+  name: IsActive
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_IsActive_
+  commentId: Overload:BankManagementWpf.Models.Account.IsActive
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.IsActive
+  nameWithType: Account.IsActive
+- uid: BankManagementWpf.Models.Account.NotificationOccurred
+  name: NotificationOccurred
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_NotificationOccurred
+  commentId: E:BankManagementWpf.Models.Account.NotificationOccurred
+  fullName: BankManagementWpf.Models.Account.NotificationOccurred
+  nameWithType: Account.NotificationOccurred
+- uid: BankManagementWpf.Models.Account.OwnerName
+  name: OwnerName
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_OwnerName
+  commentId: P:BankManagementWpf.Models.Account.OwnerName
+  fullName: BankManagementWpf.Models.Account.OwnerName
+  nameWithType: Account.OwnerName
+- uid: BankManagementWpf.Models.Account.OwnerName*
+  name: OwnerName
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_OwnerName_
+  commentId: Overload:BankManagementWpf.Models.Account.OwnerName
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.OwnerName
+  nameWithType: Account.OwnerName
+- uid: BankManagementWpf.Models.Account.RaiseNotification(System.String)
+  name: RaiseNotification(string)
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_RaiseNotification_System_String_
+  commentId: M:BankManagementWpf.Models.Account.RaiseNotification(System.String)
+  name.vb: RaiseNotification(String)
+  fullName: BankManagementWpf.Models.Account.RaiseNotification(string)
+  fullName.vb: BankManagementWpf.Models.Account.RaiseNotification(String)
+  nameWithType: Account.RaiseNotification(string)
+  nameWithType.vb: Account.RaiseNotification(String)
+- uid: BankManagementWpf.Models.Account.RaiseNotification*
+  name: RaiseNotification
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_RaiseNotification_
+  commentId: Overload:BankManagementWpf.Models.Account.RaiseNotification
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.RaiseNotification
+  nameWithType: Account.RaiseNotification
+- uid: BankManagementWpf.Models.Account.Transactions
+  name: Transactions
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Transactions
+  commentId: P:BankManagementWpf.Models.Account.Transactions
+  fullName: BankManagementWpf.Models.Account.Transactions
+  nameWithType: Account.Transactions
+- uid: BankManagementWpf.Models.Account.Transactions*
+  name: Transactions
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Transactions_
+  commentId: Overload:BankManagementWpf.Models.Account.Transactions
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.Transactions
+  nameWithType: Account.Transactions
+- uid: BankManagementWpf.Models.Account.Withdraw(System.Decimal,System.String)
+  name: Withdraw(decimal, string)
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Withdraw_System_Decimal_System_String_
+  commentId: M:BankManagementWpf.Models.Account.Withdraw(System.Decimal,System.String)
+  name.vb: Withdraw(Decimal, String)
+  fullName: BankManagementWpf.Models.Account.Withdraw(decimal, string)
+  fullName.vb: BankManagementWpf.Models.Account.Withdraw(Decimal, String)
+  nameWithType: Account.Withdraw(decimal, string)
+  nameWithType.vb: Account.Withdraw(Decimal, String)
+- uid: BankManagementWpf.Models.Account.Withdraw*
+  name: Withdraw
+  href: api/BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Withdraw_
+  commentId: Overload:BankManagementWpf.Models.Account.Withdraw
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Account.Withdraw
+  nameWithType: Account.Withdraw
+- uid: BankManagementWpf.Models.INotifiable
+  name: INotifiable
+  href: api/BankManagementWpf.Models.INotifiable.html
+  commentId: T:BankManagementWpf.Models.INotifiable
+  fullName: BankManagementWpf.Models.INotifiable
+  nameWithType: INotifiable
+- uid: BankManagementWpf.Models.INotifiable.NotificationOccurred
+  name: NotificationOccurred
+  href: api/BankManagementWpf.Models.INotifiable.html#BankManagementWpf_Models_INotifiable_NotificationOccurred
+  commentId: E:BankManagementWpf.Models.INotifiable.NotificationOccurred
+  fullName: BankManagementWpf.Models.INotifiable.NotificationOccurred
+  nameWithType: INotifiable.NotificationOccurred
+- uid: BankManagementWpf.Models.ITransactionable
+  name: ITransactionable
+  href: api/BankManagementWpf.Models.ITransactionable.html
+  commentId: T:BankManagementWpf.Models.ITransactionable
+  fullName: BankManagementWpf.Models.ITransactionable
+  nameWithType: ITransactionable
+- uid: BankManagementWpf.Models.ITransactionable.Deposit(System.Decimal,System.String)
+  name: Deposit(decimal, string)
+  href: api/BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Deposit_System_Decimal_System_String_
+  commentId: M:BankManagementWpf.Models.ITransactionable.Deposit(System.Decimal,System.String)
+  name.vb: Deposit(Decimal, String)
+  fullName: BankManagementWpf.Models.ITransactionable.Deposit(decimal, string)
+  fullName.vb: BankManagementWpf.Models.ITransactionable.Deposit(Decimal, String)
+  nameWithType: ITransactionable.Deposit(decimal, string)
+  nameWithType.vb: ITransactionable.Deposit(Decimal, String)
+- uid: BankManagementWpf.Models.ITransactionable.Deposit*
+  name: Deposit
+  href: api/BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Deposit_
+  commentId: Overload:BankManagementWpf.Models.ITransactionable.Deposit
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.ITransactionable.Deposit
+  nameWithType: ITransactionable.Deposit
+- uid: BankManagementWpf.Models.ITransactionable.GetTransactionHistory
+  name: GetTransactionHistory()
+  href: api/BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_GetTransactionHistory
+  commentId: M:BankManagementWpf.Models.ITransactionable.GetTransactionHistory
+  fullName: BankManagementWpf.Models.ITransactionable.GetTransactionHistory()
+  nameWithType: ITransactionable.GetTransactionHistory()
+- uid: BankManagementWpf.Models.ITransactionable.GetTransactionHistory*
+  name: GetTransactionHistory
+  href: api/BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_GetTransactionHistory_
+  commentId: Overload:BankManagementWpf.Models.ITransactionable.GetTransactionHistory
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.ITransactionable.GetTransactionHistory
+  nameWithType: ITransactionable.GetTransactionHistory
+- uid: BankManagementWpf.Models.ITransactionable.Withdraw(System.Decimal,System.String)
+  name: Withdraw(decimal, string)
+  href: api/BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Withdraw_System_Decimal_System_String_
+  commentId: M:BankManagementWpf.Models.ITransactionable.Withdraw(System.Decimal,System.String)
+  name.vb: Withdraw(Decimal, String)
+  fullName: BankManagementWpf.Models.ITransactionable.Withdraw(decimal, string)
+  fullName.vb: BankManagementWpf.Models.ITransactionable.Withdraw(Decimal, String)
+  nameWithType: ITransactionable.Withdraw(decimal, string)
+  nameWithType.vb: ITransactionable.Withdraw(Decimal, String)
+- uid: BankManagementWpf.Models.ITransactionable.Withdraw*
+  name: Withdraw
+  href: api/BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Withdraw_
+  commentId: Overload:BankManagementWpf.Models.ITransactionable.Withdraw
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.ITransactionable.Withdraw
+  nameWithType: ITransactionable.Withdraw
+- uid: BankManagementWpf.Models.Money
+  name: Money
+  href: api/BankManagementWpf.Models.Money.html
+  commentId: T:BankManagementWpf.Models.Money
+  fullName: BankManagementWpf.Models.Money
+  nameWithType: Money
+- uid: BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String)
+  name: Money(decimal, string)
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money__ctor_System_Decimal_System_String_
+  commentId: M:BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String)
+  name.vb: New(Decimal, String)
+  fullName: BankManagementWpf.Models.Money.Money(decimal, string)
+  fullName.vb: BankManagementWpf.Models.Money.New(Decimal, String)
+  nameWithType: Money.Money(decimal, string)
+  nameWithType.vb: Money.New(Decimal, String)
+- uid: BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String,System.DateTime)
+  name: Money(decimal, string, DateTime)
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money__ctor_System_Decimal_System_String_System_DateTime_
+  commentId: M:BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String,System.DateTime)
+  name.vb: New(Decimal, String, Date)
+  fullName: BankManagementWpf.Models.Money.Money(decimal, string, System.DateTime)
+  fullName.vb: BankManagementWpf.Models.Money.New(Decimal, String, Date)
+  nameWithType: Money.Money(decimal, string, DateTime)
+  nameWithType.vb: Money.New(Decimal, String, Date)
+- uid: BankManagementWpf.Models.Money.#ctor*
+  name: Money
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money__ctor_
+  commentId: Overload:BankManagementWpf.Models.Money.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BankManagementWpf.Models.Money.Money
+  fullName.vb: BankManagementWpf.Models.Money.New
+  nameWithType: Money.Money
+  nameWithType.vb: Money.New
+- uid: BankManagementWpf.Models.Money.Amount
+  name: Amount
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_Amount
+  commentId: P:BankManagementWpf.Models.Money.Amount
+  fullName: BankManagementWpf.Models.Money.Amount
+  nameWithType: Money.Amount
+- uid: BankManagementWpf.Models.Money.Amount*
+  name: Amount
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_Amount_
+  commentId: Overload:BankManagementWpf.Models.Money.Amount
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Money.Amount
+  nameWithType: Money.Amount
+- uid: BankManagementWpf.Models.Money.Currency
+  name: Currency
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_Currency
+  commentId: P:BankManagementWpf.Models.Money.Currency
+  fullName: BankManagementWpf.Models.Money.Currency
+  nameWithType: Money.Currency
+- uid: BankManagementWpf.Models.Money.Currency*
+  name: Currency
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_Currency_
+  commentId: Overload:BankManagementWpf.Models.Money.Currency
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Money.Currency
+  nameWithType: Money.Currency
+- uid: BankManagementWpf.Models.Money.DisplayValue
+  name: DisplayValue
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_DisplayValue
+  commentId: P:BankManagementWpf.Models.Money.DisplayValue
+  fullName: BankManagementWpf.Models.Money.DisplayValue
+  nameWithType: Money.DisplayValue
+- uid: BankManagementWpf.Models.Money.DisplayValue*
+  name: DisplayValue
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_DisplayValue_
+  commentId: Overload:BankManagementWpf.Models.Money.DisplayValue
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Money.DisplayValue
+  nameWithType: Money.DisplayValue
+- uid: BankManagementWpf.Models.Money.FormattedDate
+  name: FormattedDate
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_FormattedDate
+  commentId: P:BankManagementWpf.Models.Money.FormattedDate
+  fullName: BankManagementWpf.Models.Money.FormattedDate
+  nameWithType: Money.FormattedDate
+- uid: BankManagementWpf.Models.Money.FormattedDate*
+  name: FormattedDate
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_FormattedDate_
+  commentId: Overload:BankManagementWpf.Models.Money.FormattedDate
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Money.FormattedDate
+  nameWithType: Money.FormattedDate
+- uid: BankManagementWpf.Models.Money.IsZero
+  name: IsZero
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_IsZero
+  commentId: P:BankManagementWpf.Models.Money.IsZero
+  fullName: BankManagementWpf.Models.Money.IsZero
+  nameWithType: Money.IsZero
+- uid: BankManagementWpf.Models.Money.IsZero*
+  name: IsZero
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_IsZero_
+  commentId: Overload:BankManagementWpf.Models.Money.IsZero
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Money.IsZero
+  nameWithType: Money.IsZero
+- uid: BankManagementWpf.Models.Money.ToString
+  name: ToString()
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_ToString
+  commentId: M:BankManagementWpf.Models.Money.ToString
+  fullName: BankManagementWpf.Models.Money.ToString()
+  nameWithType: Money.ToString()
+- uid: BankManagementWpf.Models.Money.ToString*
+  name: ToString
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_ToString_
+  commentId: Overload:BankManagementWpf.Models.Money.ToString
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Money.ToString
+  nameWithType: Money.ToString
+- uid: BankManagementWpf.Models.Money.op_Addition(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  name: operator +(Money, Money)
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_Addition_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+  commentId: M:BankManagementWpf.Models.Money.op_Addition(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  name.vb: +(Money, Money)
+  fullName: BankManagementWpf.Models.Money.operator +(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  fullName.vb: BankManagementWpf.Models.Money.+(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  nameWithType: Money.operator +(Money, Money)
+  nameWithType.vb: Money.+(Money, Money)
+- uid: BankManagementWpf.Models.Money.op_Addition*
+  name: operator +
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_Addition_
+  commentId: Overload:BankManagementWpf.Models.Money.op_Addition
+  isSpec: "True"
+  name.vb: +
+  fullName: BankManagementWpf.Models.Money.operator +
+  fullName.vb: BankManagementWpf.Models.Money.+
+  nameWithType: Money.operator +
+  nameWithType.vb: Money.+
+- uid: BankManagementWpf.Models.Money.op_GreaterThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  name: operator >(Money, Money)
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_GreaterThan_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+  commentId: M:BankManagementWpf.Models.Money.op_GreaterThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  name.vb: '>(Money, Money)'
+  fullName: BankManagementWpf.Models.Money.operator >(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  fullName.vb: BankManagementWpf.Models.Money.>(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  nameWithType: Money.operator >(Money, Money)
+  nameWithType.vb: Money.>(Money, Money)
+- uid: BankManagementWpf.Models.Money.op_GreaterThan*
+  name: operator >
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_GreaterThan_
+  commentId: Overload:BankManagementWpf.Models.Money.op_GreaterThan
+  isSpec: "True"
+  name.vb: '>'
+  fullName: BankManagementWpf.Models.Money.operator >
+  fullName.vb: BankManagementWpf.Models.Money.>
+  nameWithType: Money.operator >
+  nameWithType.vb: Money.>
+- uid: BankManagementWpf.Models.Money.op_LessThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  name: operator <(Money, Money)
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_LessThan_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+  commentId: M:BankManagementWpf.Models.Money.op_LessThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  name.vb: <(Money, Money)
+  fullName: BankManagementWpf.Models.Money.operator <(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  fullName.vb: BankManagementWpf.Models.Money.<(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  nameWithType: Money.operator <(Money, Money)
+  nameWithType.vb: Money.<(Money, Money)
+- uid: BankManagementWpf.Models.Money.op_LessThan*
+  name: operator <
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_LessThan_
+  commentId: Overload:BankManagementWpf.Models.Money.op_LessThan
+  isSpec: "True"
+  name.vb: <
+  fullName: BankManagementWpf.Models.Money.operator <
+  fullName.vb: BankManagementWpf.Models.Money.<
+  nameWithType: Money.operator <
+  nameWithType.vb: Money.<
+- uid: BankManagementWpf.Models.Money.op_Subtraction(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  name: operator -(Money, Money)
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_Subtraction_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+  commentId: M:BankManagementWpf.Models.Money.op_Subtraction(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  name.vb: -(Money, Money)
+  fullName: BankManagementWpf.Models.Money.operator -(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  fullName.vb: BankManagementWpf.Models.Money.-(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  nameWithType: Money.operator -(Money, Money)
+  nameWithType.vb: Money.-(Money, Money)
+- uid: BankManagementWpf.Models.Money.op_Subtraction*
+  name: operator -
+  href: api/BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_Subtraction_
+  commentId: Overload:BankManagementWpf.Models.Money.op_Subtraction
+  isSpec: "True"
+  name.vb: '-'
+  fullName: BankManagementWpf.Models.Money.operator -
+  fullName.vb: BankManagementWpf.Models.Money.-
+  nameWithType: Money.operator -
+  nameWithType.vb: Money.-
+- uid: BankManagementWpf.Models.OperationResult`1
+  name: OperationResult<T>
+  href: api/BankManagementWpf.Models.OperationResult-1.html
+  commentId: T:BankManagementWpf.Models.OperationResult`1
+  name.vb: OperationResult(Of T)
+  fullName: BankManagementWpf.Models.OperationResult<T>
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T)
+  nameWithType: OperationResult<T>
+  nameWithType.vb: OperationResult(Of T)
+- uid: BankManagementWpf.Models.OperationResult`1.#ctor(System.Boolean,System.String,`0)
+  name: OperationResult(bool, string, T?)
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1__ctor_System_Boolean_System_String__0_
+  commentId: M:BankManagementWpf.Models.OperationResult`1.#ctor(System.Boolean,System.String,`0)
+  name.vb: New(Boolean, String, T)
+  fullName: BankManagementWpf.Models.OperationResult<T>.OperationResult(bool, string, T?)
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).New(Boolean, String, T)
+  nameWithType: OperationResult<T>.OperationResult(bool, string, T?)
+  nameWithType.vb: OperationResult(Of T).New(Boolean, String, T)
+- uid: BankManagementWpf.Models.OperationResult`1.#ctor*
+  name: OperationResult
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1__ctor_
+  commentId: Overload:BankManagementWpf.Models.OperationResult`1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BankManagementWpf.Models.OperationResult<T>.OperationResult
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).New
+  nameWithType: OperationResult<T>.OperationResult
+  nameWithType.vb: OperationResult(Of T).New
+- uid: BankManagementWpf.Models.OperationResult`1.Data
+  name: Data
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_Data
+  commentId: P:BankManagementWpf.Models.OperationResult`1.Data
+  fullName: BankManagementWpf.Models.OperationResult<T>.Data
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).Data
+  nameWithType: OperationResult<T>.Data
+  nameWithType.vb: OperationResult(Of T).Data
+- uid: BankManagementWpf.Models.OperationResult`1.Data*
+  name: Data
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_Data_
+  commentId: Overload:BankManagementWpf.Models.OperationResult`1.Data
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.OperationResult<T>.Data
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).Data
+  nameWithType: OperationResult<T>.Data
+  nameWithType.vb: OperationResult(Of T).Data
+- uid: BankManagementWpf.Models.OperationResult`1.Failure(System.String)
+  name: Failure(string)
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_Failure_System_String_
+  commentId: M:BankManagementWpf.Models.OperationResult`1.Failure(System.String)
+  name.vb: Failure(String)
+  fullName: BankManagementWpf.Models.OperationResult<T>.Failure(string)
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).Failure(String)
+  nameWithType: OperationResult<T>.Failure(string)
+  nameWithType.vb: OperationResult(Of T).Failure(String)
+- uid: BankManagementWpf.Models.OperationResult`1.Failure*
+  name: Failure
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_Failure_
+  commentId: Overload:BankManagementWpf.Models.OperationResult`1.Failure
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.OperationResult<T>.Failure
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).Failure
+  nameWithType: OperationResult<T>.Failure
+  nameWithType.vb: OperationResult(Of T).Failure
+- uid: BankManagementWpf.Models.OperationResult`1.IsSuccess
+  name: IsSuccess
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_IsSuccess
+  commentId: P:BankManagementWpf.Models.OperationResult`1.IsSuccess
+  fullName: BankManagementWpf.Models.OperationResult<T>.IsSuccess
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).IsSuccess
+  nameWithType: OperationResult<T>.IsSuccess
+  nameWithType.vb: OperationResult(Of T).IsSuccess
+- uid: BankManagementWpf.Models.OperationResult`1.IsSuccess*
+  name: IsSuccess
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_IsSuccess_
+  commentId: Overload:BankManagementWpf.Models.OperationResult`1.IsSuccess
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.OperationResult<T>.IsSuccess
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).IsSuccess
+  nameWithType: OperationResult<T>.IsSuccess
+  nameWithType.vb: OperationResult(Of T).IsSuccess
+- uid: BankManagementWpf.Models.OperationResult`1.Message
+  name: Message
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_Message
+  commentId: P:BankManagementWpf.Models.OperationResult`1.Message
+  fullName: BankManagementWpf.Models.OperationResult<T>.Message
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).Message
+  nameWithType: OperationResult<T>.Message
+  nameWithType.vb: OperationResult(Of T).Message
+- uid: BankManagementWpf.Models.OperationResult`1.Message*
+  name: Message
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_Message_
+  commentId: Overload:BankManagementWpf.Models.OperationResult`1.Message
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.OperationResult<T>.Message
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).Message
+  nameWithType: OperationResult<T>.Message
+  nameWithType.vb: OperationResult(Of T).Message
+- uid: BankManagementWpf.Models.OperationResult`1.Success(System.String,`0)
+  name: Success(string, T?)
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_Success_System_String__0_
+  commentId: M:BankManagementWpf.Models.OperationResult`1.Success(System.String,`0)
+  name.vb: Success(String, T)
+  fullName: BankManagementWpf.Models.OperationResult<T>.Success(string, T?)
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).Success(String, T)
+  nameWithType: OperationResult<T>.Success(string, T?)
+  nameWithType.vb: OperationResult(Of T).Success(String, T)
+- uid: BankManagementWpf.Models.OperationResult`1.Success*
+  name: Success
+  href: api/BankManagementWpf.Models.OperationResult-1.html#BankManagementWpf_Models_OperationResult_1_Success_
+  commentId: Overload:BankManagementWpf.Models.OperationResult`1.Success
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.OperationResult<T>.Success
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T).Success
+  nameWithType: OperationResult<T>.Success
+  nameWithType.vb: OperationResult(Of T).Success
+- uid: BankManagementWpf.Models.SavingsAccount
+  name: SavingsAccount
+  href: api/BankManagementWpf.Models.SavingsAccount.html
+  commentId: T:BankManagementWpf.Models.SavingsAccount
+  fullName: BankManagementWpf.Models.SavingsAccount
+  nameWithType: SavingsAccount
+- uid: BankManagementWpf.Models.SavingsAccount.#ctor(System.Guid,System.String,System.String,System.Decimal,System.Collections.Generic.List{BankManagementWpf.Models.Transaction},System.DateTime,System.Boolean,System.Decimal,System.DateTime,System.Int32,System.Boolean)
+  name: SavingsAccount(Guid, string, string, decimal, List<Transaction>?, DateTime, bool, decimal, DateTime, int, bool)
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount__ctor_System_Guid_System_String_System_String_System_Decimal_System_Collections_Generic_List_BankManagementWpf_Models_Transaction__System_DateTime_System_Boolean_System_Decimal_System_DateTime_System_Int32_System_Boolean_
+  commentId: M:BankManagementWpf.Models.SavingsAccount.#ctor(System.Guid,System.String,System.String,System.Decimal,System.Collections.Generic.List{BankManagementWpf.Models.Transaction},System.DateTime,System.Boolean,System.Decimal,System.DateTime,System.Int32,System.Boolean)
+  name.vb: New(Guid, String, String, Decimal, List(Of Transaction), Date, Boolean, Decimal, Date, Integer, Boolean)
+  fullName: BankManagementWpf.Models.SavingsAccount.SavingsAccount(System.Guid, string, string, decimal, System.Collections.Generic.List<BankManagementWpf.Models.Transaction>?, System.DateTime, bool, decimal, System.DateTime, int, bool)
+  fullName.vb: BankManagementWpf.Models.SavingsAccount.New(System.Guid, String, String, Decimal, System.Collections.Generic.List(Of BankManagementWpf.Models.Transaction), Date, Boolean, Decimal, Date, Integer, Boolean)
+  nameWithType: SavingsAccount.SavingsAccount(Guid, string, string, decimal, List<Transaction>?, DateTime, bool, decimal, DateTime, int, bool)
+  nameWithType.vb: SavingsAccount.New(Guid, String, String, Decimal, List(Of Transaction), Date, Boolean, Decimal, Date, Integer, Boolean)
+- uid: BankManagementWpf.Models.SavingsAccount.#ctor(System.String,System.String,System.Decimal,System.Decimal)
+  name: SavingsAccount(string, string, decimal, decimal)
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount__ctor_System_String_System_String_System_Decimal_System_Decimal_
+  commentId: M:BankManagementWpf.Models.SavingsAccount.#ctor(System.String,System.String,System.Decimal,System.Decimal)
+  name.vb: New(String, String, Decimal, Decimal)
+  fullName: BankManagementWpf.Models.SavingsAccount.SavingsAccount(string, string, decimal, decimal)
+  fullName.vb: BankManagementWpf.Models.SavingsAccount.New(String, String, Decimal, Decimal)
+  nameWithType: SavingsAccount.SavingsAccount(string, string, decimal, decimal)
+  nameWithType.vb: SavingsAccount.New(String, String, Decimal, Decimal)
+- uid: BankManagementWpf.Models.SavingsAccount.#ctor*
+  name: SavingsAccount
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount__ctor_
+  commentId: Overload:BankManagementWpf.Models.SavingsAccount.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BankManagementWpf.Models.SavingsAccount.SavingsAccount
+  fullName.vb: BankManagementWpf.Models.SavingsAccount.New
+  nameWithType: SavingsAccount.SavingsAccount
+  nameWithType.vb: SavingsAccount.New
+- uid: BankManagementWpf.Models.SavingsAccount.ApplyInterest
+  name: ApplyInterest()
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_ApplyInterest
+  commentId: M:BankManagementWpf.Models.SavingsAccount.ApplyInterest
+  fullName: BankManagementWpf.Models.SavingsAccount.ApplyInterest()
+  nameWithType: SavingsAccount.ApplyInterest()
+- uid: BankManagementWpf.Models.SavingsAccount.ApplyInterest*
+  name: ApplyInterest
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_ApplyInterest_
+  commentId: Overload:BankManagementWpf.Models.SavingsAccount.ApplyInterest
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.SavingsAccount.ApplyInterest
+  nameWithType: SavingsAccount.ApplyInterest
+- uid: BankManagementWpf.Models.SavingsAccount.AutoCapitalizationDays
+  name: AutoCapitalizationDays
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_AutoCapitalizationDays
+  commentId: P:BankManagementWpf.Models.SavingsAccount.AutoCapitalizationDays
+  fullName: BankManagementWpf.Models.SavingsAccount.AutoCapitalizationDays
+  nameWithType: SavingsAccount.AutoCapitalizationDays
+- uid: BankManagementWpf.Models.SavingsAccount.AutoCapitalizationDays*
+  name: AutoCapitalizationDays
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_AutoCapitalizationDays_
+  commentId: Overload:BankManagementWpf.Models.SavingsAccount.AutoCapitalizationDays
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.SavingsAccount.AutoCapitalizationDays
+  nameWithType: SavingsAccount.AutoCapitalizationDays
+- uid: BankManagementWpf.Models.SavingsAccount.InterestRate
+  name: InterestRate
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_InterestRate
+  commentId: P:BankManagementWpf.Models.SavingsAccount.InterestRate
+  fullName: BankManagementWpf.Models.SavingsAccount.InterestRate
+  nameWithType: SavingsAccount.InterestRate
+- uid: BankManagementWpf.Models.SavingsAccount.InterestRate*
+  name: InterestRate
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_InterestRate_
+  commentId: Overload:BankManagementWpf.Models.SavingsAccount.InterestRate
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.SavingsAccount.InterestRate
+  nameWithType: SavingsAccount.InterestRate
+- uid: BankManagementWpf.Models.SavingsAccount.IsLocked
+  name: IsLocked
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_IsLocked
+  commentId: P:BankManagementWpf.Models.SavingsAccount.IsLocked
+  fullName: BankManagementWpf.Models.SavingsAccount.IsLocked
+  nameWithType: SavingsAccount.IsLocked
+- uid: BankManagementWpf.Models.SavingsAccount.IsLocked*
+  name: IsLocked
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_IsLocked_
+  commentId: Overload:BankManagementWpf.Models.SavingsAccount.IsLocked
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.SavingsAccount.IsLocked
+  nameWithType: SavingsAccount.IsLocked
+- uid: BankManagementWpf.Models.SavingsAccount.LastInterestApplied
+  name: LastInterestApplied
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_LastInterestApplied
+  commentId: P:BankManagementWpf.Models.SavingsAccount.LastInterestApplied
+  fullName: BankManagementWpf.Models.SavingsAccount.LastInterestApplied
+  nameWithType: SavingsAccount.LastInterestApplied
+- uid: BankManagementWpf.Models.SavingsAccount.LastInterestApplied*
+  name: LastInterestApplied
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_LastInterestApplied_
+  commentId: Overload:BankManagementWpf.Models.SavingsAccount.LastInterestApplied
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.SavingsAccount.LastInterestApplied
+  nameWithType: SavingsAccount.LastInterestApplied
+- uid: BankManagementWpf.Models.SavingsAccount.Withdraw(System.Decimal,System.String)
+  name: Withdraw(decimal, string)
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_Withdraw_System_Decimal_System_String_
+  commentId: M:BankManagementWpf.Models.SavingsAccount.Withdraw(System.Decimal,System.String)
+  name.vb: Withdraw(Decimal, String)
+  fullName: BankManagementWpf.Models.SavingsAccount.Withdraw(decimal, string)
+  fullName.vb: BankManagementWpf.Models.SavingsAccount.Withdraw(Decimal, String)
+  nameWithType: SavingsAccount.Withdraw(decimal, string)
+  nameWithType.vb: SavingsAccount.Withdraw(Decimal, String)
+- uid: BankManagementWpf.Models.SavingsAccount.Withdraw*
+  name: Withdraw
+  href: api/BankManagementWpf.Models.SavingsAccount.html#BankManagementWpf_Models_SavingsAccount_Withdraw_
+  commentId: Overload:BankManagementWpf.Models.SavingsAccount.Withdraw
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.SavingsAccount.Withdraw
+  nameWithType: SavingsAccount.Withdraw
+- uid: BankManagementWpf.Models.Transaction
+  name: Transaction
+  href: api/BankManagementWpf.Models.Transaction.html
+  commentId: T:BankManagementWpf.Models.Transaction
+  fullName: BankManagementWpf.Models.Transaction
+  nameWithType: Transaction
+- uid: BankManagementWpf.Models.Transaction.#ctor(BankManagementWpf.Models.Money,BankManagementWpf.Models.TransactionType,System.String,System.Boolean)
+  name: Transaction(Money, TransactionType, string, bool)
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction__ctor_BankManagementWpf_Models_Money_BankManagementWpf_Models_TransactionType_System_String_System_Boolean_
+  commentId: M:BankManagementWpf.Models.Transaction.#ctor(BankManagementWpf.Models.Money,BankManagementWpf.Models.TransactionType,System.String,System.Boolean)
+  name.vb: New(Money, TransactionType, String, Boolean)
+  fullName: BankManagementWpf.Models.Transaction.Transaction(BankManagementWpf.Models.Money, BankManagementWpf.Models.TransactionType, string, bool)
+  fullName.vb: BankManagementWpf.Models.Transaction.New(BankManagementWpf.Models.Money, BankManagementWpf.Models.TransactionType, String, Boolean)
+  nameWithType: Transaction.Transaction(Money, TransactionType, string, bool)
+  nameWithType.vb: Transaction.New(Money, TransactionType, String, Boolean)
+- uid: BankManagementWpf.Models.Transaction.#ctor(System.Guid,BankManagementWpf.Models.Money,BankManagementWpf.Models.TransactionType,System.DateTime,System.String,System.Boolean)
+  name: Transaction(Guid, Money, TransactionType, DateTime, string, bool)
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction__ctor_System_Guid_BankManagementWpf_Models_Money_BankManagementWpf_Models_TransactionType_System_DateTime_System_String_System_Boolean_
+  commentId: M:BankManagementWpf.Models.Transaction.#ctor(System.Guid,BankManagementWpf.Models.Money,BankManagementWpf.Models.TransactionType,System.DateTime,System.String,System.Boolean)
+  name.vb: New(Guid, Money, TransactionType, Date, String, Boolean)
+  fullName: BankManagementWpf.Models.Transaction.Transaction(System.Guid, BankManagementWpf.Models.Money, BankManagementWpf.Models.TransactionType, System.DateTime, string, bool)
+  fullName.vb: BankManagementWpf.Models.Transaction.New(System.Guid, BankManagementWpf.Models.Money, BankManagementWpf.Models.TransactionType, Date, String, Boolean)
+  nameWithType: Transaction.Transaction(Guid, Money, TransactionType, DateTime, string, bool)
+  nameWithType.vb: Transaction.New(Guid, Money, TransactionType, Date, String, Boolean)
+- uid: BankManagementWpf.Models.Transaction.#ctor*
+  name: Transaction
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction__ctor_
+  commentId: Overload:BankManagementWpf.Models.Transaction.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BankManagementWpf.Models.Transaction.Transaction
+  fullName.vb: BankManagementWpf.Models.Transaction.New
+  nameWithType: Transaction.Transaction
+  nameWithType.vb: Transaction.New
+- uid: BankManagementWpf.Models.Transaction.Amount
+  name: Amount
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Amount
+  commentId: P:BankManagementWpf.Models.Transaction.Amount
+  fullName: BankManagementWpf.Models.Transaction.Amount
+  nameWithType: Transaction.Amount
+- uid: BankManagementWpf.Models.Transaction.Amount*
+  name: Amount
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Amount_
+  commentId: Overload:BankManagementWpf.Models.Transaction.Amount
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Transaction.Amount
+  nameWithType: Transaction.Amount
+- uid: BankManagementWpf.Models.Transaction.Description
+  name: Description
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Description
+  commentId: P:BankManagementWpf.Models.Transaction.Description
+  fullName: BankManagementWpf.Models.Transaction.Description
+  nameWithType: Transaction.Description
+- uid: BankManagementWpf.Models.Transaction.Description*
+  name: Description
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Description_
+  commentId: Overload:BankManagementWpf.Models.Transaction.Description
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Transaction.Description
+  nameWithType: Transaction.Description
+- uid: BankManagementWpf.Models.Transaction.DisplayColor
+  name: DisplayColor
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_DisplayColor
+  commentId: P:BankManagementWpf.Models.Transaction.DisplayColor
+  fullName: BankManagementWpf.Models.Transaction.DisplayColor
+  nameWithType: Transaction.DisplayColor
+- uid: BankManagementWpf.Models.Transaction.DisplayColor*
+  name: DisplayColor
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_DisplayColor_
+  commentId: Overload:BankManagementWpf.Models.Transaction.DisplayColor
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Transaction.DisplayColor
+  nameWithType: Transaction.DisplayColor
+- uid: BankManagementWpf.Models.Transaction.DisplayValue
+  name: DisplayValue
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_DisplayValue
+  commentId: P:BankManagementWpf.Models.Transaction.DisplayValue
+  fullName: BankManagementWpf.Models.Transaction.DisplayValue
+  nameWithType: Transaction.DisplayValue
+- uid: BankManagementWpf.Models.Transaction.DisplayValue*
+  name: DisplayValue
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_DisplayValue_
+  commentId: Overload:BankManagementWpf.Models.Transaction.DisplayValue
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Transaction.DisplayValue
+  nameWithType: Transaction.DisplayValue
+- uid: BankManagementWpf.Models.Transaction.GetSummary
+  name: GetSummary()
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_GetSummary
+  commentId: M:BankManagementWpf.Models.Transaction.GetSummary
+  fullName: BankManagementWpf.Models.Transaction.GetSummary()
+  nameWithType: Transaction.GetSummary()
+- uid: BankManagementWpf.Models.Transaction.GetSummary*
+  name: GetSummary
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_GetSummary_
+  commentId: Overload:BankManagementWpf.Models.Transaction.GetSummary
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Transaction.GetSummary
+  nameWithType: Transaction.GetSummary
+- uid: BankManagementWpf.Models.Transaction.Id
+  name: Id
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Id
+  commentId: P:BankManagementWpf.Models.Transaction.Id
+  fullName: BankManagementWpf.Models.Transaction.Id
+  nameWithType: Transaction.Id
+- uid: BankManagementWpf.Models.Transaction.Id*
+  name: Id
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Id_
+  commentId: Overload:BankManagementWpf.Models.Transaction.Id
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Transaction.Id
+  nameWithType: Transaction.Id
+- uid: BankManagementWpf.Models.Transaction.IsSuccessful
+  name: IsSuccessful
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_IsSuccessful
+  commentId: P:BankManagementWpf.Models.Transaction.IsSuccessful
+  fullName: BankManagementWpf.Models.Transaction.IsSuccessful
+  nameWithType: Transaction.IsSuccessful
+- uid: BankManagementWpf.Models.Transaction.IsSuccessful*
+  name: IsSuccessful
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_IsSuccessful_
+  commentId: Overload:BankManagementWpf.Models.Transaction.IsSuccessful
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Transaction.IsSuccessful
+  nameWithType: Transaction.IsSuccessful
+- uid: BankManagementWpf.Models.Transaction.Timestamp
+  name: Timestamp
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Timestamp
+  commentId: P:BankManagementWpf.Models.Transaction.Timestamp
+  fullName: BankManagementWpf.Models.Transaction.Timestamp
+  nameWithType: Transaction.Timestamp
+- uid: BankManagementWpf.Models.Transaction.Timestamp*
+  name: Timestamp
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Timestamp_
+  commentId: Overload:BankManagementWpf.Models.Transaction.Timestamp
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Transaction.Timestamp
+  nameWithType: Transaction.Timestamp
+- uid: BankManagementWpf.Models.Transaction.Type
+  name: Type
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Type
+  commentId: P:BankManagementWpf.Models.Transaction.Type
+  fullName: BankManagementWpf.Models.Transaction.Type
+  nameWithType: Transaction.Type
+- uid: BankManagementWpf.Models.Transaction.Type*
+  name: Type
+  href: api/BankManagementWpf.Models.Transaction.html#BankManagementWpf_Models_Transaction_Type_
+  commentId: Overload:BankManagementWpf.Models.Transaction.Type
+  isSpec: "True"
+  fullName: BankManagementWpf.Models.Transaction.Type
+  nameWithType: Transaction.Type
+- uid: BankManagementWpf.Models.TransactionType
+  name: TransactionType
+  href: api/BankManagementWpf.Models.TransactionType.html
+  commentId: T:BankManagementWpf.Models.TransactionType
+  fullName: BankManagementWpf.Models.TransactionType
+  nameWithType: TransactionType
+- uid: BankManagementWpf.Models.TransactionType.Deposit
+  name: Deposit
+  href: api/BankManagementWpf.Models.TransactionType.html#BankManagementWpf_Models_TransactionType_Deposit
+  commentId: F:BankManagementWpf.Models.TransactionType.Deposit
+  fullName: BankManagementWpf.Models.TransactionType.Deposit
+  nameWithType: TransactionType.Deposit
+- uid: BankManagementWpf.Models.TransactionType.Transfer
+  name: Transfer
+  href: api/BankManagementWpf.Models.TransactionType.html#BankManagementWpf_Models_TransactionType_Transfer
+  commentId: F:BankManagementWpf.Models.TransactionType.Transfer
+  fullName: BankManagementWpf.Models.TransactionType.Transfer
+  nameWithType: TransactionType.Transfer
+- uid: BankManagementWpf.Models.TransactionType.Withdrawal
+  name: Withdrawal
+  href: api/BankManagementWpf.Models.TransactionType.html#BankManagementWpf_Models_TransactionType_Withdrawal
+  commentId: F:BankManagementWpf.Models.TransactionType.Withdrawal
+  fullName: BankManagementWpf.Models.TransactionType.Withdrawal
+  nameWithType: TransactionType.Withdrawal
+- uid: BankManagementWpf.Services
+  name: BankManagementWpf.Services
+  href: api/BankManagementWpf.Services.html
+  commentId: N:BankManagementWpf.Services
+  fullName: BankManagementWpf.Services
+  nameWithType: BankManagementWpf.Services
+- uid: BankManagementWpf.Services.Bank
+  name: Bank
+  href: api/BankManagementWpf.Services.Bank.html
+  commentId: T:BankManagementWpf.Services.Bank
+  fullName: BankManagementWpf.Services.Bank
+  nameWithType: Bank
+- uid: BankManagementWpf.Services.Bank.#ctor(System.String,System.String)
+  name: Bank(string, string)
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank__ctor_System_String_System_String_
+  commentId: M:BankManagementWpf.Services.Bank.#ctor(System.String,System.String)
+  name.vb: New(String, String)
+  fullName: BankManagementWpf.Services.Bank.Bank(string, string)
+  fullName.vb: BankManagementWpf.Services.Bank.New(String, String)
+  nameWithType: Bank.Bank(string, string)
+  nameWithType.vb: Bank.New(String, String)
+- uid: BankManagementWpf.Services.Bank.#ctor*
+  name: Bank
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank__ctor_
+  commentId: Overload:BankManagementWpf.Services.Bank.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BankManagementWpf.Services.Bank.Bank
+  fullName.vb: BankManagementWpf.Services.Bank.New
+  nameWithType: Bank.Bank
+  nameWithType.vb: Bank.New
+- uid: BankManagementWpf.Services.Bank.AccountClosed
+  name: AccountClosed
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_AccountClosed
+  commentId: E:BankManagementWpf.Services.Bank.AccountClosed
+  fullName: BankManagementWpf.Services.Bank.AccountClosed
+  nameWithType: Bank.AccountClosed
+- uid: BankManagementWpf.Services.Bank.AccountOpened
+  name: AccountOpened
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_AccountOpened
+  commentId: E:BankManagementWpf.Services.Bank.AccountOpened
+  fullName: BankManagementWpf.Services.Bank.AccountOpened
+  nameWithType: Bank.AccountOpened
+- uid: BankManagementWpf.Services.Bank.Accounts
+  name: Accounts
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_Accounts
+  commentId: P:BankManagementWpf.Services.Bank.Accounts
+  fullName: BankManagementWpf.Services.Bank.Accounts
+  nameWithType: Bank.Accounts
+- uid: BankManagementWpf.Services.Bank.Accounts*
+  name: Accounts
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_Accounts_
+  commentId: Overload:BankManagementWpf.Services.Bank.Accounts
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.Accounts
+  nameWithType: Bank.Accounts
+- uid: BankManagementWpf.Services.Bank.BankName
+  name: BankName
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_BankName
+  commentId: P:BankManagementWpf.Services.Bank.BankName
+  fullName: BankManagementWpf.Services.Bank.BankName
+  nameWithType: Bank.BankName
+- uid: BankManagementWpf.Services.Bank.BankName*
+  name: BankName
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_BankName_
+  commentId: Overload:BankManagementWpf.Services.Bank.BankName
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.BankName
+  nameWithType: Bank.BankName
+- uid: BankManagementWpf.Services.Bank.CloseAccount(System.String)
+  name: CloseAccount(string)
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_CloseAccount_System_String_
+  commentId: M:BankManagementWpf.Services.Bank.CloseAccount(System.String)
+  name.vb: CloseAccount(String)
+  fullName: BankManagementWpf.Services.Bank.CloseAccount(string)
+  fullName.vb: BankManagementWpf.Services.Bank.CloseAccount(String)
+  nameWithType: Bank.CloseAccount(string)
+  nameWithType.vb: Bank.CloseAccount(String)
+- uid: BankManagementWpf.Services.Bank.CloseAccount*
+  name: CloseAccount
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_CloseAccount_
+  commentId: Overload:BankManagementWpf.Services.Bank.CloseAccount
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.CloseAccount
+  nameWithType: Bank.CloseAccount
+- uid: BankManagementWpf.Services.Bank.FindAccount(System.String)
+  name: FindAccount(string)
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_FindAccount_System_String_
+  commentId: M:BankManagementWpf.Services.Bank.FindAccount(System.String)
+  name.vb: FindAccount(String)
+  fullName: BankManagementWpf.Services.Bank.FindAccount(string)
+  fullName.vb: BankManagementWpf.Services.Bank.FindAccount(String)
+  nameWithType: Bank.FindAccount(string)
+  nameWithType.vb: Bank.FindAccount(String)
+- uid: BankManagementWpf.Services.Bank.FindAccount*
+  name: FindAccount
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_FindAccount_
+  commentId: Overload:BankManagementWpf.Services.Bank.FindAccount
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.FindAccount
+  nameWithType: Bank.FindAccount
+- uid: BankManagementWpf.Services.Bank.FundsTransferred
+  name: FundsTransferred
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_FundsTransferred
+  commentId: E:BankManagementWpf.Services.Bank.FundsTransferred
+  fullName: BankManagementWpf.Services.Bank.FundsTransferred
+  nameWithType: Bank.FundsTransferred
+- uid: BankManagementWpf.Services.Bank.GetAccountsByCondition(System.Func{BankManagementWpf.Models.Account,System.Boolean})
+  name: GetAccountsByCondition(Func<Account, bool>)
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_GetAccountsByCondition_System_Func_BankManagementWpf_Models_Account_System_Boolean__
+  commentId: M:BankManagementWpf.Services.Bank.GetAccountsByCondition(System.Func{BankManagementWpf.Models.Account,System.Boolean})
+  name.vb: GetAccountsByCondition(Func(Of Account, Boolean))
+  fullName: BankManagementWpf.Services.Bank.GetAccountsByCondition(System.Func<BankManagementWpf.Models.Account, bool>)
+  fullName.vb: BankManagementWpf.Services.Bank.GetAccountsByCondition(System.Func(Of BankManagementWpf.Models.Account, Boolean))
+  nameWithType: Bank.GetAccountsByCondition(Func<Account, bool>)
+  nameWithType.vb: Bank.GetAccountsByCondition(Func(Of Account, Boolean))
+- uid: BankManagementWpf.Services.Bank.GetAccountsByCondition*
+  name: GetAccountsByCondition
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_GetAccountsByCondition_
+  commentId: Overload:BankManagementWpf.Services.Bank.GetAccountsByCondition
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.GetAccountsByCondition
+  nameWithType: Bank.GetAccountsByCondition
+- uid: BankManagementWpf.Services.Bank.GetAccountsOfType*
+  name: GetAccountsOfType
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_GetAccountsOfType_
+  commentId: Overload:BankManagementWpf.Services.Bank.GetAccountsOfType
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.GetAccountsOfType
+  nameWithType: Bank.GetAccountsOfType
+- uid: BankManagementWpf.Services.Bank.GetAccountsOfType``1
+  name: GetAccountsOfType<T>()
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_GetAccountsOfType__1
+  commentId: M:BankManagementWpf.Services.Bank.GetAccountsOfType``1
+  name.vb: GetAccountsOfType(Of T)()
+  fullName: BankManagementWpf.Services.Bank.GetAccountsOfType<T>()
+  fullName.vb: BankManagementWpf.Services.Bank.GetAccountsOfType(Of T)()
+  nameWithType: Bank.GetAccountsOfType<T>()
+  nameWithType.vb: Bank.GetAccountsOfType(Of T)()
+- uid: BankManagementWpf.Services.Bank.IsOperational
+  name: IsOperational
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_IsOperational
+  commentId: P:BankManagementWpf.Services.Bank.IsOperational
+  fullName: BankManagementWpf.Services.Bank.IsOperational
+  nameWithType: Bank.IsOperational
+- uid: BankManagementWpf.Services.Bank.IsOperational*
+  name: IsOperational
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_IsOperational_
+  commentId: Overload:BankManagementWpf.Services.Bank.IsOperational
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.IsOperational
+  nameWithType: Bank.IsOperational
+- uid: BankManagementWpf.Services.Bank.Item(System.String)
+  name: this[string]
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_Item_System_String_
+  commentId: P:BankManagementWpf.Services.Bank.Item(System.String)
+  name.vb: this[](String)
+  fullName: BankManagementWpf.Services.Bank.this[string]
+  fullName.vb: BankManagementWpf.Services.Bank.this[](String)
+  nameWithType: Bank.this[string]
+  nameWithType.vb: Bank.this[](String)
+- uid: BankManagementWpf.Services.Bank.Item*
+  name: this
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_Item_
+  commentId: Overload:BankManagementWpf.Services.Bank.Item
+  isSpec: "True"
+  name.vb: this[]
+  fullName: BankManagementWpf.Services.Bank.this
+  fullName.vb: BankManagementWpf.Services.Bank.this[]
+  nameWithType: Bank.this
+  nameWithType.vb: Bank.this[]
+- uid: BankManagementWpf.Services.Bank.OpenAccount(BankManagementWpf.Models.Account)
+  name: OpenAccount(Account)
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_OpenAccount_BankManagementWpf_Models_Account_
+  commentId: M:BankManagementWpf.Services.Bank.OpenAccount(BankManagementWpf.Models.Account)
+  fullName: BankManagementWpf.Services.Bank.OpenAccount(BankManagementWpf.Models.Account)
+  nameWithType: Bank.OpenAccount(Account)
+- uid: BankManagementWpf.Services.Bank.OpenAccount*
+  name: OpenAccount
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_OpenAccount_
+  commentId: Overload:BankManagementWpf.Services.Bank.OpenAccount
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.OpenAccount
+  nameWithType: Bank.OpenAccount
+- uid: BankManagementWpf.Services.Bank.SwiftCode
+  name: SwiftCode
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_SwiftCode
+  commentId: P:BankManagementWpf.Services.Bank.SwiftCode
+  fullName: BankManagementWpf.Services.Bank.SwiftCode
+  nameWithType: Bank.SwiftCode
+- uid: BankManagementWpf.Services.Bank.SwiftCode*
+  name: SwiftCode
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_SwiftCode_
+  commentId: Overload:BankManagementWpf.Services.Bank.SwiftCode
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.SwiftCode
+  nameWithType: Bank.SwiftCode
+- uid: BankManagementWpf.Services.Bank.TotalAccountsCount
+  name: TotalAccountsCount
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_TotalAccountsCount
+  commentId: P:BankManagementWpf.Services.Bank.TotalAccountsCount
+  fullName: BankManagementWpf.Services.Bank.TotalAccountsCount
+  nameWithType: Bank.TotalAccountsCount
+- uid: BankManagementWpf.Services.Bank.TotalAccountsCount*
+  name: TotalAccountsCount
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_TotalAccountsCount_
+  commentId: Overload:BankManagementWpf.Services.Bank.TotalAccountsCount
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.TotalAccountsCount
+  nameWithType: Bank.TotalAccountsCount
+- uid: BankManagementWpf.Services.Bank.TotalBankCapital
+  name: TotalBankCapital
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_TotalBankCapital
+  commentId: P:BankManagementWpf.Services.Bank.TotalBankCapital
+  fullName: BankManagementWpf.Services.Bank.TotalBankCapital
+  nameWithType: Bank.TotalBankCapital
+- uid: BankManagementWpf.Services.Bank.TotalBankCapital*
+  name: TotalBankCapital
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_TotalBankCapital_
+  commentId: Overload:BankManagementWpf.Services.Bank.TotalBankCapital
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.TotalBankCapital
+  nameWithType: Bank.TotalBankCapital
+- uid: BankManagementWpf.Services.Bank.TransferFunds(System.String,System.String,System.Decimal)
+  name: TransferFunds(string, string, decimal)
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_TransferFunds_System_String_System_String_System_Decimal_
+  commentId: M:BankManagementWpf.Services.Bank.TransferFunds(System.String,System.String,System.Decimal)
+  name.vb: TransferFunds(String, String, Decimal)
+  fullName: BankManagementWpf.Services.Bank.TransferFunds(string, string, decimal)
+  fullName.vb: BankManagementWpf.Services.Bank.TransferFunds(String, String, Decimal)
+  nameWithType: Bank.TransferFunds(string, string, decimal)
+  nameWithType.vb: Bank.TransferFunds(String, String, Decimal)
+- uid: BankManagementWpf.Services.Bank.TransferFunds*
+  name: TransferFunds
+  href: api/BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_TransferFunds_
+  commentId: Overload:BankManagementWpf.Services.Bank.TransferFunds
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.Bank.TransferFunds
+  nameWithType: Bank.TransferFunds
+- uid: BankManagementWpf.Services.IRepository`1
+  name: IRepository<T>
+  href: api/BankManagementWpf.Services.IRepository-1.html
+  commentId: T:BankManagementWpf.Services.IRepository`1
+  name.vb: IRepository(Of T)
+  fullName: BankManagementWpf.Services.IRepository<T>
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T)
+  nameWithType: IRepository<T>
+  nameWithType.vb: IRepository(Of T)
+- uid: BankManagementWpf.Services.IRepository`1.LoadAllAsync
+  name: LoadAllAsync()
+  href: api/BankManagementWpf.Services.IRepository-1.html#BankManagementWpf_Services_IRepository_1_LoadAllAsync
+  commentId: M:BankManagementWpf.Services.IRepository`1.LoadAllAsync
+  fullName: BankManagementWpf.Services.IRepository<T>.LoadAllAsync()
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T).LoadAllAsync()
+  nameWithType: IRepository<T>.LoadAllAsync()
+  nameWithType.vb: IRepository(Of T).LoadAllAsync()
+- uid: BankManagementWpf.Services.IRepository`1.LoadAllAsync*
+  name: LoadAllAsync
+  href: api/BankManagementWpf.Services.IRepository-1.html#BankManagementWpf_Services_IRepository_1_LoadAllAsync_
+  commentId: Overload:BankManagementWpf.Services.IRepository`1.LoadAllAsync
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.IRepository<T>.LoadAllAsync
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T).LoadAllAsync
+  nameWithType: IRepository<T>.LoadAllAsync
+  nameWithType.vb: IRepository(Of T).LoadAllAsync
+- uid: BankManagementWpf.Services.IRepository`1.SaveAllAsync(System.Collections.Generic.IEnumerable{`0})
+  name: SaveAllAsync(IEnumerable<T>)
+  href: api/BankManagementWpf.Services.IRepository-1.html#BankManagementWpf_Services_IRepository_1_SaveAllAsync_System_Collections_Generic_IEnumerable__0__
+  commentId: M:BankManagementWpf.Services.IRepository`1.SaveAllAsync(System.Collections.Generic.IEnumerable{`0})
+  name.vb: SaveAllAsync(IEnumerable(Of T))
+  fullName: BankManagementWpf.Services.IRepository<T>.SaveAllAsync(System.Collections.Generic.IEnumerable<T>)
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T).SaveAllAsync(System.Collections.Generic.IEnumerable(Of T))
+  nameWithType: IRepository<T>.SaveAllAsync(IEnumerable<T>)
+  nameWithType.vb: IRepository(Of T).SaveAllAsync(IEnumerable(Of T))
+- uid: BankManagementWpf.Services.IRepository`1.SaveAllAsync*
+  name: SaveAllAsync
+  href: api/BankManagementWpf.Services.IRepository-1.html#BankManagementWpf_Services_IRepository_1_SaveAllAsync_
+  commentId: Overload:BankManagementWpf.Services.IRepository`1.SaveAllAsync
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.IRepository<T>.SaveAllAsync
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T).SaveAllAsync
+  nameWithType: IRepository<T>.SaveAllAsync
+  nameWithType.vb: IRepository(Of T).SaveAllAsync
+- uid: BankManagementWpf.Services.JsonAccountRepository
+  name: JsonAccountRepository
+  href: api/BankManagementWpf.Services.JsonAccountRepository.html
+  commentId: T:BankManagementWpf.Services.JsonAccountRepository
+  fullName: BankManagementWpf.Services.JsonAccountRepository
+  nameWithType: JsonAccountRepository
+- uid: BankManagementWpf.Services.JsonAccountRepository.#ctor(System.String)
+  name: JsonAccountRepository(string)
+  href: api/BankManagementWpf.Services.JsonAccountRepository.html#BankManagementWpf_Services_JsonAccountRepository__ctor_System_String_
+  commentId: M:BankManagementWpf.Services.JsonAccountRepository.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BankManagementWpf.Services.JsonAccountRepository.JsonAccountRepository(string)
+  fullName.vb: BankManagementWpf.Services.JsonAccountRepository.New(String)
+  nameWithType: JsonAccountRepository.JsonAccountRepository(string)
+  nameWithType.vb: JsonAccountRepository.New(String)
+- uid: BankManagementWpf.Services.JsonAccountRepository.#ctor*
+  name: JsonAccountRepository
+  href: api/BankManagementWpf.Services.JsonAccountRepository.html#BankManagementWpf_Services_JsonAccountRepository__ctor_
+  commentId: Overload:BankManagementWpf.Services.JsonAccountRepository.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BankManagementWpf.Services.JsonAccountRepository.JsonAccountRepository
+  fullName.vb: BankManagementWpf.Services.JsonAccountRepository.New
+  nameWithType: JsonAccountRepository.JsonAccountRepository
+  nameWithType.vb: JsonAccountRepository.New
+- uid: BankManagementWpf.Services.JsonAccountRepository.LoadAllAsync
+  name: LoadAllAsync()
+  href: api/BankManagementWpf.Services.JsonAccountRepository.html#BankManagementWpf_Services_JsonAccountRepository_LoadAllAsync
+  commentId: M:BankManagementWpf.Services.JsonAccountRepository.LoadAllAsync
+  fullName: BankManagementWpf.Services.JsonAccountRepository.LoadAllAsync()
+  nameWithType: JsonAccountRepository.LoadAllAsync()
+- uid: BankManagementWpf.Services.JsonAccountRepository.LoadAllAsync*
+  name: LoadAllAsync
+  href: api/BankManagementWpf.Services.JsonAccountRepository.html#BankManagementWpf_Services_JsonAccountRepository_LoadAllAsync_
+  commentId: Overload:BankManagementWpf.Services.JsonAccountRepository.LoadAllAsync
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.JsonAccountRepository.LoadAllAsync
+  nameWithType: JsonAccountRepository.LoadAllAsync
+- uid: BankManagementWpf.Services.JsonAccountRepository.SaveAllAsync(System.Collections.Generic.IEnumerable{BankManagementWpf.Models.Account})
+  name: SaveAllAsync(IEnumerable<Account>)
+  href: api/BankManagementWpf.Services.JsonAccountRepository.html#BankManagementWpf_Services_JsonAccountRepository_SaveAllAsync_System_Collections_Generic_IEnumerable_BankManagementWpf_Models_Account__
+  commentId: M:BankManagementWpf.Services.JsonAccountRepository.SaveAllAsync(System.Collections.Generic.IEnumerable{BankManagementWpf.Models.Account})
+  name.vb: SaveAllAsync(IEnumerable(Of Account))
+  fullName: BankManagementWpf.Services.JsonAccountRepository.SaveAllAsync(System.Collections.Generic.IEnumerable<BankManagementWpf.Models.Account>)
+  fullName.vb: BankManagementWpf.Services.JsonAccountRepository.SaveAllAsync(System.Collections.Generic.IEnumerable(Of BankManagementWpf.Models.Account))
+  nameWithType: JsonAccountRepository.SaveAllAsync(IEnumerable<Account>)
+  nameWithType.vb: JsonAccountRepository.SaveAllAsync(IEnumerable(Of Account))
+- uid: BankManagementWpf.Services.JsonAccountRepository.SaveAllAsync*
+  name: SaveAllAsync
+  href: api/BankManagementWpf.Services.JsonAccountRepository.html#BankManagementWpf_Services_JsonAccountRepository_SaveAllAsync_
+  commentId: Overload:BankManagementWpf.Services.JsonAccountRepository.SaveAllAsync
+  isSpec: "True"
+  fullName: BankManagementWpf.Services.JsonAccountRepository.SaveAllAsync
+  nameWithType: JsonAccountRepository.SaveAllAsync

@@ -41,6 +41,7 @@ public partial class MainWindow : Window
 
         // Підписка на події банку
         _bank.AccountOpened += (s, acc) => RefreshAccountsList();
+        _bank.AccountClosed += (s, msg) => RefreshAccountsList();
         _bank.FundsTransferred += (s, msg) =>
             MessageBox.Show(msg, "Міжбанківський переказ", MessageBoxButton.OK, MessageBoxImage.Information);
 
@@ -68,8 +69,8 @@ public partial class MainWindow : Window
 
         if (savedAccounts.Count == 0)
         {
-            var acc1 = new SavingsAccount("UA111222333", "Дмитро Красніков", 1000m, 5.0m, 200m);
-            var acc2 = new SavingsAccount("UA444555666", "Леола Бершанська", 500m, 3.5m, 100m);
+            var acc1 = new SavingsAccount("UA111222333", "Дмитро Красніков", 1000m, 5.0m);
+            var acc2 = new SavingsAccount("UA444555666", "Леола Бершанська", 500m, 3.5m);
 
             SubscribeToAccountEvents(acc1);
             SubscribeToAccountEvents(acc2);
@@ -114,7 +115,15 @@ public partial class MainWindow : Window
         TotalCapitalText.Text = $" | Капітал банку: {_bank.TotalBankCapital:F2} UAH";
 
         if (listToShow.Count > 0)
+        {
             AccountsListBox.SelectedIndex = 0;
+        }
+        else
+        {
+            AccountDetailsTitleText.Text = "Оберіть або створіть рахунок";
+            BalanceText.Text = "Баланс: 0.00 UAH";
+            TransactionsListBox.ItemsSource = null;
+        }
     }
 
     /// <summary>
@@ -312,7 +321,7 @@ public partial class MainWindow : Window
                 return;
             }
 
-            var newAccount = new SavingsAccount(accNumber, owner, initialBalance, 4.5m, 100m);
+            var newAccount = new SavingsAccount(accNumber, owner, initialBalance, 4.5m);
             SubscribeToAccountEvents(newAccount);
 
             var result = _bank.OpenAccount(newAccount);
@@ -334,6 +343,47 @@ public partial class MainWindow : Window
         catch (Exception ex)
         {
             MessageBox.Show($"Помилка створення рахунку: {ex.Message}", "Помилка", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    }
+
+    /// <summary>
+    /// Закриває та видаляє поточний вибраний рахунок після підтвердження користувачем та зберігає зміни у JSON-сховище.
+    /// </summary>
+    /// <param name="sender">Кнопка видалення рахунку.</param>
+    /// <param name="e">Аргументи події натискання.</param>
+    private async void DeleteAccountButton_Click(object sender, RoutedEventArgs e)
+    {
+        try
+        {
+            if (AccountsListBox.SelectedItem is not Account selectedAccount)
+            {
+                MessageBox.Show("Спочатку оберіть рахунок зі списку!", "Увага", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            var confirm = MessageBox.Show(
+                $"Ви дійсно хочете закрити та видалити рахунок {selectedAccount.AccountNumber} ({selectedAccount.OwnerName})?",
+                "Підтвердження видалення",
+                MessageBoxButton.YesNo,
+                MessageBoxImage.Question);
+
+            if (confirm != MessageBoxResult.Yes)
+                return;
+
+            var result = _bank.CloseAccount(selectedAccount.AccountNumber);
+            if (result.IsSuccess)
+            {
+                await _repository.SaveAllAsync(_bank.Accounts);
+                MessageBox.Show(result.Message, "Рахунок закрито", MessageBoxButton.OK, MessageBoxImage.Information);
+            }
+            else
+            {
+                MessageBox.Show(result.Message, "Неможливо видалити рахунок", MessageBoxButton.OK, MessageBoxImage.Warning);
+            }
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show($"Помилка видалення рахунку: {ex.Message}", "Помилка", MessageBoxButton.OK, MessageBoxImage.Error);
         }
     }
 

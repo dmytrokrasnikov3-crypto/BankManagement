@@ -1,0 +1,410 @@
+### YamlMime:ManagedReference
+items:
+- uid: BankManagementWpf.Services.IRepository`1
+  commentId: T:BankManagementWpf.Services.IRepository`1
+  id: IRepository`1
+  parent: BankManagementWpf.Services
+  children:
+  - BankManagementWpf.Services.IRepository`1.LoadAllAsync
+  - BankManagementWpf.Services.IRepository`1.SaveAllAsync(System.Collections.Generic.IEnumerable{`0})
+  langs:
+  - csharp
+  - vb
+  name: IRepository<T>
+  nameWithType: IRepository<T>
+  fullName: BankManagementWpf.Services.IRepository<T>
+  type: Interface
+  source:
+    remote:
+      path: Services/IRepository.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: IRepository
+    path: Services/IRepository.cs
+    startLine: 9
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Узагальнений асинхронний інтерфейс сховища даних, що реалізує патерн Репозиторій та принцип інверсії залежностей (DIP).
+  example: []
+  syntax:
+    content: 'public interface IRepository<T> where T : class'
+    typeParameters:
+    - id: T
+      description: Тип сутності, що зберігається у репозиторії.
+    content.vb: Public Interface IRepository(Of T As Class)
+  derivedClasses:
+  - BankManagementWpf.Services.JsonAccountRepository
+  nameWithType.vb: IRepository(Of T)
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T)
+  name.vb: IRepository(Of T)
+- uid: BankManagementWpf.Services.IRepository`1.LoadAllAsync
+  commentId: M:BankManagementWpf.Services.IRepository`1.LoadAllAsync
+  id: LoadAllAsync
+  parent: BankManagementWpf.Services.IRepository`1
+  langs:
+  - csharp
+  - vb
+  name: LoadAllAsync()
+  nameWithType: IRepository<T>.LoadAllAsync()
+  fullName: BankManagementWpf.Services.IRepository<T>.LoadAllAsync()
+  type: Method
+  source:
+    remote:
+      path: Services/IRepository.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: LoadAllAsync
+    path: Services/IRepository.cs
+    startLine: 15
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Асинхронно завантажує всі сутності зі сховища.
+  example: []
+  syntax:
+    content: Task<List<T>> LoadAllAsync()
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.List{{T}}}
+      description: Завдання, що повертає список сутностей <xref href="System.Collections.Generic.List%601" data-throw-if-not-resolved="false"></xref>.
+    content.vb: Function LoadAllAsync() As Task(Of List(Of T))
+  overload: BankManagementWpf.Services.IRepository`1.LoadAllAsync*
+  nameWithType.vb: IRepository(Of T).LoadAllAsync()
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T).LoadAllAsync()
+- uid: BankManagementWpf.Services.IRepository`1.SaveAllAsync(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:BankManagementWpf.Services.IRepository`1.SaveAllAsync(System.Collections.Generic.IEnumerable{`0})
+  id: SaveAllAsync(System.Collections.Generic.IEnumerable{`0})
+  parent: BankManagementWpf.Services.IRepository`1
+  langs:
+  - csharp
+  - vb
+  name: SaveAllAsync(IEnumerable<T>)
+  nameWithType: IRepository<T>.SaveAllAsync(IEnumerable<T>)
+  fullName: BankManagementWpf.Services.IRepository<T>.SaveAllAsync(System.Collections.Generic.IEnumerable<T>)
+  type: Method
+  source:
+    remote:
+      path: Services/IRepository.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: SaveAllAsync
+    path: Services/IRepository.cs
+    startLine: 22
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Асинхронно зберігає передану колекцію сутностей у сховище.
+  example: []
+  syntax:
+    content: Task<bool> SaveAllAsync(IEnumerable<T> items)
+    parameters:
+    - id: items
+      type: System.Collections.Generic.IEnumerable{{T}}
+      description: Колекція сутностей для збереження.
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+      description: Завдання, що повертає <code>true</code> у разі успішного збереження.
+    content.vb: Function SaveAllAsync(items As IEnumerable(Of T)) As Task(Of Boolean)
+  overload: BankManagementWpf.Services.IRepository`1.SaveAllAsync*
+  nameWithType.vb: IRepository(Of T).SaveAllAsync(IEnumerable(Of T))
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T).SaveAllAsync(System.Collections.Generic.IEnumerable(Of T))
+  name.vb: SaveAllAsync(IEnumerable(Of T))
+references:
+- uid: BankManagementWpf.Services
+  commentId: N:BankManagementWpf.Services
+  name: BankManagementWpf.Services
+  nameWithType: BankManagementWpf.Services
+  fullName: BankManagementWpf.Services
+  spec.csharp:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Services
+    name: Services
+  spec.vb:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Services
+    name: Services
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: BankManagementWpf.Services.IRepository`1.LoadAllAsync*
+  commentId: Overload:BankManagementWpf.Services.IRepository`1.LoadAllAsync
+  href: BankManagementWpf.Services.IRepository-1.html#BankManagementWpf_Services_IRepository_1_LoadAllAsync
+  name: LoadAllAsync
+  nameWithType: IRepository<T>.LoadAllAsync
+  fullName: BankManagementWpf.Services.IRepository<T>.LoadAllAsync
+  nameWithType.vb: IRepository(Of T).LoadAllAsync
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T).LoadAllAsync
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.List{{T}}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.List{`0}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<List<T>>
+  nameWithType: Task<List<T>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.List<T>>
+  nameWithType.vb: Task(Of List(Of T))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.List(Of T))
+  name.vb: Task(Of List(Of T))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: BankManagementWpf.Services.IRepository`1.SaveAllAsync*
+  commentId: Overload:BankManagementWpf.Services.IRepository`1.SaveAllAsync
+  href: BankManagementWpf.Services.IRepository-1.html#BankManagementWpf_Services_IRepository_1_SaveAllAsync_System_Collections_Generic_IEnumerable__0__
+  name: SaveAllAsync
+  nameWithType: IRepository<T>.SaveAllAsync
+  fullName: BankManagementWpf.Services.IRepository<T>.SaveAllAsync
+  nameWithType.vb: IRepository(Of T).SaveAllAsync
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T).SaveAllAsync
+- uid: System.Collections.Generic.IEnumerable{{T}}
+  commentId: T:System.Collections.Generic.IEnumerable{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Threading.Tasks.Task{System.Boolean}
+  commentId: T:System.Threading.Tasks.Task{System.Boolean}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<bool>
+  nameWithType: Task<bool>
+  fullName: System.Threading.Tasks.Task<bool>
+  nameWithType.vb: Task(Of Boolean)
+  fullName.vb: System.Threading.Tasks.Task(Of Boolean)
+  name.vb: Task(Of Boolean)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic

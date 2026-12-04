@@ -1,0 +1,925 @@
+### YamlMime:ManagedReference
+items:
+- uid: BankManagementWpf.Models.Money
+  commentId: T:BankManagementWpf.Models.Money
+  id: Money
+  parent: BankManagementWpf.Models
+  children:
+  - BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String)
+  - BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String,System.DateTime)
+  - BankManagementWpf.Models.Money.Amount
+  - BankManagementWpf.Models.Money.Currency
+  - BankManagementWpf.Models.Money.DisplayValue
+  - BankManagementWpf.Models.Money.FormattedDate
+  - BankManagementWpf.Models.Money.IsZero
+  - BankManagementWpf.Models.Money.ToString
+  - BankManagementWpf.Models.Money.op_Addition(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  - BankManagementWpf.Models.Money.op_GreaterThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  - BankManagementWpf.Models.Money.op_LessThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  - BankManagementWpf.Models.Money.op_Subtraction(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  langs:
+  - csharp
+  - vb
+  name: Money
+  nameWithType: Money
+  fullName: BankManagementWpf.Models.Money
+  type: Struct
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Money
+    path: Models/Money.cs
+    startLine: 8
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Незмінна структура (значимий тип) для безпечного представлення грошової суми та валюти з підтримкою арифметичних операторів.
+  example: []
+  syntax:
+    content: public struct Money
+    content.vb: Public Structure Money
+  inheritedMembers:
+  - System.ValueType.Equals(System.Object)
+  - System.ValueType.GetHashCode
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: BankManagementWpf.Models.Money.Amount
+  commentId: P:BankManagementWpf.Models.Money.Amount
+  id: Amount
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: Amount
+  nameWithType: Money.Amount
+  fullName: BankManagementWpf.Models.Money.Amount
+  type: Property
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Amount
+    path: Models/Money.cs
+    startLine: 13
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Отримує числове значення грошової суми.
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public readonly decimal Amount { get; }
+    parameters: []
+    return:
+      type: System.Decimal
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property Amount As Decimal
+  overload: BankManagementWpf.Models.Money.Amount*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Money.Currency
+  commentId: P:BankManagementWpf.Models.Money.Currency
+  id: Currency
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: Currency
+  nameWithType: Money.Currency
+  fullName: BankManagementWpf.Models.Money.Currency
+  type: Property
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Currency
+    path: Models/Money.cs
+    startLine: 19
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Отримує міжнародний код валюти (за замовчуванням UAH).
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public readonly string Currency { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property Currency As String
+  overload: BankManagementWpf.Models.Money.Currency*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Money.FormattedDate
+  commentId: P:BankManagementWpf.Models.Money.FormattedDate
+  id: FormattedDate
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: FormattedDate
+  nameWithType: Money.FormattedDate
+  fullName: BankManagementWpf.Models.Money.FormattedDate
+  type: Property
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: FormattedDate
+    path: Models/Money.cs
+    startLine: 25
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Отримує дату та час створення екземпляра грошової суми.
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public readonly DateTime FormattedDate { get; }
+    parameters: []
+    return:
+      type: System.DateTime
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property FormattedDate As Date
+  overload: BankManagementWpf.Models.Money.FormattedDate*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Money.IsZero
+  commentId: P:BankManagementWpf.Models.Money.IsZero
+  id: IsZero
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: IsZero
+  nameWithType: Money.IsZero
+  fullName: BankManagementWpf.Models.Money.IsZero
+  type: Property
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: IsZero
+    path: Models/Money.cs
+    startLine: 31
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Показує, чи дорівнює грошова сума нулю.
+  example: []
+  syntax:
+    content: >-
+      [JsonIgnore]
+
+      public bool IsZero { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <JsonIgnore>
+
+      Public ReadOnly Property IsZero As Boolean
+  overload: BankManagementWpf.Models.Money.IsZero*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIgnoreAttribute
+    ctor: System.Text.Json.Serialization.JsonIgnoreAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Money.DisplayValue
+  commentId: P:BankManagementWpf.Models.Money.DisplayValue
+  id: DisplayValue
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: DisplayValue
+  nameWithType: Money.DisplayValue
+  fullName: BankManagementWpf.Models.Money.DisplayValue
+  type: Property
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: DisplayValue
+    path: Models/Money.cs
+    startLine: 37
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Повертає відформатований рядок суми разом із валютою (наприклад, "100.00 UAH").
+  example: []
+  syntax:
+    content: >-
+      [JsonIgnore]
+
+      public string DisplayValue { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonIgnore>
+
+      Public ReadOnly Property DisplayValue As String
+  overload: BankManagementWpf.Models.Money.DisplayValue*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIgnoreAttribute
+    ctor: System.Text.Json.Serialization.JsonIgnoreAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String)
+  commentId: M:BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String)
+  id: '#ctor(System.Decimal,System.String)'
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: Money(decimal, string)
+  nameWithType: Money.Money(decimal, string)
+  fullName: BankManagementWpf.Models.Money.Money(decimal, string)
+  type: Constructor
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: .ctor
+    path: Models/Money.cs
+    startLine: 46
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Ініціалізує новий екземпляр структури <xref href="BankManagementWpf.Models.Money" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public Money(decimal amount, string currency = "UAH")
+    parameters:
+    - id: amount
+      type: System.Decimal
+      description: Сума грошей (не може бути від'ємною).
+    - id: currency
+      type: System.String
+      description: Код валюти (за замовчуванням "UAH").
+    content.vb: Public Sub New(amount As Decimal, currency As String = "UAH")
+  overload: BankManagementWpf.Models.Money.#ctor*
+  exceptions:
+  - type: System.ArgumentException
+    commentId: T:System.ArgumentException
+    description: Виникає, якщо передано від'ємну суму.
+  nameWithType.vb: Money.New(Decimal, String)
+  fullName.vb: BankManagementWpf.Models.Money.New(Decimal, String)
+  name.vb: New(Decimal, String)
+- uid: BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String,System.DateTime)
+  commentId: M:BankManagementWpf.Models.Money.#ctor(System.Decimal,System.String,System.DateTime)
+  id: '#ctor(System.Decimal,System.String,System.DateTime)'
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: Money(decimal, string, DateTime)
+  nameWithType: Money.Money(decimal, string, DateTime)
+  fullName: BankManagementWpf.Models.Money.Money(decimal, string, System.DateTime)
+  type: Constructor
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: .ctor
+    path: Models/Money.cs
+    startLine: 59
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Конструктор для десеріалізації структури <xref href="BankManagementWpf.Models.Money" data-throw-if-not-resolved="false"></xref> із формату JSON.
+  example: []
+  syntax:
+    content: >-
+      [JsonConstructor]
+
+      public Money(decimal amount, string currency, DateTime formattedDate)
+    parameters:
+    - id: amount
+      type: System.Decimal
+    - id: currency
+      type: System.String
+    - id: formattedDate
+      type: System.DateTime
+    content.vb: >-
+      <JsonConstructor>
+
+      Public Sub New(amount As Decimal, currency As String, formattedDate As Date)
+  overload: BankManagementWpf.Models.Money.#ctor*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonConstructorAttribute
+    ctor: System.Text.Json.Serialization.JsonConstructorAttribute.#ctor
+    arguments: []
+  nameWithType.vb: Money.New(Decimal, String, Date)
+  fullName.vb: BankManagementWpf.Models.Money.New(Decimal, String, Date)
+  name.vb: New(Decimal, String, Date)
+- uid: BankManagementWpf.Models.Money.op_Addition(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  commentId: M:BankManagementWpf.Models.Money.op_Addition(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  id: op_Addition(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: operator +(Money, Money)
+  nameWithType: Money.operator +(Money, Money)
+  fullName: BankManagementWpf.Models.Money.operator +(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  type: Operator
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: op_Addition
+    path: Models/Money.cs
+    startLine: 70
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Додає дві грошові суми.
+  example: []
+  syntax:
+    content: public static Money operator +(Money left, Money right)
+    parameters:
+    - id: left
+      type: BankManagementWpf.Models.Money
+    - id: right
+      type: BankManagementWpf.Models.Money
+    return:
+      type: BankManagementWpf.Models.Money
+    content.vb: Public Shared Operator +(left As Money, right As Money) As Money
+  overload: BankManagementWpf.Models.Money.op_Addition*
+  nameWithType.vb: Money.+(Money, Money)
+  fullName.vb: BankManagementWpf.Models.Money.+(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  name.vb: +(Money, Money)
+- uid: BankManagementWpf.Models.Money.op_Subtraction(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  commentId: M:BankManagementWpf.Models.Money.op_Subtraction(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  id: op_Subtraction(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: operator -(Money, Money)
+  nameWithType: Money.operator -(Money, Money)
+  fullName: BankManagementWpf.Models.Money.operator -(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  type: Operator
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: op_Subtraction
+    path: Models/Money.cs
+    startLine: 75
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Віднімає одну грошову суму від іншої.
+  example: []
+  syntax:
+    content: public static Money operator -(Money left, Money right)
+    parameters:
+    - id: left
+      type: BankManagementWpf.Models.Money
+    - id: right
+      type: BankManagementWpf.Models.Money
+    return:
+      type: BankManagementWpf.Models.Money
+    content.vb: Public Shared Operator -(left As Money, right As Money) As Money
+  overload: BankManagementWpf.Models.Money.op_Subtraction*
+  nameWithType.vb: Money.-(Money, Money)
+  fullName.vb: BankManagementWpf.Models.Money.-(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  name.vb: -(Money, Money)
+- uid: BankManagementWpf.Models.Money.op_GreaterThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  commentId: M:BankManagementWpf.Models.Money.op_GreaterThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  id: op_GreaterThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: operator >(Money, Money)
+  nameWithType: Money.operator >(Money, Money)
+  fullName: BankManagementWpf.Models.Money.operator >(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  type: Operator
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: op_GreaterThan
+    path: Models/Money.cs
+    startLine: 80
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Перевіряє, чи є перша сума більшою за другу.
+  example: []
+  syntax:
+    content: public static bool operator >(Money left, Money right)
+    parameters:
+    - id: left
+      type: BankManagementWpf.Models.Money
+    - id: right
+      type: BankManagementWpf.Models.Money
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator >(left As Money, right As Money) As Boolean
+  overload: BankManagementWpf.Models.Money.op_GreaterThan*
+  nameWithType.vb: Money.>(Money, Money)
+  fullName.vb: BankManagementWpf.Models.Money.>(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  name.vb: '>(Money, Money)'
+- uid: BankManagementWpf.Models.Money.op_LessThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  commentId: M:BankManagementWpf.Models.Money.op_LessThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  id: op_LessThan(BankManagementWpf.Models.Money,BankManagementWpf.Models.Money)
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: operator <(Money, Money)
+  nameWithType: Money.operator <(Money, Money)
+  fullName: BankManagementWpf.Models.Money.operator <(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  type: Operator
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: op_LessThan
+    path: Models/Money.cs
+    startLine: 85
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Перевіряє, чи є перша сума меншою за другу.
+  example: []
+  syntax:
+    content: public static bool operator <(Money left, Money right)
+    parameters:
+    - id: left
+      type: BankManagementWpf.Models.Money
+    - id: right
+      type: BankManagementWpf.Models.Money
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <(left As Money, right As Money) As Boolean
+  overload: BankManagementWpf.Models.Money.op_LessThan*
+  nameWithType.vb: Money.<(Money, Money)
+  fullName.vb: BankManagementWpf.Models.Money.<(BankManagementWpf.Models.Money, BankManagementWpf.Models.Money)
+  name.vb: <(Money, Money)
+- uid: BankManagementWpf.Models.Money.ToString
+  commentId: M:BankManagementWpf.Models.Money.ToString
+  id: ToString
+  parent: BankManagementWpf.Models.Money
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: Money.ToString()
+  fullName: BankManagementWpf.Models.Money.ToString()
+  type: Method
+  source:
+    remote:
+      path: Models/Money.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: ToString
+    path: Models/Money.cs
+    startLine: 91
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Повертає рядкове представлення грошової суми.
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+      description: Відформатований рядок зі значенням та валютою.
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.ValueType.ToString
+  overload: BankManagementWpf.Models.Money.ToString*
+references:
+- uid: BankManagementWpf.Models
+  commentId: N:BankManagementWpf.Models
+  name: BankManagementWpf.Models
+  nameWithType: BankManagementWpf.Models
+  fullName: BankManagementWpf.Models
+  spec.csharp:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+  spec.vb:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+- uid: System.ValueType.Equals(System.Object)
+  commentId: M:System.ValueType.Equals(System.Object)
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  name: Equals(object)
+  nameWithType: ValueType.Equals(object)
+  fullName: System.ValueType.Equals(object)
+  nameWithType.vb: ValueType.Equals(Object)
+  fullName.vb: System.ValueType.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType.GetHashCode
+  commentId: M:System.ValueType.GetHashCode
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  name: GetHashCode()
+  nameWithType: ValueType.GetHashCode()
+  fullName: System.ValueType.GetHashCode()
+  spec.csharp:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: BankManagementWpf.Models.Money.Amount*
+  commentId: Overload:BankManagementWpf.Models.Money.Amount
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_Amount
+  name: Amount
+  nameWithType: Money.Amount
+  fullName: BankManagementWpf.Models.Money.Amount
+- uid: System.Decimal
+  commentId: T:System.Decimal
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.decimal
+  name: decimal
+  nameWithType: decimal
+  fullName: decimal
+  nameWithType.vb: Decimal
+  fullName.vb: Decimal
+  name.vb: Decimal
+- uid: BankManagementWpf.Models.Money.Currency*
+  commentId: Overload:BankManagementWpf.Models.Money.Currency
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_Currency
+  name: Currency
+  nameWithType: Money.Currency
+  fullName: BankManagementWpf.Models.Money.Currency
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: BankManagementWpf.Models.Money.FormattedDate*
+  commentId: Overload:BankManagementWpf.Models.Money.FormattedDate
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_FormattedDate
+  name: FormattedDate
+  nameWithType: Money.FormattedDate
+  fullName: BankManagementWpf.Models.Money.FormattedDate
+- uid: System.DateTime
+  commentId: T:System.DateTime
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.datetime
+  name: DateTime
+  nameWithType: DateTime
+  fullName: System.DateTime
+  nameWithType.vb: Date
+  fullName.vb: Date
+  name.vb: Date
+- uid: BankManagementWpf.Models.Money.IsZero*
+  commentId: Overload:BankManagementWpf.Models.Money.IsZero
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_IsZero
+  name: IsZero
+  nameWithType: Money.IsZero
+  fullName: BankManagementWpf.Models.Money.IsZero
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: BankManagementWpf.Models.Money.DisplayValue*
+  commentId: Overload:BankManagementWpf.Models.Money.DisplayValue
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_DisplayValue
+  name: DisplayValue
+  nameWithType: Money.DisplayValue
+  fullName: BankManagementWpf.Models.Money.DisplayValue
+- uid: BankManagementWpf.Models.Money
+  commentId: T:BankManagementWpf.Models.Money
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.Money.html
+  name: Money
+  nameWithType: Money
+  fullName: BankManagementWpf.Models.Money
+- uid: System.ArgumentException
+  commentId: T:System.ArgumentException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.argumentexception
+  name: ArgumentException
+  nameWithType: ArgumentException
+  fullName: System.ArgumentException
+- uid: BankManagementWpf.Models.Money.#ctor*
+  commentId: Overload:BankManagementWpf.Models.Money.#ctor
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money__ctor_System_Decimal_System_String_
+  name: Money
+  nameWithType: Money.Money
+  fullName: BankManagementWpf.Models.Money.Money
+  nameWithType.vb: Money.New
+  fullName.vb: BankManagementWpf.Models.Money.New
+  name.vb: New
+- uid: BankManagementWpf.Models.Money.op_Addition*
+  commentId: Overload:BankManagementWpf.Models.Money.op_Addition
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_Addition_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+  name: operator +
+  nameWithType: Money.operator +
+  fullName: BankManagementWpf.Models.Money.operator +
+  nameWithType.vb: Money.+
+  fullName.vb: BankManagementWpf.Models.Money.+
+  name.vb: +
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: BankManagementWpf.Models.Money.op_Addition*
+    name: +
+    href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_Addition_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+- uid: BankManagementWpf.Models.Money.op_Subtraction*
+  commentId: Overload:BankManagementWpf.Models.Money.op_Subtraction
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_Subtraction_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+  name: operator -
+  nameWithType: Money.operator -
+  fullName: BankManagementWpf.Models.Money.operator -
+  nameWithType.vb: Money.-
+  fullName.vb: BankManagementWpf.Models.Money.-
+  name.vb: '-'
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: BankManagementWpf.Models.Money.op_Subtraction*
+    name: '-'
+    href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_Subtraction_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+- uid: BankManagementWpf.Models.Money.op_GreaterThan*
+  commentId: Overload:BankManagementWpf.Models.Money.op_GreaterThan
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_GreaterThan_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+  name: operator >
+  nameWithType: Money.operator >
+  fullName: BankManagementWpf.Models.Money.operator >
+  nameWithType.vb: Money.>
+  fullName.vb: BankManagementWpf.Models.Money.>
+  name.vb: '>'
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: BankManagementWpf.Models.Money.op_GreaterThan*
+    name: '>'
+    href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_GreaterThan_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+- uid: BankManagementWpf.Models.Money.op_LessThan*
+  commentId: Overload:BankManagementWpf.Models.Money.op_LessThan
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_LessThan_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+  name: operator <
+  nameWithType: Money.operator <
+  fullName: BankManagementWpf.Models.Money.operator <
+  nameWithType.vb: Money.<
+  fullName.vb: BankManagementWpf.Models.Money.<
+  name.vb: <
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: BankManagementWpf.Models.Money.op_LessThan*
+    name: <
+    href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_op_LessThan_BankManagementWpf_Models_Money_BankManagementWpf_Models_Money_
+- uid: System.ValueType.ToString
+  commentId: M:System.ValueType.ToString
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  name: ToString()
+  nameWithType: ValueType.ToString()
+  fullName: System.ValueType.ToString()
+  spec.csharp:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+- uid: BankManagementWpf.Models.Money.ToString*
+  commentId: Overload:BankManagementWpf.Models.Money.ToString
+  href: BankManagementWpf.Models.Money.html#BankManagementWpf_Models_Money_ToString
+  name: ToString
+  nameWithType: Money.ToString
+  fullName: BankManagementWpf.Models.Money.ToString

@@ -5,7 +5,7 @@ using System.Text.Json.Serialization;
 namespace BankManagementWpf.Models;
 
 /// <summary>
-/// Ощадний банківський рахунок із нарахуванням відсотків та контролем незнижуваного мінімального залишку.
+/// Ощадний банківський рахунок із нарахуванням відсотків та підтримкою автокапіталізації.
 /// </summary>
 public class SavingsAccount : Account
 {
@@ -20,12 +20,6 @@ public class SavingsAccount : Account
     /// </summary>
     [JsonInclude]
     public DateTime LastInterestApplied { get; private set; }
-
-    /// <summary>
-    /// Мінімальний незнижуваний залишок коштів, який має залишатися на рахунку після зняття.
-    /// </summary>
-    [JsonInclude]
-    public decimal MinimumBalance { get; private set; }
 
     /// <summary>
     /// Періодичність автокапіталізації відсотків у днях.
@@ -46,12 +40,10 @@ public class SavingsAccount : Account
     /// <param name="ownerName">ПІБ власника рахунку.</param>
     /// <param name="initialBalance">Початковий баланс.</param>
     /// <param name="interestRate">Відсоткова ставка.</param>
-    /// <param name="minimumBalance">Мінімальний обов'язковий залишок (за замовчуванням 100 UAH).</param>
-    public SavingsAccount(string accountNumber, string ownerName, decimal initialBalance, decimal interestRate, decimal minimumBalance = 100m)
+    public SavingsAccount(string accountNumber, string ownerName, decimal initialBalance, decimal interestRate)
         : base(accountNumber, ownerName, initialBalance)
     {
         InterestRate = interestRate > 0 ? interestRate : 1.0m;
-        MinimumBalance = minimumBalance;
         LastInterestApplied = DateTime.Now;
         IsLocked = false;
     }
@@ -70,7 +62,6 @@ public class SavingsAccount : Account
         bool isActive,
         decimal interestRate,
         DateTime lastInterestApplied,
-        decimal minimumBalance,
         int autoCapitalizationDays,
         bool isLocked)
         : base(accountNumber, ownerName, balance)
@@ -81,13 +72,12 @@ public class SavingsAccount : Account
         IsActive = isActive;
         InterestRate = interestRate;
         LastInterestApplied = lastInterestApplied;
-        MinimumBalance = minimumBalance;
         AutoCapitalizationDays = autoCapitalizationDays;
         IsLocked = isLocked;
     }
 
     /// <summary>
-    /// Знімає кошти з ощадного рахунку з перевіркою блокування та дотримання мінімального залишку.
+    /// Знімає кошти з ощадного рахунку з перевіркою блокування та достатності балансу.
     /// </summary>
     /// <param name="amount">Сума для зняття.</param>
     /// <param name="description">Опис операції зняття.</param>
@@ -102,8 +92,8 @@ public class SavingsAccount : Account
             if (amount <= 0)
                 throw new ArgumentOutOfRangeException(nameof(amount), "Сума зняття повинна бути більшою за нуль.");
 
-            if (Balance - amount < MinimumBalance)
-                throw new InvalidOperationException($"Неможливо зняти кошти. Необхідний мінімальний залишок: {MinimumBalance} UAH.");
+            if (Balance < amount)
+                throw new InvalidOperationException($"Недостатньо коштів на рахунку. Доступний залишок: {Balance:F2} UAH.");
 
             Balance -= amount;
             var money = new Money(amount);

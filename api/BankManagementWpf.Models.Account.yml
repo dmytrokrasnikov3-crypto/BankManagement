@@ -1,0 +1,1358 @@
+### YamlMime:ManagedReference
+items:
+- uid: BankManagementWpf.Models.Account
+  commentId: T:BankManagementWpf.Models.Account
+  id: Account
+  parent: BankManagementWpf.Models
+  children:
+  - BankManagementWpf.Models.Account.#ctor
+  - BankManagementWpf.Models.Account.#ctor(System.String,System.String,System.Decimal)
+  - BankManagementWpf.Models.Account.AccountNumber
+  - BankManagementWpf.Models.Account.Balance
+  - BankManagementWpf.Models.Account.CreatedAt
+  - BankManagementWpf.Models.Account.Deposit(System.Decimal,System.String)
+  - BankManagementWpf.Models.Account.GetTransactionHistory
+  - BankManagementWpf.Models.Account.Id
+  - BankManagementWpf.Models.Account.IsActive
+  - BankManagementWpf.Models.Account.NotificationOccurred
+  - BankManagementWpf.Models.Account.OwnerName
+  - BankManagementWpf.Models.Account.RaiseNotification(System.String)
+  - BankManagementWpf.Models.Account.Transactions
+  - BankManagementWpf.Models.Account.Withdraw(System.Decimal,System.String)
+  langs:
+  - csharp
+  - vb
+  name: Account
+  nameWithType: Account
+  fullName: BankManagementWpf.Models.Account
+  type: Class
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Account
+    path: Models/Account.cs
+    startLine: 9
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Базовий абстрактний клас банківського рахунку, що реалізує інтерфейс <xref href="BankManagementWpf.Models.ITransactionable" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: 'public abstract class Account : ITransactionable, INotifiable'
+    content.vb: Public MustInherit Class Account Implements ITransactionable, INotifiable
+  inheritance:
+  - System.Object
+  derivedClasses:
+  - BankManagementWpf.Models.SavingsAccount
+  implements:
+  - BankManagementWpf.Models.ITransactionable
+  - BankManagementWpf.Models.INotifiable
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: BankManagementWpf.Models.Account.NotificationOccurred
+  commentId: E:BankManagementWpf.Models.Account.NotificationOccurred
+  id: NotificationOccurred
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: NotificationOccurred
+  nameWithType: Account.NotificationOccurred
+  fullName: BankManagementWpf.Models.Account.NotificationOccurred
+  type: Event
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: NotificationOccurred
+    path: Models/Account.cs
+    startLine: 14
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Подія, що сповіщає підписників про виконання операцій або виникнення помилок за рахунком.
+  example: []
+  syntax:
+    content: public event EventHandler<string>? NotificationOccurred
+    return:
+      type: System.EventHandler{System.String}
+    content.vb: Public Event NotificationOccurred As EventHandler(Of String)
+  implements:
+  - BankManagementWpf.Models.INotifiable.NotificationOccurred
+- uid: BankManagementWpf.Models.Account.Id
+  commentId: P:BankManagementWpf.Models.Account.Id
+  id: Id
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: Account.Id
+  fullName: BankManagementWpf.Models.Account.Id
+  type: Property
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Id
+    path: Models/Account.cs
+    startLine: 19
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Унікальний системний ідентифікатор рахунку.
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public Guid Id { get; protected set; }
+    parameters: []
+    return:
+      type: System.Guid
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property Id As Guid
+  overload: BankManagementWpf.Models.Account.Id*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Account.AccountNumber
+  commentId: P:BankManagementWpf.Models.Account.AccountNumber
+  id: AccountNumber
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: AccountNumber
+  nameWithType: Account.AccountNumber
+  fullName: BankManagementWpf.Models.Account.AccountNumber
+  type: Property
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: AccountNumber
+    path: Models/Account.cs
+    startLine: 25
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Унікальний номер банківського рахунку (наприклад, у форматі UA...).
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public string AccountNumber { get; protected set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property AccountNumber As String
+  overload: BankManagementWpf.Models.Account.AccountNumber*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Account.OwnerName
+  commentId: P:BankManagementWpf.Models.Account.OwnerName
+  id: OwnerName
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: OwnerName
+  nameWithType: Account.OwnerName
+  fullName: BankManagementWpf.Models.Account.OwnerName
+  type: Property
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: OwnerName
+    path: Models/Account.cs
+    startLine: 31
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: ПІБ власника рахунку.
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public string OwnerName { get; protected set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property OwnerName As String
+  overload: BankManagementWpf.Models.Account.OwnerName*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Account.Balance
+  commentId: P:BankManagementWpf.Models.Account.Balance
+  id: Balance
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: Balance
+  nameWithType: Account.Balance
+  fullName: BankManagementWpf.Models.Account.Balance
+  type: Property
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Balance
+    path: Models/Account.cs
+    startLine: 37
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Поточний грошовий баланс рахунку.
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public decimal Balance { get; protected set; }
+    parameters: []
+    return:
+      type: System.Decimal
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property Balance As Decimal
+  overload: BankManagementWpf.Models.Account.Balance*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Account.Transactions
+  commentId: P:BankManagementWpf.Models.Account.Transactions
+  id: Transactions
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: Transactions
+  nameWithType: Account.Transactions
+  fullName: BankManagementWpf.Models.Account.Transactions
+  type: Property
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Transactions
+    path: Models/Account.cs
+    startLine: 43
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Внутрішній список усіх фінансових транзакцій за рахунком.
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public List<Transaction> Transactions { get; protected set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{BankManagementWpf.Models.Transaction}
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property Transactions As List(Of Transaction)
+  overload: BankManagementWpf.Models.Account.Transactions*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Account.CreatedAt
+  commentId: P:BankManagementWpf.Models.Account.CreatedAt
+  id: CreatedAt
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: CreatedAt
+  nameWithType: Account.CreatedAt
+  fullName: BankManagementWpf.Models.Account.CreatedAt
+  type: Property
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: CreatedAt
+    path: Models/Account.cs
+    startLine: 49
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Дата та час відкриття рахунку.
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public DateTime CreatedAt { get; protected set; }
+    parameters: []
+    return:
+      type: System.DateTime
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property CreatedAt As Date
+  overload: BankManagementWpf.Models.Account.CreatedAt*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Account.IsActive
+  commentId: P:BankManagementWpf.Models.Account.IsActive
+  id: IsActive
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: IsActive
+  nameWithType: Account.IsActive
+  fullName: BankManagementWpf.Models.Account.IsActive
+  type: Property
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: IsActive
+    path: Models/Account.cs
+    startLine: 55
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Показує, чи є рахунок активним для проведення операцій.
+  example: []
+  syntax:
+    content: >-
+      [JsonInclude]
+
+      public bool IsActive { get; protected set; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <JsonInclude>
+
+      Public Property IsActive As Boolean
+  overload: BankManagementWpf.Models.Account.IsActive*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonIncludeAttribute
+    ctor: System.Text.Json.Serialization.JsonIncludeAttribute.#ctor
+    arguments: []
+- uid: BankManagementWpf.Models.Account.#ctor(System.String,System.String,System.Decimal)
+  commentId: M:BankManagementWpf.Models.Account.#ctor(System.String,System.String,System.Decimal)
+  id: '#ctor(System.String,System.String,System.Decimal)'
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: Account(string, string, decimal)
+  nameWithType: Account.Account(string, string, decimal)
+  fullName: BankManagementWpf.Models.Account.Account(string, string, decimal)
+  type: Constructor
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: .ctor
+    path: Models/Account.cs
+    startLine: 65
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Ініціалізує базові параметри банківського рахунку.
+  example: []
+  syntax:
+    content: protected Account(string accountNumber, string ownerName, decimal initialBalance)
+    parameters:
+    - id: accountNumber
+      type: System.String
+      description: Номер рахунку.
+    - id: ownerName
+      type: System.String
+      description: ПІБ власника.
+    - id: initialBalance
+      type: System.Decimal
+      description: Початковий баланс (має бути невід'ємним).
+    content.vb: Protected Sub New(accountNumber As String, ownerName As String, initialBalance As Decimal)
+  overload: BankManagementWpf.Models.Account.#ctor*
+  exceptions:
+  - type: System.ArgumentException
+    commentId: T:System.ArgumentException
+    description: Виникає при порожньому номері/імені або від'ємному стартовому балансі.
+  nameWithType.vb: Account.New(String, String, Decimal)
+  fullName.vb: BankManagementWpf.Models.Account.New(String, String, Decimal)
+  name.vb: New(String, String, Decimal)
+- uid: BankManagementWpf.Models.Account.#ctor
+  commentId: M:BankManagementWpf.Models.Account.#ctor
+  id: '#ctor'
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: Account()
+  nameWithType: Account.Account()
+  fullName: BankManagementWpf.Models.Account.Account()
+  type: Constructor
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: .ctor
+    path: Models/Account.cs
+    startLine: 81
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Захищений конструктор без параметрів для підтримки десеріалізації.
+  example: []
+  syntax:
+    content: protected Account()
+    content.vb: Protected Sub New()
+  overload: BankManagementWpf.Models.Account.#ctor*
+  nameWithType.vb: Account.New()
+  fullName.vb: BankManagementWpf.Models.Account.New()
+  name.vb: New()
+- uid: BankManagementWpf.Models.Account.RaiseNotification(System.String)
+  commentId: M:BankManagementWpf.Models.Account.RaiseNotification(System.String)
+  id: RaiseNotification(System.String)
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: RaiseNotification(string)
+  nameWithType: Account.RaiseNotification(string)
+  fullName: BankManagementWpf.Models.Account.RaiseNotification(string)
+  type: Method
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: RaiseNotification
+    path: Models/Account.cs
+    startLine: 91
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Викликає подію <xref href="BankManagementWpf.Models.Account.NotificationOccurred" data-throw-if-not-resolved="false"></xref> для інформування підписників.
+  example: []
+  syntax:
+    content: protected void RaiseNotification(string message)
+    parameters:
+    - id: message
+      type: System.String
+      description: Текст сповіщення.
+    content.vb: Protected Sub RaiseNotification(message As String)
+  overload: BankManagementWpf.Models.Account.RaiseNotification*
+  nameWithType.vb: Account.RaiseNotification(String)
+  fullName.vb: BankManagementWpf.Models.Account.RaiseNotification(String)
+  name.vb: RaiseNotification(String)
+- uid: BankManagementWpf.Models.Account.Deposit(System.Decimal,System.String)
+  commentId: M:BankManagementWpf.Models.Account.Deposit(System.Decimal,System.String)
+  id: Deposit(System.Decimal,System.String)
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: Deposit(decimal, string)
+  nameWithType: Account.Deposit(decimal, string)
+  fullName: BankManagementWpf.Models.Account.Deposit(decimal, string)
+  type: Method
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Deposit
+    path: Models/Account.cs
+    startLine: 102
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Поповнює баланс рахунку на задану суму та фіксує транзакцію в історії.
+  example: []
+  syntax:
+    content: public virtual bool Deposit(decimal amount, string description = "Поповнення рахунку")
+    parameters:
+    - id: amount
+      type: System.Decimal
+      description: Сума поповнення.
+    - id: description
+      type: System.String
+      description: Опис операції поповнення.
+    return:
+      type: System.Boolean
+      description: <code>true</code>, якщо кошти успішно зараховано; інакше — <code>false</code>.
+    content.vb: Public Overridable Function Deposit(amount As Decimal, description As String = "Поповнення рахунку") As Boolean
+  overload: BankManagementWpf.Models.Account.Deposit*
+  implements:
+  - BankManagementWpf.Models.ITransactionable.Deposit(System.Decimal,System.String)
+  nameWithType.vb: Account.Deposit(Decimal, String)
+  fullName.vb: BankManagementWpf.Models.Account.Deposit(Decimal, String)
+  name.vb: Deposit(Decimal, String)
+- uid: BankManagementWpf.Models.Account.Withdraw(System.Decimal,System.String)
+  commentId: M:BankManagementWpf.Models.Account.Withdraw(System.Decimal,System.String)
+  id: Withdraw(System.Decimal,System.String)
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: Withdraw(decimal, string)
+  nameWithType: Account.Withdraw(decimal, string)
+  fullName: BankManagementWpf.Models.Account.Withdraw(decimal, string)
+  type: Method
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Withdraw
+    path: Models/Account.cs
+    startLine: 130
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Абстрактний метод списання коштів із рахунку, який має бути реалізований у похідних класах.
+  example: []
+  syntax:
+    content: public abstract bool Withdraw(decimal amount, string description = "Зняття коштів")
+    parameters:
+    - id: amount
+      type: System.Decimal
+      description: Сума для зняття.
+    - id: description
+      type: System.String
+      description: Опис операції.
+    return:
+      type: System.Boolean
+      description: <code>true</code>, якщо зняття успішне; інакше — <code>false</code>.
+    content.vb: Public MustOverride Function Withdraw(amount As Decimal, description As String = "Зняття коштів") As Boolean
+  overload: BankManagementWpf.Models.Account.Withdraw*
+  implements:
+  - BankManagementWpf.Models.ITransactionable.Withdraw(System.Decimal,System.String)
+  nameWithType.vb: Account.Withdraw(Decimal, String)
+  fullName.vb: BankManagementWpf.Models.Account.Withdraw(Decimal, String)
+  name.vb: Withdraw(Decimal, String)
+- uid: BankManagementWpf.Models.Account.GetTransactionHistory
+  commentId: M:BankManagementWpf.Models.Account.GetTransactionHistory
+  id: GetTransactionHistory
+  parent: BankManagementWpf.Models.Account
+  langs:
+  - csharp
+  - vb
+  name: GetTransactionHistory()
+  nameWithType: Account.GetTransactionHistory()
+  fullName: BankManagementWpf.Models.Account.GetTransactionHistory()
+  type: Method
+  source:
+    remote:
+      path: Models/Account.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: GetTransactionHistory
+    path: Models/Account.cs
+    startLine: 136
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Повертає історію транзакцій рахунку у вигляді колекції лише для читання.
+  example: []
+  syntax:
+    content: public IReadOnlyList<Transaction> GetTransactionHistory()
+    return:
+      type: System.Collections.Generic.IReadOnlyList{BankManagementWpf.Models.Transaction}
+      description: Колекція транзакцій <xref href="System.Collections.Generic.IReadOnlyList%601" data-throw-if-not-resolved="false"></xref>.
+    content.vb: Public Function GetTransactionHistory() As IReadOnlyList(Of Transaction)
+  overload: BankManagementWpf.Models.Account.GetTransactionHistory*
+  implements:
+  - BankManagementWpf.Models.ITransactionable.GetTransactionHistory
+references:
+- uid: BankManagementWpf.Models.ITransactionable
+  commentId: T:BankManagementWpf.Models.ITransactionable
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.ITransactionable.html
+  name: ITransactionable
+  nameWithType: ITransactionable
+  fullName: BankManagementWpf.Models.ITransactionable
+- uid: BankManagementWpf.Models
+  commentId: N:BankManagementWpf.Models
+  name: BankManagementWpf.Models
+  nameWithType: BankManagementWpf.Models
+  fullName: BankManagementWpf.Models
+  spec.csharp:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+  spec.vb:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: BankManagementWpf.Models.INotifiable
+  commentId: T:BankManagementWpf.Models.INotifiable
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.INotifiable.html
+  name: INotifiable
+  nameWithType: INotifiable
+  fullName: BankManagementWpf.Models.INotifiable
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: BankManagementWpf.Models.INotifiable.NotificationOccurred
+  commentId: E:BankManagementWpf.Models.INotifiable.NotificationOccurred
+  parent: BankManagementWpf.Models.INotifiable
+  href: BankManagementWpf.Models.INotifiable.html#BankManagementWpf_Models_INotifiable_NotificationOccurred
+  name: NotificationOccurred
+  nameWithType: INotifiable.NotificationOccurred
+  fullName: BankManagementWpf.Models.INotifiable.NotificationOccurred
+- uid: System.EventHandler{System.String}
+  commentId: T:System.EventHandler{System.String}
+  parent: System
+  definition: System.EventHandler`1
+  href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  name: EventHandler<string>
+  nameWithType: EventHandler<string>
+  fullName: System.EventHandler<string>
+  nameWithType.vb: EventHandler(Of String)
+  fullName.vb: System.EventHandler(Of String)
+  name.vb: EventHandler(Of String)
+  spec.csharp:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.EventHandler`1
+  commentId: T:System.EventHandler`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  name: EventHandler<TEventArgs>
+  nameWithType: EventHandler<TEventArgs>
+  fullName: System.EventHandler<TEventArgs>
+  nameWithType.vb: EventHandler(Of TEventArgs)
+  fullName.vb: System.EventHandler(Of TEventArgs)
+  name.vb: EventHandler(Of TEventArgs)
+  spec.csharp:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: <
+  - name: TEventArgs
+  - name: '>'
+  spec.vb:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEventArgs
+  - name: )
+- uid: BankManagementWpf.Models.Account.Id*
+  commentId: Overload:BankManagementWpf.Models.Account.Id
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Id
+  name: Id
+  nameWithType: Account.Id
+  fullName: BankManagementWpf.Models.Account.Id
+- uid: System.Guid
+  commentId: T:System.Guid
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid
+  nameWithType: Guid
+  fullName: System.Guid
+- uid: BankManagementWpf.Models.Account.AccountNumber*
+  commentId: Overload:BankManagementWpf.Models.Account.AccountNumber
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_AccountNumber
+  name: AccountNumber
+  nameWithType: Account.AccountNumber
+  fullName: BankManagementWpf.Models.Account.AccountNumber
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: BankManagementWpf.Models.Account.OwnerName*
+  commentId: Overload:BankManagementWpf.Models.Account.OwnerName
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_OwnerName
+  name: OwnerName
+  nameWithType: Account.OwnerName
+  fullName: BankManagementWpf.Models.Account.OwnerName
+- uid: BankManagementWpf.Models.Account.Balance*
+  commentId: Overload:BankManagementWpf.Models.Account.Balance
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Balance
+  name: Balance
+  nameWithType: Account.Balance
+  fullName: BankManagementWpf.Models.Account.Balance
+- uid: System.Decimal
+  commentId: T:System.Decimal
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.decimal
+  name: decimal
+  nameWithType: decimal
+  fullName: decimal
+  nameWithType.vb: Decimal
+  fullName.vb: Decimal
+  name.vb: Decimal
+- uid: BankManagementWpf.Models.Account.Transactions*
+  commentId: Overload:BankManagementWpf.Models.Account.Transactions
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Transactions
+  name: Transactions
+  nameWithType: Account.Transactions
+  fullName: BankManagementWpf.Models.Account.Transactions
+- uid: System.Collections.Generic.List{BankManagementWpf.Models.Transaction}
+  commentId: T:System.Collections.Generic.List{BankManagementWpf.Models.Transaction}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<Transaction>
+  nameWithType: List<Transaction>
+  fullName: System.Collections.Generic.List<BankManagementWpf.Models.Transaction>
+  nameWithType.vb: List(Of Transaction)
+  fullName.vb: System.Collections.Generic.List(Of BankManagementWpf.Models.Transaction)
+  name.vb: List(Of Transaction)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: BankManagementWpf.Models.Transaction
+    name: Transaction
+    href: BankManagementWpf.Models.Transaction.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: BankManagementWpf.Models.Transaction
+    name: Transaction
+    href: BankManagementWpf.Models.Transaction.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: BankManagementWpf.Models.Account.CreatedAt*
+  commentId: Overload:BankManagementWpf.Models.Account.CreatedAt
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_CreatedAt
+  name: CreatedAt
+  nameWithType: Account.CreatedAt
+  fullName: BankManagementWpf.Models.Account.CreatedAt
+- uid: System.DateTime
+  commentId: T:System.DateTime
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.datetime
+  name: DateTime
+  nameWithType: DateTime
+  fullName: System.DateTime
+  nameWithType.vb: Date
+  fullName.vb: Date
+  name.vb: Date
+- uid: BankManagementWpf.Models.Account.IsActive*
+  commentId: Overload:BankManagementWpf.Models.Account.IsActive
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_IsActive
+  name: IsActive
+  nameWithType: Account.IsActive
+  fullName: BankManagementWpf.Models.Account.IsActive
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.ArgumentException
+  commentId: T:System.ArgumentException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.argumentexception
+  name: ArgumentException
+  nameWithType: ArgumentException
+  fullName: System.ArgumentException
+- uid: BankManagementWpf.Models.Account.#ctor*
+  commentId: Overload:BankManagementWpf.Models.Account.#ctor
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account__ctor_System_String_System_String_System_Decimal_
+  name: Account
+  nameWithType: Account.Account
+  fullName: BankManagementWpf.Models.Account.Account
+  nameWithType.vb: Account.New
+  fullName.vb: BankManagementWpf.Models.Account.New
+  name.vb: New
+- uid: BankManagementWpf.Models.Account.NotificationOccurred
+  commentId: E:BankManagementWpf.Models.Account.NotificationOccurred
+  parent: BankManagementWpf.Models.Account
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_NotificationOccurred
+  name: NotificationOccurred
+  nameWithType: Account.NotificationOccurred
+  fullName: BankManagementWpf.Models.Account.NotificationOccurred
+- uid: BankManagementWpf.Models.Account.RaiseNotification*
+  commentId: Overload:BankManagementWpf.Models.Account.RaiseNotification
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_RaiseNotification_System_String_
+  name: RaiseNotification
+  nameWithType: Account.RaiseNotification
+  fullName: BankManagementWpf.Models.Account.RaiseNotification
+- uid: BankManagementWpf.Models.Account
+  commentId: T:BankManagementWpf.Models.Account
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.Account.html
+  name: Account
+  nameWithType: Account
+  fullName: BankManagementWpf.Models.Account
+- uid: BankManagementWpf.Models.Account.Deposit*
+  commentId: Overload:BankManagementWpf.Models.Account.Deposit
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Deposit_System_Decimal_System_String_
+  name: Deposit
+  nameWithType: Account.Deposit
+  fullName: BankManagementWpf.Models.Account.Deposit
+- uid: BankManagementWpf.Models.ITransactionable.Deposit(System.Decimal,System.String)
+  commentId: M:BankManagementWpf.Models.ITransactionable.Deposit(System.Decimal,System.String)
+  parent: BankManagementWpf.Models.ITransactionable
+  isExternal: true
+  href: BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Deposit_System_Decimal_System_String_
+  name: Deposit(decimal, string)
+  nameWithType: ITransactionable.Deposit(decimal, string)
+  fullName: BankManagementWpf.Models.ITransactionable.Deposit(decimal, string)
+  nameWithType.vb: ITransactionable.Deposit(Decimal, String)
+  fullName.vb: BankManagementWpf.Models.ITransactionable.Deposit(Decimal, String)
+  name.vb: Deposit(Decimal, String)
+  spec.csharp:
+  - uid: BankManagementWpf.Models.ITransactionable.Deposit(System.Decimal,System.String)
+    name: Deposit
+    href: BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Deposit_System_Decimal_System_String_
+  - name: (
+  - uid: System.Decimal
+    name: decimal
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.decimal
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: BankManagementWpf.Models.ITransactionable.Deposit(System.Decimal,System.String)
+    name: Deposit
+    href: BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Deposit_System_Decimal_System_String_
+  - name: (
+  - uid: System.Decimal
+    name: Decimal
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.decimal
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: BankManagementWpf.Models.Account.Withdraw*
+  commentId: Overload:BankManagementWpf.Models.Account.Withdraw
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Withdraw_System_Decimal_System_String_
+  name: Withdraw
+  nameWithType: Account.Withdraw
+  fullName: BankManagementWpf.Models.Account.Withdraw
+- uid: BankManagementWpf.Models.ITransactionable.Withdraw(System.Decimal,System.String)
+  commentId: M:BankManagementWpf.Models.ITransactionable.Withdraw(System.Decimal,System.String)
+  parent: BankManagementWpf.Models.ITransactionable
+  isExternal: true
+  href: BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Withdraw_System_Decimal_System_String_
+  name: Withdraw(decimal, string)
+  nameWithType: ITransactionable.Withdraw(decimal, string)
+  fullName: BankManagementWpf.Models.ITransactionable.Withdraw(decimal, string)
+  nameWithType.vb: ITransactionable.Withdraw(Decimal, String)
+  fullName.vb: BankManagementWpf.Models.ITransactionable.Withdraw(Decimal, String)
+  name.vb: Withdraw(Decimal, String)
+  spec.csharp:
+  - uid: BankManagementWpf.Models.ITransactionable.Withdraw(System.Decimal,System.String)
+    name: Withdraw
+    href: BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Withdraw_System_Decimal_System_String_
+  - name: (
+  - uid: System.Decimal
+    name: decimal
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.decimal
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: BankManagementWpf.Models.ITransactionable.Withdraw(System.Decimal,System.String)
+    name: Withdraw
+    href: BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_Withdraw_System_Decimal_System_String_
+  - name: (
+  - uid: System.Decimal
+    name: Decimal
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.decimal
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: BankManagementWpf.Models.Account.GetTransactionHistory*
+  commentId: Overload:BankManagementWpf.Models.Account.GetTransactionHistory
+  href: BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_GetTransactionHistory
+  name: GetTransactionHistory
+  nameWithType: Account.GetTransactionHistory
+  fullName: BankManagementWpf.Models.Account.GetTransactionHistory
+- uid: BankManagementWpf.Models.ITransactionable.GetTransactionHistory
+  commentId: M:BankManagementWpf.Models.ITransactionable.GetTransactionHistory
+  parent: BankManagementWpf.Models.ITransactionable
+  href: BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_GetTransactionHistory
+  name: GetTransactionHistory()
+  nameWithType: ITransactionable.GetTransactionHistory()
+  fullName: BankManagementWpf.Models.ITransactionable.GetTransactionHistory()
+  spec.csharp:
+  - uid: BankManagementWpf.Models.ITransactionable.GetTransactionHistory
+    name: GetTransactionHistory
+    href: BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_GetTransactionHistory
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: BankManagementWpf.Models.ITransactionable.GetTransactionHistory
+    name: GetTransactionHistory
+    href: BankManagementWpf.Models.ITransactionable.html#BankManagementWpf_Models_ITransactionable_GetTransactionHistory
+  - name: (
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList{BankManagementWpf.Models.Transaction}
+  commentId: T:System.Collections.Generic.IReadOnlyList{BankManagementWpf.Models.Transaction}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<Transaction>
+  nameWithType: IReadOnlyList<Transaction>
+  fullName: System.Collections.Generic.IReadOnlyList<BankManagementWpf.Models.Transaction>
+  nameWithType.vb: IReadOnlyList(Of Transaction)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of BankManagementWpf.Models.Transaction)
+  name.vb: IReadOnlyList(Of Transaction)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: BankManagementWpf.Models.Transaction
+    name: Transaction
+    href: BankManagementWpf.Models.Transaction.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: BankManagementWpf.Models.Transaction
+    name: Transaction
+    href: BankManagementWpf.Models.Transaction.html
+  - name: )

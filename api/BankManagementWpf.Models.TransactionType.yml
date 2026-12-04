@@ -1,0 +1,142 @@
+### YamlMime:ManagedReference
+items:
+- uid: BankManagementWpf.Models.TransactionType
+  commentId: T:BankManagementWpf.Models.TransactionType
+  id: TransactionType
+  parent: BankManagementWpf.Models
+  children:
+  - BankManagementWpf.Models.TransactionType.Deposit
+  - BankManagementWpf.Models.TransactionType.Transfer
+  - BankManagementWpf.Models.TransactionType.Withdrawal
+  langs:
+  - csharp
+  - vb
+  name: TransactionType
+  nameWithType: TransactionType
+  fullName: BankManagementWpf.Models.TransactionType
+  type: Enum
+  source:
+    remote:
+      path: Models/TransactionType.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: TransactionType
+    path: Models/TransactionType.cs
+    startLine: 5
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Перелічення можливих типів банківських фінансових операцій.
+  example: []
+  syntax:
+    content: public enum TransactionType
+    content.vb: Public Enum TransactionType
+- uid: BankManagementWpf.Models.TransactionType.Deposit
+  commentId: F:BankManagementWpf.Models.TransactionType.Deposit
+  id: Deposit
+  parent: BankManagementWpf.Models.TransactionType
+  langs:
+  - csharp
+  - vb
+  name: Deposit
+  nameWithType: TransactionType.Deposit
+  fullName: BankManagementWpf.Models.TransactionType.Deposit
+  type: Field
+  source:
+    remote:
+      path: Models/TransactionType.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Deposit
+    path: Models/TransactionType.cs
+    startLine: 10
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Зарахування (поповнення) коштів на рахунок.
+  example: []
+  syntax:
+    content: Deposit = 0
+    return:
+      type: BankManagementWpf.Models.TransactionType
+- uid: BankManagementWpf.Models.TransactionType.Withdrawal
+  commentId: F:BankManagementWpf.Models.TransactionType.Withdrawal
+  id: Withdrawal
+  parent: BankManagementWpf.Models.TransactionType
+  langs:
+  - csharp
+  - vb
+  name: Withdrawal
+  nameWithType: TransactionType.Withdrawal
+  fullName: BankManagementWpf.Models.TransactionType.Withdrawal
+  type: Field
+  source:
+    remote:
+      path: Models/TransactionType.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Withdrawal
+    path: Models/TransactionType.cs
+    startLine: 15
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Списання (зняття) коштів із рахунку.
+  example: []
+  syntax:
+    content: Withdrawal = 1
+    return:
+      type: BankManagementWpf.Models.TransactionType
+- uid: BankManagementWpf.Models.TransactionType.Transfer
+  commentId: F:BankManagementWpf.Models.TransactionType.Transfer
+  id: Transfer
+  parent: BankManagementWpf.Models.TransactionType
+  langs:
+  - csharp
+  - vb
+  name: Transfer
+  nameWithType: TransactionType.Transfer
+  fullName: BankManagementWpf.Models.TransactionType.Transfer
+  type: Field
+  source:
+    remote:
+      path: Models/TransactionType.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Transfer
+    path: Models/TransactionType.cs
+    startLine: 20
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Models
+  summary: Переказ коштів між двома рахунками.
+  example: []
+  syntax:
+    content: Transfer = 2
+    return:
+      type: BankManagementWpf.Models.TransactionType
+references:
+- uid: BankManagementWpf.Models
+  commentId: N:BankManagementWpf.Models
+  name: BankManagementWpf.Models
+  nameWithType: BankManagementWpf.Models
+  fullName: BankManagementWpf.Models
+  spec.csharp:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+  spec.vb:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+- uid: BankManagementWpf.Models.TransactionType
+  commentId: T:BankManagementWpf.Models.TransactionType
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.TransactionType.html
+  name: TransactionType
+  nameWithType: TransactionType
+  fullName: BankManagementWpf.Models.TransactionType

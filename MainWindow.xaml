@@ -1,7 +1,8 @@
 ﻿<Window x:Class="BankManagementWpf.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Bank System v2.0 — Система Управління Рахунками" 
+        Title="Bank System v2.0 — Система Управління Рахунками"
+        Icon="bank.png"
         Height="680" Width="1000"
         WindowStartupLocation="CenterScreen"
         x:Name="RootWindow"
@@ -110,7 +111,7 @@
                 </ScrollViewer>
             </Border>
 
-            <!-- Права панель: Деталі, кольорова історія та Експорт виписки -->
+            <!-- Права панель: Деталі, кольорова історія, Експорт виписки та Видалення рахунку -->
             <Border x:Name="RightCardBorder" Grid.Column="1" Background="White" CornerRadius="8" Padding="15">
                 <Grid>
                     <Grid.RowDefinitions>
@@ -119,17 +120,24 @@
                         <RowDefinition Height="*"/>
                     </Grid.RowDefinitions>
 
-                    <!-- Заголовок рахунку та кнопка експорту -->
+                    <!-- Заголовок рахунку та кнопки керування -->
                     <Grid Grid.Row="0" Margin="0,0,0,15">
                         <StackPanel>
                             <TextBlock x:Name="AccountDetailsTitleText" Text="Оберіть рахунок зі списку" FontSize="19" FontWeight="Bold" Foreground="#2C3E50"/>
                             <TextBlock x:Name="BalanceText" Text="Баланс: 0.00 UAH" FontSize="17" Foreground="#27AE60" FontWeight="SemiBold" Margin="0,4,0,0"/>
                         </StackPanel>
 
-                        <!-- 4. Кнопка експорту виписки -->
-                        <Button x:Name="ExportButton" Content="📄 Завантажити виписку (.csv)" Click="ExportButton_Click"
-                                HorizontalAlignment="Right" VerticalAlignment="Top" Padding="12,6"
-                                Background="#34495E" Foreground="White" FontWeight="SemiBold"/>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top">
+                            <!-- 4. Кнопка експорту виписки -->
+                            <Button x:Name="ExportButton" Content="📄 Виписка (.csv)" Click="ExportButton_Click"
+                                    Padding="12,6" Margin="0,0,8,0"
+                                    Background="#34495E" Foreground="White" FontWeight="SemiBold"/>
+
+                            <!-- Кнопка закриття (видалення) рахунку -->
+                            <Button x:Name="DeleteAccountButton" Content="🗑️ Видалити рахунок" Click="DeleteAccountButton_Click"
+                                    Padding="12,6"
+                                    Background="#C0392B" Foreground="White" FontWeight="SemiBold"/>
+                        </StackPanel>
                     </Grid>
 
                     <TextBlock x:Name="HistoryLabel" Grid.Row="1" Text="Історія операцій (зелений — зарахування, червоний — списання):" 

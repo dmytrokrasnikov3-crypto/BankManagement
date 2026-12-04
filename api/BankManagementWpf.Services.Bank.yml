@@ -1,0 +1,1474 @@
+### YamlMime:ManagedReference
+items:
+- uid: BankManagementWpf.Services.Bank
+  commentId: T:BankManagementWpf.Services.Bank
+  id: Bank
+  parent: BankManagementWpf.Services
+  children:
+  - BankManagementWpf.Services.Bank.#ctor(System.String,System.String)
+  - BankManagementWpf.Services.Bank.AccountClosed
+  - BankManagementWpf.Services.Bank.AccountOpened
+  - BankManagementWpf.Services.Bank.Accounts
+  - BankManagementWpf.Services.Bank.BankName
+  - BankManagementWpf.Services.Bank.CloseAccount(System.String)
+  - BankManagementWpf.Services.Bank.FindAccount(System.String)
+  - BankManagementWpf.Services.Bank.FundsTransferred
+  - BankManagementWpf.Services.Bank.GetAccountsByCondition(System.Func{BankManagementWpf.Models.Account,System.Boolean})
+  - BankManagementWpf.Services.Bank.GetAccountsOfType``1
+  - BankManagementWpf.Services.Bank.IsOperational
+  - BankManagementWpf.Services.Bank.Item(System.String)
+  - BankManagementWpf.Services.Bank.OpenAccount(BankManagementWpf.Models.Account)
+  - BankManagementWpf.Services.Bank.SwiftCode
+  - BankManagementWpf.Services.Bank.TotalAccountsCount
+  - BankManagementWpf.Services.Bank.TotalBankCapital
+  - BankManagementWpf.Services.Bank.TransferFunds(System.String,System.String,System.Decimal)
+  langs:
+  - csharp
+  - vb
+  name: Bank
+  nameWithType: Bank
+  fullName: BankManagementWpf.Services.Bank
+  type: Class
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Bank
+    path: Services/Bank.cs
+    startLine: 10
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Сервісний клас управління банком, який інкапсулює колекцію рахунів, LINQ-пошук, міжбанківські перекази та події.
+  example: []
+  syntax:
+    content: public class Bank
+    content.vb: Public Class Bank
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: BankManagementWpf.Services.Bank.AccountOpened
+  commentId: E:BankManagementWpf.Services.Bank.AccountOpened
+  id: AccountOpened
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: AccountOpened
+  nameWithType: Bank.AccountOpened
+  fullName: BankManagementWpf.Services.Bank.AccountOpened
+  type: Event
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: AccountOpened
+    path: Services/Bank.cs
+    startLine: 15
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Подія, що виникає після успішного відкриття нового рахунку в банку.
+  example: []
+  syntax:
+    content: public event EventHandler<Account>? AccountOpened
+    return:
+      type: System.EventHandler{BankManagementWpf.Models.Account}
+    content.vb: Public Event AccountOpened As EventHandler(Of Account)
+- uid: BankManagementWpf.Services.Bank.AccountClosed
+  commentId: E:BankManagementWpf.Services.Bank.AccountClosed
+  id: AccountClosed
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: AccountClosed
+  nameWithType: Bank.AccountClosed
+  fullName: BankManagementWpf.Services.Bank.AccountClosed
+  type: Event
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: AccountClosed
+    path: Services/Bank.cs
+    startLine: 20
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Подія, що виникає після успішного закриття (видалення) рахунку в банку.
+  example: []
+  syntax:
+    content: public event EventHandler<string>? AccountClosed
+    return:
+      type: System.EventHandler{System.String}
+    content.vb: Public Event AccountClosed As EventHandler(Of String)
+- uid: BankManagementWpf.Services.Bank.FundsTransferred
+  commentId: E:BankManagementWpf.Services.Bank.FundsTransferred
+  id: FundsTransferred
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: FundsTransferred
+  nameWithType: Bank.FundsTransferred
+  fullName: BankManagementWpf.Services.Bank.FundsTransferred
+  type: Event
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: FundsTransferred
+    path: Services/Bank.cs
+    startLine: 25
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Подія, що виникає після успішного переказу коштів між двома рахунками.
+  example: []
+  syntax:
+    content: public event EventHandler<string>? FundsTransferred
+    return:
+      type: System.EventHandler{System.String}
+    content.vb: Public Event FundsTransferred As EventHandler(Of String)
+- uid: BankManagementWpf.Services.Bank.BankName
+  commentId: P:BankManagementWpf.Services.Bank.BankName
+  id: BankName
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: BankName
+  nameWithType: Bank.BankName
+  fullName: BankManagementWpf.Services.Bank.BankName
+  type: Property
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: BankName
+    path: Services/Bank.cs
+    startLine: 30
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Назва банківської установи.
+  example: []
+  syntax:
+    content: public string BankName { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property BankName As String
+  overload: BankManagementWpf.Services.Bank.BankName*
+- uid: BankManagementWpf.Services.Bank.SwiftCode
+  commentId: P:BankManagementWpf.Services.Bank.SwiftCode
+  id: SwiftCode
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: SwiftCode
+  nameWithType: Bank.SwiftCode
+  fullName: BankManagementWpf.Services.Bank.SwiftCode
+  type: Property
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: SwiftCode
+    path: Services/Bank.cs
+    startLine: 35
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Міжнародний SWIFT-код банку.
+  example: []
+  syntax:
+    content: public string SwiftCode { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property SwiftCode As String
+  overload: BankManagementWpf.Services.Bank.SwiftCode*
+- uid: BankManagementWpf.Services.Bank.Accounts
+  commentId: P:BankManagementWpf.Services.Bank.Accounts
+  id: Accounts
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: Accounts
+  nameWithType: Bank.Accounts
+  fullName: BankManagementWpf.Services.Bank.Accounts
+  type: Property
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: Accounts
+    path: Services/Bank.cs
+    startLine: 40
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Колекція всіх відкритих у банку рахунків.
+  example: []
+  syntax:
+    content: public List<Account> Accounts { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{BankManagementWpf.Models.Account}
+    content.vb: Public ReadOnly Property Accounts As List(Of Account)
+  overload: BankManagementWpf.Services.Bank.Accounts*
+- uid: BankManagementWpf.Services.Bank.TotalAccountsCount
+  commentId: P:BankManagementWpf.Services.Bank.TotalAccountsCount
+  id: TotalAccountsCount
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: TotalAccountsCount
+  nameWithType: Bank.TotalAccountsCount
+  fullName: BankManagementWpf.Services.Bank.TotalAccountsCount
+  type: Property
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: TotalAccountsCount
+    path: Services/Bank.cs
+    startLine: 45
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Загальна кількість активних рахунків у банку.
+  example: []
+  syntax:
+    content: public int TotalAccountsCount { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property TotalAccountsCount As Integer
+  overload: BankManagementWpf.Services.Bank.TotalAccountsCount*
+- uid: BankManagementWpf.Services.Bank.TotalBankCapital
+  commentId: P:BankManagementWpf.Services.Bank.TotalBankCapital
+  id: TotalBankCapital
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: TotalBankCapital
+  nameWithType: Bank.TotalBankCapital
+  fullName: BankManagementWpf.Services.Bank.TotalBankCapital
+  type: Property
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: TotalBankCapital
+    path: Services/Bank.cs
+    startLine: 50
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Сумарний капітал банку, обчислений за допомогою LINQ на основі балансів усіх рахунків.
+  example: []
+  syntax:
+    content: public decimal TotalBankCapital { get; }
+    parameters: []
+    return:
+      type: System.Decimal
+    content.vb: Public ReadOnly Property TotalBankCapital As Decimal
+  overload: BankManagementWpf.Services.Bank.TotalBankCapital*
+- uid: BankManagementWpf.Services.Bank.IsOperational
+  commentId: P:BankManagementWpf.Services.Bank.IsOperational
+  id: IsOperational
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: IsOperational
+  nameWithType: Bank.IsOperational
+  fullName: BankManagementWpf.Services.Bank.IsOperational
+  type: Property
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: IsOperational
+    path: Services/Bank.cs
+    startLine: 55
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Вказує, чи працює банк у штатному режимі.
+  example: []
+  syntax:
+    content: public bool IsOperational { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property IsOperational As Boolean
+  overload: BankManagementWpf.Services.Bank.IsOperational*
+- uid: BankManagementWpf.Services.Bank.Item(System.String)
+  commentId: P:BankManagementWpf.Services.Bank.Item(System.String)
+  id: Item(System.String)
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: this[string]
+  nameWithType: Bank.this[string]
+  fullName: BankManagementWpf.Services.Bank.this[string]
+  type: Property
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: this[]
+    path: Services/Bank.cs
+    startLine: 62
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Індексатор для швидкого отримання рахунку за його номером.
+  example: []
+  syntax:
+    content: public Account? this[string accountNumber] { get; }
+    parameters:
+    - id: accountNumber
+      type: System.String
+      description: Номер банківського рахунку.
+    return:
+      type: BankManagementWpf.Models.Account
+      description: Знайдений екземпляр <xref href="BankManagementWpf.Models.Account" data-throw-if-not-resolved="false"></xref> або <code>null</code>.
+    content.vb: Public ReadOnly Default Property this[](accountNumber As String) As Account
+  overload: BankManagementWpf.Services.Bank.Item*
+  nameWithType.vb: Bank.this[](String)
+  fullName.vb: BankManagementWpf.Services.Bank.this[](String)
+  name.vb: this[](String)
+- uid: BankManagementWpf.Services.Bank.#ctor(System.String,System.String)
+  commentId: M:BankManagementWpf.Services.Bank.#ctor(System.String,System.String)
+  id: '#ctor(System.String,System.String)'
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: Bank(string, string)
+  nameWithType: Bank.Bank(string, string)
+  fullName: BankManagementWpf.Services.Bank.Bank(string, string)
+  type: Constructor
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: .ctor
+    path: Services/Bank.cs
+    startLine: 69
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Ініціалізує новий екземпляр банку із заданою назвою та SWIFT-кодом.
+  example: []
+  syntax:
+    content: public Bank(string bankName, string swiftCode)
+    parameters:
+    - id: bankName
+      type: System.String
+      description: Назва банку.
+    - id: swiftCode
+      type: System.String
+      description: SWIFT-код.
+    content.vb: Public Sub New(bankName As String, swiftCode As String)
+  overload: BankManagementWpf.Services.Bank.#ctor*
+  nameWithType.vb: Bank.New(String, String)
+  fullName.vb: BankManagementWpf.Services.Bank.New(String, String)
+  name.vb: New(String, String)
+- uid: BankManagementWpf.Services.Bank.OpenAccount(BankManagementWpf.Models.Account)
+  commentId: M:BankManagementWpf.Services.Bank.OpenAccount(BankManagementWpf.Models.Account)
+  id: OpenAccount(BankManagementWpf.Models.Account)
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: OpenAccount(Account)
+  nameWithType: Bank.OpenAccount(Account)
+  fullName: BankManagementWpf.Services.Bank.OpenAccount(BankManagementWpf.Models.Account)
+  type: Method
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: OpenAccount
+    path: Services/Bank.cs
+    startLine: 80
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Реєструє новий рахунок у банку з перевіркою унікальності номера через LINQ.
+  example: []
+  syntax:
+    content: public OperationResult<Account> OpenAccount(Account account)
+    parameters:
+    - id: account
+      type: BankManagementWpf.Models.Account
+      description: Екземпляр рахунку для відкриття.
+    return:
+      type: BankManagementWpf.Models.OperationResult{BankManagementWpf.Models.Account}
+      description: Узагальнений результат операції <xref href="BankManagementWpf.Models.OperationResult%601" data-throw-if-not-resolved="false"></xref>.
+    content.vb: Public Function OpenAccount(account As Account) As OperationResult(Of Account)
+  overload: BankManagementWpf.Services.Bank.OpenAccount*
+- uid: BankManagementWpf.Services.Bank.CloseAccount(System.String)
+  commentId: M:BankManagementWpf.Services.Bank.CloseAccount(System.String)
+  id: CloseAccount(System.String)
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: CloseAccount(string)
+  nameWithType: Bank.CloseAccount(string)
+  fullName: BankManagementWpf.Services.Bank.CloseAccount(string)
+  type: Method
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: CloseAccount
+    path: Services/Bank.cs
+    startLine: 106
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Закриває та видаляє рахунок із банку за умови нульового залишку на балансі.
+  example: []
+  syntax:
+    content: public OperationResult<bool> CloseAccount(string accountNumber)
+    parameters:
+    - id: accountNumber
+      type: System.String
+      description: Номер рахунку для видалення.
+    return:
+      type: BankManagementWpf.Models.OperationResult{System.Boolean}
+      description: Узагальнений результат операції <xref href="BankManagementWpf.Models.OperationResult%601" data-throw-if-not-resolved="false"></xref>.
+    content.vb: Public Function CloseAccount(accountNumber As String) As OperationResult(Of Boolean)
+  overload: BankManagementWpf.Services.Bank.CloseAccount*
+  nameWithType.vb: Bank.CloseAccount(String)
+  fullName.vb: BankManagementWpf.Services.Bank.CloseAccount(String)
+  name.vb: CloseAccount(String)
+- uid: BankManagementWpf.Services.Bank.GetAccountsOfType``1
+  commentId: M:BankManagementWpf.Services.Bank.GetAccountsOfType``1
+  id: GetAccountsOfType``1
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: GetAccountsOfType<T>()
+  nameWithType: Bank.GetAccountsOfType<T>()
+  fullName: BankManagementWpf.Services.Bank.GetAccountsOfType<T>()
+  type: Method
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: GetAccountsOfType
+    path: Services/Bank.cs
+    startLine: 132
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Узагальнений метод фільтрації рахунків за конкретним похідним типом за допомогою LINQ.
+  example: []
+  syntax:
+    content: 'public List<T> GetAccountsOfType<T>() where T : Account'
+    typeParameters:
+    - id: T
+      description: Тип рахунку (похідний від <xref href="BankManagementWpf.Models.Account" data-throw-if-not-resolved="false"></xref>).
+    return:
+      type: System.Collections.Generic.List{{T}}
+      description: Список рахунків вказаного типу <xref href="System.Collections.Generic.List%601" data-throw-if-not-resolved="false"></xref>.
+    content.vb: Public Function GetAccountsOfType(Of T As Account)() As List(Of T)
+  overload: BankManagementWpf.Services.Bank.GetAccountsOfType*
+  nameWithType.vb: Bank.GetAccountsOfType(Of T)()
+  fullName.vb: BankManagementWpf.Services.Bank.GetAccountsOfType(Of T)()
+  name.vb: GetAccountsOfType(Of T)()
+- uid: BankManagementWpf.Services.Bank.GetAccountsByCondition(System.Func{BankManagementWpf.Models.Account,System.Boolean})
+  commentId: M:BankManagementWpf.Services.Bank.GetAccountsByCondition(System.Func{BankManagementWpf.Models.Account,System.Boolean})
+  id: GetAccountsByCondition(System.Func{BankManagementWpf.Models.Account,System.Boolean})
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: GetAccountsByCondition(Func<Account, bool>)
+  nameWithType: Bank.GetAccountsByCondition(Func<Account, bool>)
+  fullName: BankManagementWpf.Services.Bank.GetAccountsByCondition(System.Func<BankManagementWpf.Models.Account, bool>)
+  type: Method
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: GetAccountsByCondition
+    path: Services/Bank.cs
+    startLine: 142
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Виконує пошук рахунків за довільним предикатом за допомогою LINQ.
+  example: []
+  syntax:
+    content: public List<Account> GetAccountsByCondition(Func<Account, bool> predicate)
+    parameters:
+    - id: predicate
+      type: System.Func{BankManagementWpf.Models.Account,System.Boolean}
+      description: Умова відбору рахунків.
+    return:
+      type: System.Collections.Generic.List{BankManagementWpf.Models.Account}
+      description: Відфільтрований список рахунків.
+    content.vb: Public Function GetAccountsByCondition(predicate As Func(Of Account, Boolean)) As List(Of Account)
+  overload: BankManagementWpf.Services.Bank.GetAccountsByCondition*
+  nameWithType.vb: Bank.GetAccountsByCondition(Func(Of Account, Boolean))
+  fullName.vb: BankManagementWpf.Services.Bank.GetAccountsByCondition(System.Func(Of BankManagementWpf.Models.Account, Boolean))
+  name.vb: GetAccountsByCondition(Func(Of Account, Boolean))
+- uid: BankManagementWpf.Services.Bank.TransferFunds(System.String,System.String,System.Decimal)
+  commentId: M:BankManagementWpf.Services.Bank.TransferFunds(System.String,System.String,System.Decimal)
+  id: TransferFunds(System.String,System.String,System.Decimal)
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: TransferFunds(string, string, decimal)
+  nameWithType: Bank.TransferFunds(string, string, decimal)
+  fullName: BankManagementWpf.Services.Bank.TransferFunds(string, string, decimal)
+  type: Method
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: TransferFunds
+    path: Services/Bank.cs
+    startLine: 154
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Здійснює переказ коштів між двома рахунками банку з перевіркою балансу та існування рахунків.
+  example: []
+  syntax:
+    content: public OperationResult<decimal> TransferFunds(string sourceAccNum, string targetAccNum, decimal amount)
+    parameters:
+    - id: sourceAccNum
+      type: System.String
+      description: Номер рахунку-відправника.
+    - id: targetAccNum
+      type: System.String
+      description: Номер рахунку-отримувача.
+    - id: amount
+      type: System.Decimal
+      description: Сума переказу.
+    return:
+      type: BankManagementWpf.Models.OperationResult{System.Decimal}
+      description: Узагальнений результат переказу <xref href="BankManagementWpf.Models.OperationResult%601" data-throw-if-not-resolved="false"></xref>.
+    content.vb: Public Function TransferFunds(sourceAccNum As String, targetAccNum As String, amount As Decimal) As OperationResult(Of Decimal)
+  overload: BankManagementWpf.Services.Bank.TransferFunds*
+  nameWithType.vb: Bank.TransferFunds(String, String, Decimal)
+  fullName.vb: BankManagementWpf.Services.Bank.TransferFunds(String, String, Decimal)
+  name.vb: TransferFunds(String, String, Decimal)
+- uid: BankManagementWpf.Services.Bank.FindAccount(System.String)
+  commentId: M:BankManagementWpf.Services.Bank.FindAccount(System.String)
+  id: FindAccount(System.String)
+  parent: BankManagementWpf.Services.Bank
+  langs:
+  - csharp
+  - vb
+  name: FindAccount(string)
+  nameWithType: Bank.FindAccount(string)
+  fullName: BankManagementWpf.Services.Bank.FindAccount(string)
+  type: Method
+  source:
+    remote:
+      path: Services/Bank.cs
+      branch: main
+      repo: https://github.com/dmytrokrasnikov3-crypto/BankManagement
+    id: FindAccount
+    path: Services/Bank.cs
+    startLine: 186
+  assemblies:
+  - BankManagementWpf
+  namespace: BankManagementWpf.Services
+  summary: Знаходить рахунок за його номером за допомогою LINQ.
+  example: []
+  syntax:
+    content: public Account? FindAccount(string accountNumber)
+    parameters:
+    - id: accountNumber
+      type: System.String
+      description: Номер рахунку для пошуку.
+    return:
+      type: BankManagementWpf.Models.Account
+      description: Знайдений рахунок або <code>null</code>.
+    content.vb: Public Function FindAccount(accountNumber As String) As Account
+  overload: BankManagementWpf.Services.Bank.FindAccount*
+  nameWithType.vb: Bank.FindAccount(String)
+  fullName.vb: BankManagementWpf.Services.Bank.FindAccount(String)
+  name.vb: FindAccount(String)
+references:
+- uid: BankManagementWpf.Services
+  commentId: N:BankManagementWpf.Services
+  name: BankManagementWpf.Services
+  nameWithType: BankManagementWpf.Services
+  fullName: BankManagementWpf.Services
+  spec.csharp:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Services
+    name: Services
+  spec.vb:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Services
+    name: Services
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.EventHandler{BankManagementWpf.Models.Account}
+  commentId: T:System.EventHandler{BankManagementWpf.Models.Account}
+  parent: System
+  definition: System.EventHandler`1
+  href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  name: EventHandler<Account>
+  nameWithType: EventHandler<Account>
+  fullName: System.EventHandler<BankManagementWpf.Models.Account>
+  nameWithType.vb: EventHandler(Of Account)
+  fullName.vb: System.EventHandler(Of BankManagementWpf.Models.Account)
+  name.vb: EventHandler(Of Account)
+  spec.csharp:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: <
+  - uid: BankManagementWpf.Models.Account
+    name: Account
+    href: BankManagementWpf.Models.Account.html
+  - name: '>'
+  spec.vb:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: BankManagementWpf.Models.Account
+    name: Account
+    href: BankManagementWpf.Models.Account.html
+  - name: )
+- uid: System.EventHandler`1
+  commentId: T:System.EventHandler`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  name: EventHandler<TEventArgs>
+  nameWithType: EventHandler<TEventArgs>
+  fullName: System.EventHandler<TEventArgs>
+  nameWithType.vb: EventHandler(Of TEventArgs)
+  fullName.vb: System.EventHandler(Of TEventArgs)
+  name.vb: EventHandler(Of TEventArgs)
+  spec.csharp:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: <
+  - name: TEventArgs
+  - name: '>'
+  spec.vb:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEventArgs
+  - name: )
+- uid: System.EventHandler{System.String}
+  commentId: T:System.EventHandler{System.String}
+  parent: System
+  definition: System.EventHandler`1
+  href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  name: EventHandler<string>
+  nameWithType: EventHandler<string>
+  fullName: System.EventHandler<string>
+  nameWithType.vb: EventHandler(Of String)
+  fullName.vb: System.EventHandler(Of String)
+  name.vb: EventHandler(Of String)
+  spec.csharp:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.EventHandler`1
+    name: EventHandler
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.eventhandler-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: BankManagementWpf.Services.Bank.BankName*
+  commentId: Overload:BankManagementWpf.Services.Bank.BankName
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_BankName
+  name: BankName
+  nameWithType: Bank.BankName
+  fullName: BankManagementWpf.Services.Bank.BankName
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: BankManagementWpf.Services.Bank.SwiftCode*
+  commentId: Overload:BankManagementWpf.Services.Bank.SwiftCode
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_SwiftCode
+  name: SwiftCode
+  nameWithType: Bank.SwiftCode
+  fullName: BankManagementWpf.Services.Bank.SwiftCode
+- uid: BankManagementWpf.Services.Bank.Accounts*
+  commentId: Overload:BankManagementWpf.Services.Bank.Accounts
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_Accounts
+  name: Accounts
+  nameWithType: Bank.Accounts
+  fullName: BankManagementWpf.Services.Bank.Accounts
+- uid: System.Collections.Generic.List{BankManagementWpf.Models.Account}
+  commentId: T:System.Collections.Generic.List{BankManagementWpf.Models.Account}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<Account>
+  nameWithType: List<Account>
+  fullName: System.Collections.Generic.List<BankManagementWpf.Models.Account>
+  nameWithType.vb: List(Of Account)
+  fullName.vb: System.Collections.Generic.List(Of BankManagementWpf.Models.Account)
+  name.vb: List(Of Account)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: BankManagementWpf.Models.Account
+    name: Account
+    href: BankManagementWpf.Models.Account.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: BankManagementWpf.Models.Account
+    name: Account
+    href: BankManagementWpf.Models.Account.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: BankManagementWpf.Services.Bank.TotalAccountsCount*
+  commentId: Overload:BankManagementWpf.Services.Bank.TotalAccountsCount
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_TotalAccountsCount
+  name: TotalAccountsCount
+  nameWithType: Bank.TotalAccountsCount
+  fullName: BankManagementWpf.Services.Bank.TotalAccountsCount
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: BankManagementWpf.Services.Bank.TotalBankCapital*
+  commentId: Overload:BankManagementWpf.Services.Bank.TotalBankCapital
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_TotalBankCapital
+  name: TotalBankCapital
+  nameWithType: Bank.TotalBankCapital
+  fullName: BankManagementWpf.Services.Bank.TotalBankCapital
+- uid: System.Decimal
+  commentId: T:System.Decimal
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.decimal
+  name: decimal
+  nameWithType: decimal
+  fullName: decimal
+  nameWithType.vb: Decimal
+  fullName.vb: Decimal
+  name.vb: Decimal
+- uid: BankManagementWpf.Services.Bank.IsOperational*
+  commentId: Overload:BankManagementWpf.Services.Bank.IsOperational
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_IsOperational
+  name: IsOperational
+  nameWithType: Bank.IsOperational
+  fullName: BankManagementWpf.Services.Bank.IsOperational
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: BankManagementWpf.Models.Account
+  commentId: T:BankManagementWpf.Models.Account
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.Account.html
+  name: Account
+  nameWithType: Account
+  fullName: BankManagementWpf.Models.Account
+- uid: BankManagementWpf.Services.Bank.Item*
+  commentId: Overload:BankManagementWpf.Services.Bank.Item
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_Item_System_String_
+  name: this
+  nameWithType: Bank.this
+  fullName: BankManagementWpf.Services.Bank.this
+  nameWithType.vb: Bank.this[]
+  fullName.vb: BankManagementWpf.Services.Bank.this[]
+  name.vb: this[]
+- uid: BankManagementWpf.Models
+  commentId: N:BankManagementWpf.Models
+  name: BankManagementWpf.Models
+  nameWithType: BankManagementWpf.Models
+  fullName: BankManagementWpf.Models
+  spec.csharp:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+  spec.vb:
+  - uid: BankManagementWpf
+    name: BankManagementWpf
+  - name: .
+  - uid: BankManagementWpf.Models
+    name: Models
+- uid: BankManagementWpf.Services.Bank.#ctor*
+  commentId: Overload:BankManagementWpf.Services.Bank.#ctor
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank__ctor_System_String_System_String_
+  name: Bank
+  nameWithType: Bank.Bank
+  fullName: BankManagementWpf.Services.Bank.Bank
+  nameWithType.vb: Bank.New
+  fullName.vb: BankManagementWpf.Services.Bank.New
+  name.vb: New
+- uid: BankManagementWpf.Models.OperationResult`1
+  commentId: T:BankManagementWpf.Models.OperationResult`1
+  parent: BankManagementWpf.Models
+  href: BankManagementWpf.Models.OperationResult-1.html
+  name: OperationResult<T>
+  nameWithType: OperationResult<T>
+  fullName: BankManagementWpf.Models.OperationResult<T>
+  nameWithType.vb: OperationResult(Of T)
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of T)
+  name.vb: OperationResult(Of T)
+  spec.csharp:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: BankManagementWpf.Services.Bank.OpenAccount*
+  commentId: Overload:BankManagementWpf.Services.Bank.OpenAccount
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_OpenAccount_BankManagementWpf_Models_Account_
+  name: OpenAccount
+  nameWithType: Bank.OpenAccount
+  fullName: BankManagementWpf.Services.Bank.OpenAccount
+- uid: BankManagementWpf.Models.OperationResult{BankManagementWpf.Models.Account}
+  commentId: T:BankManagementWpf.Models.OperationResult{BankManagementWpf.Models.Account}
+  parent: BankManagementWpf.Models
+  definition: BankManagementWpf.Models.OperationResult`1
+  href: BankManagementWpf.Models.OperationResult-1.html
+  name: OperationResult<Account>
+  nameWithType: OperationResult<Account>
+  fullName: BankManagementWpf.Models.OperationResult<BankManagementWpf.Models.Account>
+  nameWithType.vb: OperationResult(Of Account)
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of BankManagementWpf.Models.Account)
+  name.vb: OperationResult(Of Account)
+  spec.csharp:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: <
+  - uid: BankManagementWpf.Models.Account
+    name: Account
+    href: BankManagementWpf.Models.Account.html
+  - name: '>'
+  spec.vb:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: BankManagementWpf.Models.Account
+    name: Account
+    href: BankManagementWpf.Models.Account.html
+  - name: )
+- uid: BankManagementWpf.Services.Bank.CloseAccount*
+  commentId: Overload:BankManagementWpf.Services.Bank.CloseAccount
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_CloseAccount_System_String_
+  name: CloseAccount
+  nameWithType: Bank.CloseAccount
+  fullName: BankManagementWpf.Services.Bank.CloseAccount
+- uid: BankManagementWpf.Models.OperationResult{System.Boolean}
+  commentId: T:BankManagementWpf.Models.OperationResult{System.Boolean}
+  parent: BankManagementWpf.Models
+  definition: BankManagementWpf.Models.OperationResult`1
+  href: BankManagementWpf.Models.OperationResult-1.html
+  name: OperationResult<bool>
+  nameWithType: OperationResult<bool>
+  fullName: BankManagementWpf.Models.OperationResult<bool>
+  nameWithType.vb: OperationResult(Of Boolean)
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of Boolean)
+  name.vb: OperationResult(Of Boolean)
+  spec.csharp:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: BankManagementWpf.Services.Bank.GetAccountsOfType*
+  commentId: Overload:BankManagementWpf.Services.Bank.GetAccountsOfType
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_GetAccountsOfType__1
+  name: GetAccountsOfType
+  nameWithType: Bank.GetAccountsOfType
+  fullName: BankManagementWpf.Services.Bank.GetAccountsOfType
+- uid: System.Collections.Generic.List{{T}}
+  commentId: T:System.Collections.Generic.List{``0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: BankManagementWpf.Services.Bank.GetAccountsByCondition*
+  commentId: Overload:BankManagementWpf.Services.Bank.GetAccountsByCondition
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_GetAccountsByCondition_System_Func_BankManagementWpf_Models_Account_System_Boolean__
+  name: GetAccountsByCondition
+  nameWithType: Bank.GetAccountsByCondition
+  fullName: BankManagementWpf.Services.Bank.GetAccountsByCondition
+- uid: System.Func{BankManagementWpf.Models.Account,System.Boolean}
+  commentId: T:System.Func{BankManagementWpf.Models.Account,System.Boolean}
+  parent: System
+  definition: System.Func`2
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Func<Account, bool>
+  nameWithType: Func<Account, bool>
+  fullName: System.Func<BankManagementWpf.Models.Account, bool>
+  nameWithType.vb: Func(Of Account, Boolean)
+  fullName.vb: System.Func(Of BankManagementWpf.Models.Account, Boolean)
+  name.vb: Func(Of Account, Boolean)
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: BankManagementWpf.Models.Account
+    name: Account
+    href: BankManagementWpf.Models.Account.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: BankManagementWpf.Models.Account
+    name: Account
+    href: BankManagementWpf.Models.Account.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: System.Func`2
+  commentId: T:System.Func`2
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Func<T, TResult>
+  nameWithType: Func<T, TResult>
+  fullName: System.Func<T, TResult>
+  nameWithType.vb: Func(Of T, TResult)
+  fullName.vb: System.Func(Of T, TResult)
+  name.vb: Func(Of T, TResult)
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: BankManagementWpf.Services.Bank.TransferFunds*
+  commentId: Overload:BankManagementWpf.Services.Bank.TransferFunds
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_TransferFunds_System_String_System_String_System_Decimal_
+  name: TransferFunds
+  nameWithType: Bank.TransferFunds
+  fullName: BankManagementWpf.Services.Bank.TransferFunds
+- uid: BankManagementWpf.Models.OperationResult{System.Decimal}
+  commentId: T:BankManagementWpf.Models.OperationResult{System.Decimal}
+  parent: BankManagementWpf.Models
+  definition: BankManagementWpf.Models.OperationResult`1
+  href: BankManagementWpf.Models.OperationResult-1.html
+  name: OperationResult<decimal>
+  nameWithType: OperationResult<decimal>
+  fullName: BankManagementWpf.Models.OperationResult<decimal>
+  nameWithType.vb: OperationResult(Of Decimal)
+  fullName.vb: BankManagementWpf.Models.OperationResult(Of Decimal)
+  name.vb: OperationResult(Of Decimal)
+  spec.csharp:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: <
+  - uid: System.Decimal
+    name: decimal
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.decimal
+  - name: '>'
+  spec.vb:
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult
+    href: BankManagementWpf.Models.OperationResult-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Decimal
+    name: Decimal
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.decimal
+  - name: )
+- uid: BankManagementWpf.Services.Bank.FindAccount*
+  commentId: Overload:BankManagementWpf.Services.Bank.FindAccount
+  href: BankManagementWpf.Services.Bank.html#BankManagementWpf_Services_Bank_FindAccount_System_String_
+  name: FindAccount
+  nameWithType: Bank.FindAccount
+  fullName: BankManagementWpf.Services.Bank.FindAccount

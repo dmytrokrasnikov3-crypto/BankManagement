@@ -1,0 +1,54 @@
+### YamlMime:TableOfContent
+items:
+- uid: BankManagementWpf
+  name: BankManagementWpf
+  type: Namespace
+  items:
+  - uid: BankManagementWpf.App
+    name: App
+    type: Class
+  - uid: BankManagementWpf.MainWindow
+    name: MainWindow
+    type: Class
+- uid: BankManagementWpf.Models
+  name: BankManagementWpf.Models
+  type: Namespace
+  items:
+  - uid: BankManagementWpf.Models.Account
+    name: Account
+    type: Class
+  - uid: BankManagementWpf.Models.INotifiable
+    name: INotifiable
+    type: Interface
+  - uid: BankManagementWpf.Models.ITransactionable
+    name: ITransactionable
+    type: Interface
+  - uid: BankManagementWpf.Models.Money
+    name: Money
+    type: Struct
+  - uid: BankManagementWpf.Models.OperationResult`1
+    name: OperationResult<T>
+    type: Class
+  - uid: BankManagementWpf.Models.SavingsAccount
+    name: SavingsAccount
+    type: Class
+  - uid: BankManagementWpf.Models.Transaction
+    name: Transaction
+    type: Class
+  - uid: BankManagementWpf.Models.TransactionType
+    name: TransactionType
+    type: Enum
+- uid: BankManagementWpf.Services
+  name: BankManagementWpf.Services
+  type: Namespace
+  items:
+  - uid: BankManagementWpf.Services.Bank
+    name: Bank
+    type: Class
+  - uid: BankManagementWpf.Services.IRepository`1
+    name: IRepository<T>
+    type: Interface
+  - uid: BankManagementWpf.Services.JsonAccountRepository
+    name: JsonAccountRepository
+    type: Class
+memberLayout: SamePage

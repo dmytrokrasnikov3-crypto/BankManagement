@@ -1,0 +1,56 @@
+### YamlMime:ManagedReference
+items:
+- uid: BankManagementWpf.Services
+  commentId: N:BankManagementWpf.Services
+  id: BankManagementWpf.Services
+  children:
+  - BankManagementWpf.Services.Bank
+  - BankManagementWpf.Services.IRepository`1
+  - BankManagementWpf.Services.JsonAccountRepository
+  langs:
+  - csharp
+  - vb
+  name: BankManagementWpf.Services
+  nameWithType: BankManagementWpf.Services
+  fullName: BankManagementWpf.Services
+  type: Namespace
+  assemblies:
+  - BankManagementWpf
+references:
+- uid: BankManagementWpf.Services.Bank
+  commentId: T:BankManagementWpf.Services.Bank
+  href: BankManagementWpf.Services.Bank.html
+  name: Bank
+  nameWithType: Bank
+  fullName: BankManagementWpf.Services.Bank
+- uid: BankManagementWpf.Services.IRepository`1
+  commentId: T:BankManagementWpf.Services.IRepository`1
+  href: BankManagementWpf.Services.IRepository-1.html
+  name: IRepository<T>
+  nameWithType: IRepository<T>
+  fullName: BankManagementWpf.Services.IRepository<T>
+  nameWithType.vb: IRepository(Of T)
+  fullName.vb: BankManagementWpf.Services.IRepository(Of T)
+  name.vb: IRepository(Of T)
+  spec.csharp:
+  - uid: BankManagementWpf.Services.IRepository`1
+    name: IRepository
+    href: BankManagementWpf.Services.IRepository-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: BankManagementWpf.Services.IRepository`1
+    name: IRepository
+    href: BankManagementWpf.Services.IRepository-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: BankManagementWpf.Services.JsonAccountRepository
+  commentId: T:BankManagementWpf.Services.JsonAccountRepository
+  href: BankManagementWpf.Services.JsonAccountRepository.html
+  name: JsonAccountRepository
+  nameWithType: JsonAccountRepository
+  fullName: BankManagementWpf.Services.JsonAccountRepository

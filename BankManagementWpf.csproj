@@ -9,4 +9,9 @@
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
     </PropertyGroup>
 
+    <ItemGroup>
+      <None Remove="bank.png" />
+      <Resource Include="bank.png" />
+    </ItemGroup>
+
 </Project>

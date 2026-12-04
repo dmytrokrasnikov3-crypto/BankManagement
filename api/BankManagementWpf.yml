@@ -1,0 +1,30 @@
+### YamlMime:ManagedReference
+items:
+- uid: BankManagementWpf
+  commentId: N:BankManagementWpf
+  id: BankManagementWpf
+  children:
+  - BankManagementWpf.App
+  - BankManagementWpf.MainWindow
+  langs:
+  - csharp
+  - vb
+  name: BankManagementWpf
+  nameWithType: BankManagementWpf
+  fullName: BankManagementWpf
+  type: Namespace
+  assemblies:
+  - BankManagementWpf
+references:
+- uid: BankManagementWpf.App
+  commentId: T:BankManagementWpf.App
+  href: BankManagementWpf.App.html
+  name: App
+  nameWithType: App
+  fullName: BankManagementWpf.App
+- uid: BankManagementWpf.MainWindow
+  commentId: T:BankManagementWpf.MainWindow
+  href: BankManagementWpf.MainWindow.html
+  name: MainWindow
+  nameWithType: MainWindow
+  fullName: BankManagementWpf.MainWindow

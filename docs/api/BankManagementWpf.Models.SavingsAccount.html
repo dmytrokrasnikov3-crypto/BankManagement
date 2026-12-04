@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class SavingsAccount | BankManagementWpf </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class SavingsAccount | BankManagementWpf ">
+      
+      <meta name="description" content="Ощадний банківський рахунок із нарахуванням відсотків та підтримкою автокапіталізації.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/dmytrokrasnikov3-crypto/BankManagement/new/main/apiSpec/new?filename=BankManagementWpf_Models_SavingsAccount.md&amp;value=---%0Auid%3A%20BankManagementWpf.Models.SavingsAccount%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="BankManagementWpf">
+            BankManagementWpf
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BankManagementWpf.Models.SavingsAccount">
+
+
+
+  <h1 id="BankManagementWpf_Models_SavingsAccount" data-uid="BankManagementWpf.Models.SavingsAccount" class="text-break">
+Class SavingsAccount  <a class="header-action link-secondary" title="View source" href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L10"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="BankManagementWpf.html">BankManagementWpf</a>.<a class="xref" href="BankManagementWpf.Models.html">Models</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>BankManagementWpf.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Ощадний банківський рахунок із нарахуванням відсотків та підтримкою автокапіталізації.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class SavingsAccount : Account, ITransactionable, INotifiable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="BankManagementWpf.Models.Account.html">Account</a></div>
+      <div><span class="xref">SavingsAccount</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="BankManagementWpf.Models.ITransactionable.html">ITransactionable</a></div>
+      <div><a class="xref" href="BankManagementWpf.Models.INotifiable.html">INotifiable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_NotificationOccurred">Account.NotificationOccurred</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Id">Account.Id</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_AccountNumber">Account.AccountNumber</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_OwnerName">Account.OwnerName</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Balance">Account.Balance</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Transactions">Account.Transactions</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_CreatedAt">Account.CreatedAt</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_IsActive">Account.IsActive</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_RaiseNotification_System_String_">Account.RaiseNotification(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_Deposit_System_Decimal_System_String_">Account.Deposit(decimal, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="BankManagementWpf.Models.Account.html#BankManagementWpf_Models_Account_GetTransactionHistory">Account.GetTransactionHistory()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="BankManagementWpf_Models_SavingsAccount__ctor_" data-uid="BankManagementWpf.Models.SavingsAccount.#ctor*"></a>
+
+  <h3 id="BankManagementWpf_Models_SavingsAccount__ctor_System_Guid_System_String_System_String_System_Decimal_System_Collections_Generic_List_BankManagementWpf_Models_Transaction__System_DateTime_System_Boolean_System_Decimal_System_DateTime_System_Int32_System_Boolean_" data-uid="BankManagementWpf.Models.SavingsAccount.#ctor(System.Guid,System.String,System.String,System.Decimal,System.Collections.Generic.List{BankManagementWpf.Models.Transaction},System.DateTime,System.Boolean,System.Decimal,System.DateTime,System.Int32,System.Boolean)">
+  SavingsAccount(Guid, string, string, decimal, List&lt;Transaction&gt;?, DateTime, bool, decimal, DateTime, int, bool)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L54"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Конструктор для повного відновлення об'єкта <a class="xref" href="BankManagementWpf.Models.SavingsAccount.html">SavingsAccount</a> при десеріалізації з JSON.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonConstructor]
+public SavingsAccount(Guid id, string accountNumber, string ownerName, decimal balance, List&lt;Transaction&gt;? transactions, DateTime createdAt, bool isActive, decimal interestRate, DateTime lastInterestApplied, int autoCapitalizationDays, bool isLocked)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>accountNumber</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>ownerName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>balance</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></dt>
+    <dd></dd>
+    <dt><code>transactions</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="BankManagementWpf.Models.Transaction.html">Transaction</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>createdAt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.datetime">DateTime</a></dt>
+    <dd></dd>
+    <dt><code>isActive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>interestRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></dt>
+    <dd></dd>
+    <dt><code>lastInterestApplied</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.datetime">DateTime</a></dt>
+    <dd></dd>
+    <dt><code>autoCapitalizationDays</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>isLocked</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BankManagementWpf_Models_SavingsAccount__ctor_" data-uid="BankManagementWpf.Models.SavingsAccount.#ctor*"></a>
+
+  <h3 id="BankManagementWpf_Models_SavingsAccount__ctor_System_String_System_String_System_Decimal_System_Decimal_" data-uid="BankManagementWpf.Models.SavingsAccount.#ctor(System.String,System.String,System.Decimal,System.Decimal)">
+  SavingsAccount(string, string, decimal, decimal)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L43"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Ініціалізує новий екземпляр ощадного рахунку <a class="xref" href="BankManagementWpf.Models.SavingsAccount.html">SavingsAccount</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SavingsAccount(string accountNumber, string ownerName, decimal initialBalance, decimal interestRate)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>accountNumber</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Унікальний номер рахунку.</p>
+</dd>
+    <dt><code>ownerName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>ПІБ власника рахунку.</p>
+</dd>
+    <dt><code>initialBalance</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></dt>
+    <dd><p>Початковий баланс.</p>
+</dd>
+    <dt><code>interestRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></dt>
+    <dd><p>Відсоткова ставка.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="BankManagementWpf_Models_SavingsAccount_AutoCapitalizationDays_" data-uid="BankManagementWpf.Models.SavingsAccount.AutoCapitalizationDays*"></a>
+
+  <h3 id="BankManagementWpf_Models_SavingsAccount_AutoCapitalizationDays" data-uid="BankManagementWpf.Models.SavingsAccount.AutoCapitalizationDays">
+  AutoCapitalizationDays
+  <a class="header-action link-secondary" title="View source" href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L27"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Періодичність автокапіталізації відсотків у днях.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonInclude]
+public int AutoCapitalizationDays { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="BankManagementWpf_Models_SavingsAccount_InterestRate_" data-uid="BankManagementWpf.Models.SavingsAccount.InterestRate*"></a>
+
+  <h3 id="BankManagementWpf_Models_SavingsAccount_InterestRate" data-uid="BankManagementWpf.Models.SavingsAccount.InterestRate">
+  InterestRate
+  <a class="header-action link-secondary" title="View source" href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L15"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Річна або періодична відсоткова ставка за депозитом.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonInclude]
+public decimal InterestRate { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="BankManagementWpf_Models_SavingsAccount_IsLocked_" data-uid="BankManagementWpf.Models.SavingsAccount.IsLocked*"></a>
+
+  <h3 id="BankManagementWpf_Models_SavingsAccount_IsLocked" data-uid="BankManagementWpf.Models.SavingsAccount.IsLocked">
+  IsLocked
+  <a class="header-action link-secondary" title="View source" href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L33"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Вказує, чи заблоковано операції зняття коштів із рахунку.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonInclude]
+public bool IsLocked { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="BankManagementWpf_Models_SavingsAccount_LastInterestApplied_" data-uid="BankManagementWpf.Models.SavingsAccount.LastInterestApplied*"></a>
+
+  <h3 id="BankManagementWpf_Models_SavingsAccount_LastInterestApplied" data-uid="BankManagementWpf.Models.SavingsAccount.LastInterestApplied">
+  LastInterestApplied
+  <a class="header-action link-secondary" title="View source" href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L21"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Дата останнього нарахування відсотків.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonInclude]
+public DateTime LastInterestApplied { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.datetime">DateTime</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="BankManagementWpf_Models_SavingsAccount_ApplyInterest_" data-uid="BankManagementWpf.Models.SavingsAccount.ApplyInterest*"></a>
+
+  <h3 id="BankManagementWpf_Models_SavingsAccount_ApplyInterest" data-uid="BankManagementWpf.Models.SavingsAccount.ApplyInterest">
+  ApplyInterest()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L116"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Розраховує та зараховує відсотки на поточний залишок рахунку.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ApplyInterest()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BankManagementWpf_Models_SavingsAccount_Withdraw_" data-uid="BankManagementWpf.Models.SavingsAccount.Withdraw*"></a>
+
+  <h3 id="BankManagementWpf_Models_SavingsAccount_Withdraw_System_Decimal_System_String_" data-uid="BankManagementWpf.Models.SavingsAccount.Withdraw(System.Decimal,System.String)">
+  Withdraw(decimal, string)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L85"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Знімає кошти з ощадного рахунку з перевіркою блокування та достатності балансу.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool Withdraw(decimal amount, string description = &quot;Зняття з ощадного рахунку&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>amount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.decimal">decimal</a></dt>
+    <dd><p>Сума для зняття.</p>
+</dd>
+    <dt><code>description</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Опис операції зняття.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code>, якщо списання виконано успішно; інакше — <code>false</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/dmytrokrasnikov3-crypto/BankManagement/blob/main/Models/SavingsAccount.cs/#L10" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
